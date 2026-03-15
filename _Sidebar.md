@@ -7,7 +7,11 @@
 **[[Concepts|Concepts Index]]**
 
 - [[Cultures]]
+- [[Fae]]
+- [[Gnomes]]
+- [[Humans]]
 - [[Jazzocratic Governance]]
+- [[Orcs]]
 - [[Prominence]]
 - [[Ringglass]]
 - [[Species]]
