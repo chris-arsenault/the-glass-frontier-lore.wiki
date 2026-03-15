@@ -9,6 +9,7 @@ The orbital ring around Kaleidos broke 130 years ago. The fragments — hundreds
 
 - [[Timeline]] — major events, colony founding through present day
 - [[Tag Taxonomy|Tags]] — all tags used in entry frontmatter
+- [[Causality DAG]] — cause-and-effect chains between entities
 
 ## Cosmology — [[index|Cosmology Index]]
 
