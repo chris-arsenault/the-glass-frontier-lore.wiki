@@ -3,9 +3,10 @@
 
 Technology, magic, religion, governance, and other meta-level systems.
 
-| Entry | Path | Status | Tags | Notes |
-|-------|------|--------|------|-------|
-| Ringglass | [[Ringglass]] | complete | resonance, trade, materials | Sources, grades, processing, supply chain |
-| Jazzocratic Governance | [[Jazzocratic Governance]] | complete | governance, music | Companion to The Jazzocracy location entry |
-| Attunement | — | shell | resonance, training | The process of learning to work with resonance; referenced in resonance entry |
-| Resonance Depletion | — | shell | resonance | Local field depletion and recovery; defined in resonance entry but may warrant own entry |
+| Entry | Path | Status | Prominence | Tags | Notes |
+|-------|------|--------|------------|------|-------|
+| Prominence | [[Prominence]] | complete | mythic | governance | How widely known an entity is; gates cross-reference distance |
+| Ringglass | [[Ringglass]] | complete | mythic | resonance, trade, materials | Sources, grades, processing, supply chain |
+| Jazzocratic Governance | [[Jazzocratic Governance]] | complete | marginal | governance, music | Companion to Fermata Station location entry |
+| Attunement | — | shell | recognized | resonance, training | The process of learning to work with resonance |
+| Resonance Depletion | — | shell | recognized | resonance | Local field depletion and recovery |

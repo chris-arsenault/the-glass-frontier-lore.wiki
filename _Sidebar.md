@@ -7,6 +7,7 @@
 **[[Concepts|Concepts Index]]**
 
 - [[Jazzocratic Governance]]
+- [[Prominence]]
 - [[Ringglass]]
 
 **[[Cosmology|Cosmology Index]]**
