@@ -9,11 +9,13 @@
 - [[Cultures]]
 - [[Fae]]
 - [[Gnomes]]
+- [[Hab-Worlder]]
 - [[Humans]]
 - [[Jazzocratic Governance]]
 - [[Orcs]]
 - [[Prominence]]
 - [[Ringglass]]
+- [[Sithari]]
 - [[Species]]
 - [[The Absent]]
 
