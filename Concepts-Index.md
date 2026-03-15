@@ -14,7 +14,7 @@ Technology, magic, religion, governance, and other meta-level systems.
 | Orcs | [[Orcs]] | complete | mythic | species | Alien; beautiful, powerful; material resonance affinity |
 | Gnomes | [[Gnomes]] | complete | mythic | species, resonance, ring-era | Engineered by elves; part ringglass; natural resonance attunement |
 | Fae | [[Fae]] | complete | mythic | species, resonance | Engineered; spatial dislocation disability; resonance-dependent coherence |
-| Sithari | [[Sithari]] | complete | renowned | social-structure, governance, trade | Capital culture of Kaleidos prime; the system's prestige register |
+| Sitharian Culture | [[Sitharian Culture]] | complete | renowned | social-structure, governance, trade | Culture of Sithari city; the system's prestige register |
 | Hab-Worlder | [[Hab-Worlder]] | complete | renowned | social-structure, ring-hab | Shared identity of ring hab upbringing; broad cultural family |
 | Species | [[Species]] | complete | mythic | species | Species registry with slot tracking |
 | Cultures | [[Cultures]] | complete | mythic | social-structure | Culture registry with slot tracking |

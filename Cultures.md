@@ -13,7 +13,7 @@ Each culture defines distinct naming patterns — the primary species-agnostic c
 
 | Culture | Base | Population | Status | Entry |
 |---------|------|------------|--------|-------|
-| [[Sithari]] | Kaleidos prime (de facto capital) | Large | defined | [[Sithari]] |
+| [[Sitharian Culture]] | Sithari (de facto capital) | Large | defined | [[Sitharian Culture]] |
 | [[Hab-Worlder]] | Ring habs (general) | Large | defined | [[Hab-Worlder]] |
 | *7th-planet moon culture* | Colonized moon of the water giant | Medium | slot | — |
 | *Spiritual/druid culture* | Distributed | Medium | slot | — |

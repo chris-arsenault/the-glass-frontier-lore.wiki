@@ -1,44 +1,64 @@
-> **Type:** concept | **Tags:** social-structure, governance, trade
+> **Type:** location | **Tags:** surface, governance, trade, ring-era
+>
+> **Related:** [[Ringglass]], [[Resonance]], *Tempered Accord*
 
 
 # Sithari
 
-The culture of Kaleidos prime — specifically the settlements around the de facto capital region and the political networks that radiate outward from it. Sitharian identity is the system's prestige culture: cosmopolitan, multilingual, politically connected, and acutely aware of its own significance. Being Sithari means carrying the weight of the old world — the planet the ring was built around, the place where civilization was first re-established after the Signal Famine, the center that still considers itself the center even as the system outgrows it.
+The largest city in the Kaleidos system by a wide margin. Population a few million in the city proper, more in the sprawl beyond the old walls. Equatorial, vertical, built on top of itself in layers that go down further than most residents realize. The de facto capital of everything — seat of the Tempered Accord, cultural and financial center of the system, and the place everyone has an opinion about whether they've been there or not.
 
-## What It Looks Like
+Sithari is a Sitharian word that means, roughly, "the place that kept going." It did.
 
-Sithari visual identity favors clean lines, layered clothing, and muted natural tones with precise accents of color. The aesthetic reads as restrained wealth — nothing ostentatious, everything expensive. Fabrics are high-quality. Tailoring is exact. The signal is "I don't need to try hard," which of course requires trying very hard.
+## Origin
 
-Architecture in the Sithari heartland follows the same principle: engineered crystal and stone, resonance-integrated infrastructure that works seamlessly, public spaces designed to impress through scale and proportion rather than ornamentation. The capital region's buildings are old by post-Glassfall standards — some date to the Rekindling — and the Sithari treat this age as a point of pride.
+Before the [[Glassfall|The Glassfall]], this was a ring-era research complex — a fortified campus tied to [[resonance|Resonance]] science, probably built with elven involvement given the sophistication of what survives in the deepest levels. The complex was designed to endure. Hardened walls, independent power systems, sealed laboratories that could run without the ring's infrastructure. The work inside was considered too important to lose.
 
-## Naming Conventions
+When the ring fell, the campus held. Power stayed on. The walls stayed up. The institutional culture — committees, schedules, chains of authority — stayed intact while the world outside came apart. People consolidated around it within weeks. The campus became a refugee center, then a settlement, then a city.
 
-Sithari names follow a formal pattern: a personal name (typically two syllables) followed by a family name (typically three). The personal name is intimate — used by family and close associates. The family name is public. In formal contexts, the family name comes first. In casual contexts, neither convention is strictly observed, which is itself a social signal.
+The transition from research outpost to capital wasn't planned. It happened because Sithari had three things nobody else did in the early Signal Famine: functioning infrastructure, an organizational culture that could scale, and walls. By the time the Famine ended, the campus was a neighborhood in a city of hundreds of thousands, and nobody remembered when the settlement had stopped being temporary.
 
-Examples of the pattern: *Aven Talindra*, *Jorin Meraleth*, *Senna Korvanis*.
+## The Layers
 
-The naming convention is species-agnostic. A Sithari orc and a Sithari human share the same naming structure. Hearing the pattern tells you the culture; seeing the person tells you the species. These are independent information.
+Sithari is vertical in a way that isn't immediately obvious from the surface. The modern city sits on top of the ring-era campus, which sits on top of older construction that predates the research complex. Go down far enough and you find rooms that don't appear on any survey, corridors that follow geometries the original builders understood and nobody since has replicated, and — occasionally — sealed chambers that open onto spaces larger than they should be.
 
-## Language
+The stratification isn't clean. The ring-era structures weren't demolished; they were absorbed. A modern office tower might have a pre-Glassfall laboratory as its basement. A residential block might sit on a sealed corridor that runs for kilometers. The old walls of the original campus are still there, three or four stories below current street level, occasionally surfacing where the geography forces them up.
 
-The Sithari linguistic register is the system's default formal mode. Accord documents are drafted in Sithari conventions. Diplomatic communications follow Sithari patterns. Trade contracts use Sithari legal terminology. This isn't mandated — it emerged naturally from Kaleidos prime's political centrality — but it means that anyone who wants to operate in system-level politics learns to speak Sithari, whether they were born to it or not.
+Going deep is technically restricted and practically common. Urban explorers, historians, salvage operators, and people who know which cellar door leads somewhere interesting all navigate the underlayers. The deepest levels are genuinely dangerous — not just structurally, but because the ring-era resonance systems down there are still partially active, tuned to frequencies that modern equipment can't always read. Things work differently in the deep layers. Sometimes a room is larger inside than outside. Sometimes a corridor connects two points that shouldn't be adjacent. The [[Absent|The Absent]] built these spaces, and they built them to last.
 
-The register favors precision, subordinate clauses, and a measured cadence that non-Sithari speakers sometimes describe as "slow" or "careful." Sithari speakers consider this accuracy. Everyone else considers it a way of making simple things sound important.
+## The Continuity
 
-## Politics
+Sithari's ruling party. They have held power effectively unchallenged since the city stabilized during the Signal Famine. Their name is their argument: the Continuity preserved civilization when everything else collapsed. They kept the lights on, maintained the walls, organized the food distribution, ran the courts, and — when contact was re-established with the rest of the system — presented a functioning city-state to a world of scattered survivors.
 
-Sithari culture contains enormous internal diversity — multiple political factions, governance philosophies, and ideological movements coexist under the cultural umbrella. What the culture provides is not agreement but a shared language for disagreement. Sithari factions fight bitterly, but they fight using the same vocabulary, the same institutions, and the same assumptions about how disputes should be structured.
+The Continuity is not a dictatorship. Sithari has a traditional democratic structure — elections, representatives, a free press, institutional checks. The Continuity wins because they've been winning for 130 years and nobody with a credible alternative has emerged. Their critics call this a lack of imagination. Their supporters call it evidence that the system works. Both are right.
 
-The Tempered Accord was substantially architected by Sithari political thinkers, which surprises nobody and irritates everyone. The Accord's strengths (procedural rigor, institutional memory) and weaknesses (bureaucratic inertia, assumption of good faith from parties who don't share it) both bear the Sithari stamp.
+The party's identity is inseparable from the city's identity. Being Sitharian is not a political statement — it's a civic one, like being a New Yorker. But the Continuity's fingerprints are on every institution, every procedure, every default assumption about how things should be organized. Opposition parties exist. They don't win.
 
-## Perception
+The name carries a quiet threat that nobody in the Continuity would acknowledge: the implication is that the alternative to their governance is discontinuity. They kept civilization going. Would you like to try not having them?
 
-Other cultures have opinions about the Sithari. The opinions are remarkably consistent:
+## The Accord Seat
 
-- They are competent and they know it.
-- Their default assumption is that they are the adults in the room.
-- They are generous with their expertise and oblivious to the condescension embedded in the generosity.
-- Their formal register is a power tool. Speaking Sithari is playing on Sithari turf.
-- They are, grudgingly, often right about institutional design. This makes the condescension worse, not better.
+The *Tempered Accord* *(stub)* is headquartered in Sithari, in a complex deliberately separated from the Continuity's government buildings. The analogy is the United Nations in Geneva — an international body in a national capital, technically independent, practically influenced by proximity.
 
-Sithari who travel outside the capital region learn quickly that "I'm from the capital" can close as many doors as it opens. The smart ones learn to read the room. The others confirm every stereotype.
+This arrangement was a compromise. Other settlements wanted the Accord seated somewhere neutral. Sithari argued that they had the infrastructure, the security, and the institutional capacity. They were right, and everyone resented them for it. The Accord operates independently, staffed by representatives from across the system, but the physical reality of being in Sithari — eating Sitharian food, hearing Sitharian language, navigating Sitharian bureaucracy — shapes the institution in ways that are hard to quantify and impossible to ignore.
+
+During the Contested Reach and the Bitter Reach, this caused real problems. Sithari the city remained neutral. The Continuity, as a political entity, was a combatant — providing logistical support, applying economic pressure, backing specific factions. The distinction between "the city is neutral" and "the government is a participant" was technically valid and practically meaningless. Other factions noticed. The resentment is still live.
+
+## Economy
+
+Sithari doesn't make things. It makes decisions, manages money, and produces culture. The city's economic output is financial services, institutional knowledge, legal frameworks, academic research, and media. If you need a contract enforced across three jurisdictions, a resonance patent evaluated, or a historical claim authenticated, the relevant expertise is in Sithari.
+
+This is both a strength and a vulnerability. Sithari's economic centrality depends on other settlements accepting its institutions as legitimate. The moment the system decides it doesn't need Sitharian courts or Sitharian banks, the city's leverage evaporates. The Continuity is acutely aware of this, which is one reason they invest so heavily in making Sitharian standards the default across the system. The more everyone uses Sitharian legal language, Sitharian financial instruments, and Sitharian certification processes, the harder it is to route around them.
+
+## Access
+
+Sithari has direct orbital access — shuttle infrastructure connecting to ring habs and the Verge. Shuttle traffic is routine. A space elevator was attempted during the Rekindling; the project was abandoned due to political prioritization rather than technical failure, and the debate about resuming it surfaces every few years.
+
+The city is also the terminus of major surface trade routes, including the *Keel* *(stub)* connecting to the *Sable Crescent* *(stub)*. The *Prismwell Kite Guild* *(stub)* maintains its largest surface operations hub in Sithari's eastern sprawl.
+
+## What It Feels Like
+
+Dense, vertical, old in places you don't expect. The modern surface is clean and functional — engineered crystal facades, resonance-integrated infrastructure, wide plazas designed to impress. Below that, the city gets stranger and more interesting. Street-level neighborhoods built into the gaps between ring-era structures have a compressed, lived-in quality that the planned districts lack. The walls of the original campus surface occasionally as exposed stone amid glass towers, and locals treat them the way a European city treats Roman ruins — part of the scenery, occasionally useful, mostly ignored until a construction crew hits one and has to stop.
+
+The light is equatorial and filtered through ring debris. Prismatic weather is normal here — the kind of refracting, color-shifted light that visitors find disorienting and residents stop noticing. Dawn and dusk are long, strange, and beautiful.
+
+Everyone speaks Sitharian. Everyone who doesn't learns to. The register is precise, measured, and carries an assumption of competence that can feel like warmth or condescension depending on which end of it you're on.

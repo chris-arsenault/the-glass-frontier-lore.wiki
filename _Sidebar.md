@@ -16,7 +16,7 @@
 - [[Orcs]]
 - [[Prominence]]
 - [[Ringglass]]
-- [[Sithari]]
+- [[Sitharian Culture]]
 - [[Species]]
 - [[The Absent]]
 
@@ -30,6 +30,7 @@
 **[[Locations|Locations Index]]**
 
 - [[Fermata Station]]
+- [[Sithari]]
 
 **[[NPCs|NPCs Index]]**
 
