@@ -25,7 +25,7 @@ Most people have stopped expecting an answer. The Glassfall is history now — t
 
 What followed the Glassfall was worse than the event itself. Communication infrastructure collapsed, plunging settlements — both on the surface and across the ring's surviving habs — into isolation. The period that followed, roughly sixty years of fragmented, disconnected survival, is called the Signal Famine.
 
-During the Famine, communities that had been part of a single interconnected colony became separate cultures. Surface settlements diverged from each other. Ring habs, sealed and self-sustaining but cut off, evolved in ways nobody on the ground could have predicted — some maintaining the old civilization's technology with eerie fidelity, others reinventing themselves entirely. And beyond Kaleidos, the other worlds in the [[The Kaleidos System|system]] carried on with their own versions of survival.
+During the Famine, communities that had been part of a single interconnected colony became separate cultures. Surface settlements diverged from each other. Ring habs, sealed and self-sustaining but cut off, evolved in ways nobody on the ground could have predicted — some maintaining the old civilization's technology with eerie fidelity, others reinventing themselves entirely. And beyond Kaleidos, the other worlds in the [[system|The Kaleidos System]] carried on with their own versions of survival.
 
 When contact was eventually re-established, these differences had to be negotiated rather than erased. That negotiation is, in many ways, still ongoing. The *Tempered Accord* *(stub)* is the current framework for it — but "current" doesn't mean "settled."
 
@@ -33,8 +33,8 @@ When contact was eventually re-established, these differences had to be negotiat
 
 The Glassfall left three things that define modern Kaleidos:
 
-**The frontier.** The [[The Glass Frontier|Glass Frontier]] itself — hundreds of surviving ring habs, a growing debris field, and the raw material for most resonance-based technology. What was one structure became an archipelago.
+**The frontier.** The [[Glass Frontier|The Glass Frontier]] itself — hundreds of surviving ring habs, a growing debris field, and the raw material for most resonance-based technology. What was one structure became an archipelago.
 
-**The divergence.** Sixty years of isolation produced a civilization where no two places do things the same way. Surface settlements, ring habs, outer worlds — each developed its own culture, its own relationship with [[Resonance|resonance]], its own stories. Unity is a goal, not a fact.
+**The divergence.** Sixty years of isolation produced a civilization where no two places do things the same way. Surface settlements, ring habs, outer worlds — each developed its own culture, its own relationship with [[resonance|Resonance]], its own stories. Unity is a goal, not a fact.
 
 **The question.** Who broke the rings? It's not the most important question in the system — people have more immediate concerns — but it's the one that never quite goes away.

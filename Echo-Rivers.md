@@ -3,7 +3,7 @@
 
 # Echo Rivers
 
-Beneath the surface of Kaleidos, water moves through rock that's been saturated with crystal dust from 130 years of [[The Glassfall|Glassfall]] debris. As it flows through these mineral-laced channels, it picks up [[Resonance|resonance]] — specifically, the high-band frequencies that once carried data through the orbital rings.
+Beneath the surface of Kaleidos, water moves through rock that's been saturated with crystal dust from 130 years of [[Glassfall|The Glassfall]] debris. As it flows through these mineral-laced channels, it picks up [[resonance|Resonance]] — specifically, the high-band frequencies that once carried data through the orbital rings.
 
 The result is underground rivers that carry sound. Not just any sound — voices, fragments of old transmissions, snatches of conversation from before the rings fell. Stand near a place where an Echo River surfaces and you'll hear them: faint, layered, overlapping. Mostly unintelligible. Occasionally, heartbreakingly clear.
 

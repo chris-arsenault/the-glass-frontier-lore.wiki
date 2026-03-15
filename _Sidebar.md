@@ -4,31 +4,31 @@
 
 ---
 
-**[[Concepts Index|Concepts]]**
+**[[Concepts|Concepts Index]]**
 
 - [[Jazzocratic Governance]]
 - [[Ringglass]]
 
-**[[Cosmology Index|Cosmology]]**
+**[[Cosmology|Cosmology Index]]**
 
 - [[Echo Rivers]]
 - [[Resonance]]
 - [[The Glass Frontier]]
 - [[The Kaleidos System]]
 
-**[[Locations Index|Locations]]**
+**[[Locations|Locations Index]]**
 
 - [[Fermata Station]]
 
-**[[NPCs Index|NPCs]]**
+**[[NPCs|NPCs Index]]**
 
-**[[History Index|History]]**
+**[[History|History Index]]**
 
 - [[The Glassfall]]
 
-**[[Artifacts Index|Artifacts]]**
+**[[Artifacts|Artifacts Index]]**
 
-**[[Creatures Index|Creatures]]**
+**[[Creatures|Creatures Index]]**
 
-**[[Ships Index|Ships]]**
+**[[Ships|Ships Index]]**
 

@@ -17,7 +17,7 @@ When the ring shattered, the fragment that would become Fermata Station containe
 
 A hundred and thirty years of ordinary human behavior did the rest.
 
-The [[History Index|Signal Famine]] sealed it. Cut off from the rest of the ring and the surface, Fermata had no model for governance except the one it was already practicing. By the time contact was re-established decades later, the system had calcified into something no outside observer would have designed on purpose and no inside resident could imagine replacing.
+The [[Signal Famine|History Index]] sealed it. Cut off from the rest of the ring and the surface, Fermata had no model for governance except the one it was already practicing. By the time contact was re-established decades later, the system had calcified into something no outside observer would have designed on purpose and no inside resident could imagine replacing.
 
 ## How It Works
 
@@ -37,7 +37,7 @@ See [[Jazzocratic Governance]] for the system in abstract. In practice:
 
 **The Audience** is everyone else. Citizens with full access to station resources but no voice in Session. Some by choice. Some because they failed their Sit-In and carry that quietly for the rest of their lives. Some because they never tried, which is perceived as a different and less sympathetic category of silence.
 
-**The Drone** — musicians who maintain the station's [[Resonance|resonant frequencies]] around the clock. Sound has structural consequences on this fragment; certain chord voicings physically hold the station together. The Drone is simultaneously the most essential function on the station and the least politically powerful, because its members can't leave their post to attend Session. Culturally revered. Practically ignored.
+**The Drone** — musicians who maintain the station's [[resonant frequencies|Resonance]] around the clock. Sound has structural consequences on this fragment; certain chord voicings physically hold the station together. The Drone is simultaneously the most essential function on the station and the least politically powerful, because its members can't leave their post to attend Session. Culturally revered. Practically ignored.
 
 ## Notable Figures
 
@@ -67,13 +67,13 @@ New compositions are the equivalent of proposing new legislation. Most fail. The
 
 Once a year, Fermata Station holds the Open — a week-long festival that is simultaneously the station's biggest cultural event, its most important political season, and its primary source of trade revenue.
 
-**What it looks like:** Musicians from across the [[The Glass Frontier|ring]] and the wider [[The Kaleidos System|Kaleidos system]] travel to Fermata to play. The station's docking capacity triples with temporary moorings. The bars fill. The corridors fill. The sound fills every compartment, which has structural consequences the Drone spends months preparing for.
+**What it looks like:** Musicians from across the [[ring|The Glass Frontier]] and the wider [[Kaleidos system|The Kaleidos System]] travel to Fermata to play. The station's docking capacity triples with temporary moorings. The bars fill. The corridors fill. The sound fills every compartment, which has structural consequences the Drone spends months preparing for.
 
 **What it means politically:** The Open is the one week where outsiders can sit in on Sessions. Not vote — but play. Visiting musicians bring unfamiliar idioms, unfamiliar standards, unfamiliar ears. The regular Players lose their home-court advantage. Power dynamics that have been stable all year get disrupted by someone who doesn't know the local rules and doesn't care.
 
 This is by design. The founders understood — or stumbled into understanding — that a closed musical system calcifies. The Open is Fermata's immune response to its own worst tendency: the drift from improvisation toward ritual. Every major political shift in the station's history has happened during or immediately after an Open, when the influx of outside voices made the entrenched resolutions sound stale.
 
-**What it means economically:** The Open is when Fermata trades. The station produces very little of material value — some [[Ringglass|ringglass]] artisan work, sound-tuned structural components that only Fermata's Drone technicians know how to make, and recordings of historically significant Sessions that Standard scholars across the system will pay real money for. The Open is when these goods change hands, when supply contracts are negotiated (usually during a Session, naturally), and when Fermata secures the material imports it needs for the coming year.
+**What it means economically:** The Open is when Fermata trades. The station produces very little of material value — some [[ringglass|Ringglass]] artisan work, sound-tuned structural components that only Fermata's Drone technicians know how to make, and recordings of historically significant Sessions that Standard scholars across the system will pay real money for. The Open is when these goods change hands, when supply contracts are negotiated (usually during a Session, naturally), and when Fermata secures the material imports it needs for the coming year.
 
 **The Closing Session:** The last night of the Open is the Closing Session — the single most watched, most attended, most consequential performance of the year. Every unresolved political question that's been deferred gets called. The Chair picks the setlist. The room is standing-only. By tradition, the final tune is always a new composition — proposed legislation for the year ahead. Most of the station's landmark policies trace back to a Closing Session. So do most of its worst mistakes.
 
@@ -89,9 +89,9 @@ The station doesn't know what to do with them. Suppressing them violates the fou
 
 ## Physics
 
-The [[The Glass Frontier|Glass Frontier's]] loosened physics manifests on this fragment as a material relationship between sound and structure. This is not metaphor.
+The [[Glass Frontier's|The Glass Frontier]] loosened physics manifests on this fragment as a material relationship between sound and structure. This is not metaphor.
 
-**[[Resonance]]** — certain frequencies and chord voicings have load-bearing properties. The Drone exists because if they stop playing, bulkheads fail. The fragment's [[Ringglass|ringglass]] structure responds to sustained harmonic input in the signal-frequency range, and 130 years of continuous music have tuned the station's crystal lattice to depend on it.
+**[[Resonance]]** — certain frequencies and chord voicings have load-bearing properties. The Drone exists because if they stop playing, bulkheads fail. The fragment's [[ringglass|Ringglass]] structure responds to sustained harmonic input in the signal-frequency range, and 130 years of continuous music have tuned the station's crystal lattice to depend on it.
 
 **Dissonance** — unresolved harmonic tension causes material stress. Minor at small scale (a bad practice session might crack a window). Catastrophic at volume (a coordinated free jazz action could breach a hull).
 

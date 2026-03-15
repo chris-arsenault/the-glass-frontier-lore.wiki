@@ -8,20 +8,20 @@ The orbital ring around Kaleidos broke 130 years ago. The fragments — hundreds
 ## Meta
 
 - [[Timeline]] — major events, colony founding through present day
-- [[Tags|Tag Taxonomy]] — all tags used in entry frontmatter
+- [[Tag Taxonomy|Tags]] — all tags used in entry frontmatter
 
-## Cosmology — [[Cosmology Index|index]]
+## Cosmology — [[index|Cosmology Index]]
 
-## Concepts — [[Concepts Index|index]]
+## Concepts — [[index|Concepts Index]]
 
-## Locations — [[Locations Index|index]]
+## Locations — [[index|Locations Index]]
 
-## NPCs — [[NPCs Index|index]]
+## NPCs — [[index|NPCs Index]]
 
-## History — [[History Index|index]]
+## History — [[index|History Index]]
 
-## Artifacts — [[Artifacts Index|index]]
+## Artifacts — [[index|Artifacts Index]]
 
-## Creatures — [[Creatures Index|index]]
+## Creatures — [[index|Creatures Index]]
 
-## Ships — [[Ships Index|index]]
+## Ships — [[index|Ships Index]]

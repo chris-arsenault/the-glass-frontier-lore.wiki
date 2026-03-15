@@ -3,13 +3,13 @@
 
 # Ringglass
 
-Ringglass is the crystalline material the orbital rings were built from. It is the physical basis for all [[Resonance|resonance]] technology. Without it, nothing works.
+Ringglass is the crystalline material the orbital rings were built from. It is the physical basis for all [[resonance|Resonance]] technology. Without it, nothing works.
 
 ## Sources
 
 Ringglass enters the economy from three places:
 
-**Fallout deposits.** 130 years of debris settling from the [[The Glass Frontier|Glass Frontier]] has seeded Kaleidos's surface with ringglass. It's in the soil, the riverbeds, the rock strata. Surface mining operations extract it from concentrated deposits — places where geography funneled the fallout into accumulation zones. This is the most common source and produces the lowest-grade material: small fragments, mixed purity, inconsistent resonance alignment. Good enough for construction aggregate and basic household tools. Not much else.
+**Fallout deposits.** 130 years of debris settling from the [[Glass Frontier|The Glass Frontier]] has seeded Kaleidos's surface with ringglass. It's in the soil, the riverbeds, the rock strata. Surface mining operations extract it from concentrated deposits — places where geography funneled the fallout into accumulation zones. This is the most common source and produces the lowest-grade material: small fragments, mixed purity, inconsistent resonance alignment. Good enough for construction aggregate and basic household tools. Not much else.
 
 **Verge salvage.** The debris field between Kaleidos's atmosphere and the ring habs — the Verge — is dense with ringglass fragments, including pieces large enough to be commercially valuable. Salvage crews fly into the Verge, harvest fragments, and bring them down. This is dangerous, competitive, and lucrative. Verge-sourced ringglass is higher grade than surface deposits — larger pieces, better crystal structure, more consistent alignment. The best salvage comes from intact structural sections of the original ring, which can yield ringglass that's already tuned to specific frequencies and just needs cutting.
 
@@ -39,7 +39,7 @@ Turning raw ringglass into something useful is a physical process, not a mystica
 
 ## Trade
 
-Ringglass is the most important commodity in the [[The Kaleidos System|Kaleidos system]]. Its trade defines economies, funds factions, and drives conflict.
+Ringglass is the most important commodity in the [[Kaleidos system|The Kaleidos System]]. Its trade defines economies, funds factions, and drives conflict.
 
 **Aggregate** moves in bulk. It's heavy, cheap per unit, and consumed in enormous quantities by the construction industry. Bulk transport from mining regions to population centers is steady, boring, essential work.
 

@@ -5,7 +5,7 @@
 
 The orbital rings were built from a crystalline material — now called ringglass — that vibrates at stable, predictable frequencies when energized. The original builders used this property to move power, data, and physical force through the ring structure without cables or broadcast towers. The crystal itself was the medium. Tune a section of ringglass to the right frequency, and it would pass energy along to the next section, and the next, like a vibration traveling down a wire.
 
-When the rings [[The Glassfall|shattered]], the ringglass didn't stop vibrating. It scattered — across the surface of Kaleidos, into orbit, into the soil and water — and it kept resonating. Not in the organized, purposeful way the builders intended, but in a diffuse, ambient hum that permeates the environment anywhere ringglass is present. Which, after 130 years of settling debris, is almost everywhere on Kaleidos and throughout the [[The Glass Frontier|ring habs]].
+When the rings [[shattered|The Glassfall]], the ringglass didn't stop vibrating. It scattered — across the surface of Kaleidos, into orbit, into the soil and water — and it kept resonating. Not in the organized, purposeful way the builders intended, but in a diffuse, ambient hum that permeates the environment anywhere ringglass is present. Which, after 130 years of settling debris, is almost everywhere on Kaleidos and throughout the [[ring habs|The Glass Frontier]].
 
 That ambient energy is resonance. It's not magic. It's the residual output of an engineered system running without supervision.
 
@@ -21,7 +21,7 @@ What survives in practice:
 
 **Signal frequencies** (high end). These carry information. The original ring used signal-band resonance the way a civilization might use radio — for communication, data storage, coordination. In the wild, signal-frequency ringglass picks up and retransmits whatever data it encounters, which is why [[Echo Rivers]] carry fragments of pre-Glassfall transmissions. Controlled signal-band arrays are used for communication, navigation, and — in the hands of the *Echo Ledger Conclave* *(stub)* — recovering historical records from ambient noise.
 
-Beyond the signal band, there are frequencies that the original ring used for core operations — the systems that held the entire structure together, managed its orbit, and coordinated the ringwide automation. Nobody accesses those now. The equipment to do so either doesn't exist or is locked inside [[The Glass Frontier|ring-era vaults]] that haven't been opened since the Glassfall.
+Beyond the signal band, there are frequencies that the original ring used for core operations — the systems that held the entire structure together, managed its orbit, and coordinated the ringwide automation. Nobody accesses those now. The equipment to do so either doesn't exist or is locked inside [[ring-era vaults|The Glass Frontier]] that haven't been opened since the Glassfall.
 
 ## Ringglass
 

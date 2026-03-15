@@ -7,7 +7,7 @@
 
 A governance system in which authority is fluid, earned through demonstrated musicianship and — more critically — demonstrated listening. Policy is made through structured improvisation sessions rather than debate or vote.
 
-The only known implementation is [[Fermata Station]], a ring hab on the [[The Glass Frontier|Glass Frontier]] where the system emerged organically from a bar that survived the [[The Glassfall|Glassfall]] and grew into a self-governing station over 130 years.
+The only known implementation is [[Fermata Station]], a ring hab on the [[Glass Frontier|The Glass Frontier]] where the system emerged organically from a bar that survived the [[Glassfall|The Glassfall]] and grew into a self-governing station over 130 years.
 
 ## Core Principles
 
@@ -23,6 +23,6 @@ The system selects for people who can read a room, compromise in real time, and 
 
 ## Why It Doesn't
 
-The criteria for inclusion are aesthetic, not ethical. Beautiful resolutions aren't always just ones. The bureaucratic class (the Comp) wields invisible power. And the station's most essential workers (the Drone, who maintain the [[Resonance|resonance]] frequencies that physically hold the hab together) are structurally excluded from governance because they can't leave their posts.
+The criteria for inclusion are aesthetic, not ethical. Beautiful resolutions aren't always just ones. The bureaucratic class (the Comp) wields invisible power. And the station's most essential workers (the Drone, who maintain the [[resonance|Resonance]] frequencies that physically hold the hab together) are structurally excluded from governance because they can't leave their posts.
 
 See [[Fermata Station]] for the full picture.
