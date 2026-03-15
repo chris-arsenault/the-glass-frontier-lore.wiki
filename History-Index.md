@@ -16,3 +16,4 @@ Eras and events.
 | Entry | Path | Status | Prominence | Tags | Notes |
 |-------|------|--------|------------|------|-------|
 | The Glassfall | [[The Glassfall]] | complete | mythic | catastrophe, origin | 2240 CE; the day the rings broke |
+| The Fermata Open | — | shell | recognized | music, trade | Annual festival at Fermata Station; the one thing musicians system-wide know about the place |
