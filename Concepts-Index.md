@@ -9,5 +9,5 @@ Technology, magic, religion, governance, and other meta-level systems.
 | Ringglass | [[Ringglass]] | complete | mythic | resonance, trade, materials | Sources, grades, processing, supply chain |
 | Jazzocratic Governance | [[Jazzocratic Governance]] | complete | marginal | governance, music | Companion to Fermata Station location entry |
 | Attunement | — | shell | recognized | resonance, training | The process of learning to work with resonance |
-| The Absent | [[The Absent]] | complete | marginal | species, legend, mystery, ring-era, archives | The missing builders — a shaped gap in the historical record |
+| The Absent | [[The Absent]] | complete | recognized | species, legend, mystery, ring-era, archives | The elves built the ring and then vanished during the Signal Famine |
 | Resonance Depletion | — | shell | recognized | resonance | Local field depletion and recovery |
