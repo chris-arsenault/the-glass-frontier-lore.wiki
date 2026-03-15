@@ -18,4 +18,5 @@ Technology, magic, religion, governance, and other meta-level systems.
 | Hab-Worlder | [[Hab-Worlder]] | complete | renowned | social-structure, ring-hab | Shared identity of ring hab upbringing; broad cultural family |
 | Species | [[Species]] | complete | mythic | species | Species registry with slot tracking |
 | Cultures | [[Cultures]] | complete | mythic | social-structure | Culture registry with slot tracking |
+| Naming Conventions | [[Naming Conventions]] | complete | mythic | social-structure | Name-forge domains for all cultures and species |
 | Resonance Depletion | — | shell | recognized | resonance | Local field depletion and recovery |

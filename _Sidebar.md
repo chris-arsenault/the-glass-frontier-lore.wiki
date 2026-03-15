@@ -12,6 +12,7 @@
 - [[Hab-Worlder]]
 - [[Humans]]
 - [[Jazzocratic Governance]]
+- [[Naming Conventions]]
 - [[Orcs]]
 - [[Prominence]]
 - [[Ringglass]]
