@@ -24,6 +24,8 @@
 
 **[[NPCs|NPCs Index]]**
 
+- [[Dern Talish]]
+
 **[[History|History Index]]**
 
 - [[The Glassfall]]
