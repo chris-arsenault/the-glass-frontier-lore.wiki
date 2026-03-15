@@ -9,6 +9,7 @@
 - [[Jazzocratic Governance]]
 - [[Prominence]]
 - [[Ringglass]]
+- [[The Absent]]
 
 **[[Cosmology|Cosmology Index]]**
 
