@@ -15,4 +15,4 @@ Eras and events.
 
 | Entry | Path | Status | Tags | Notes |
 |-------|------|--------|------|-------|
-| The Glassfall | [[The Glassfall|events/the-glassfall.md]] | complete | catastrophe, origin | 2240 CE; the day the rings broke |
+| The Glassfall | [[The Glassfall]] | complete | catastrophe, origin | 2240 CE; the day the rings broke |

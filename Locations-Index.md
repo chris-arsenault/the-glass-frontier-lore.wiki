@@ -7,7 +7,7 @@ Regions, settlements, landmarks, and other named places across the Kaleidos syst
 
 | Entry | Path | Status | Tags | Notes |
 |-------|------|--------|------|-------|
-| Fermata Station (The Jazzocracy) | [[Fermata Station|settlements/fermata-station.md]] | complete | governance, resonance, ring-hab, fluid-reality, music | Jazz-governed ring hab; sound is load-bearing |
+| Fermata Station (The Jazzocracy) | [[Fermata Station]] | complete | governance, resonance, ring-hab, fluid-reality, music | Jazz-governed ring hab; sound is load-bearing |
 | Glasswake Relay | — | shell | trade, ring-hab | Referenced in source material; sky-caravan hub |
 
 ## Regions
