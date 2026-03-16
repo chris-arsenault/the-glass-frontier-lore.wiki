@@ -10,6 +10,7 @@ Regions, settlements, landmarks, and other named places across the Kaleidos syst
 | Sithari | [[Sithari]] | complete | mythic | surface, governance, trade, ring-era | De facto capital; largest city in the system; layered on ring-era ruins |
 | Fermata Station (The Jazzocracy) | [[Fermata Station]] | complete | marginal | governance, resonance, ring-hab, fluid-reality, music | Jazz-governed ring hab; sound is load-bearing |
 | Glasswake | — | shell | recognized | surface, trade | Surface settlement; first to reconnect with Sithari via Span Nine |
+| Pelhari | — | shell | recognized | outer-system, training, resonance | Moon of the 7th planet (water giant); Clarisant guild headquarters |
 
 ## Regions
 
