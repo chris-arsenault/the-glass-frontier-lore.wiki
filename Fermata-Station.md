@@ -1,6 +1,4 @@
 > **Type:** location | **Tags:** governance, resonance, ring-hab, fluid-reality, music, social-structure | **Region:** glass-frontier | **Alias:** The Jazzocracy
->
-> **Related:** [[Ringglass]], [[Jazzocratic Governance]]
 
 
 # Fermata Station

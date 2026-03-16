@@ -1,6 +1,4 @@
 > **Type:** event | **Tags:** catastrophe, origin | **Date:** 2240 CE
->
-> **Related:** [[The Glass Frontier]]
 
 
 # The Glassfall

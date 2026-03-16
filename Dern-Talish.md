@@ -1,6 +1,4 @@
 > **Type:** npc | **Tags:** governance, resonance, diplomacy
->
-> **Related:** *Displacement Council*, *Bloom Zones*
 
 
 # Dern Talish

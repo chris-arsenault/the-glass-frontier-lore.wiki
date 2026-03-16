@@ -1,6 +1,4 @@
 > **Type:** concept | **Tags:** governance, music, social-structure
->
-> **Related:** [[Fermata Station]]
 
 
 # Jazzocratic Governance

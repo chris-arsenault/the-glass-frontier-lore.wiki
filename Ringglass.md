@@ -1,6 +1,4 @@
 > **Type:** concept | **Tags:** resonance, materials, trade
->
-> **Related:** [[Resonance]]
 
 
 # Ringglass

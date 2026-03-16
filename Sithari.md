@@ -1,6 +1,4 @@
 > **Type:** location | **Tags:** surface, governance, trade, ring-era
->
-> **Related:** [[Ringglass]], [[Resonance]], *Tempered Accord*
 
 
 # Sithari

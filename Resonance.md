@@ -1,6 +1,4 @@
 > **Type:** concept | **Tags:** resonance
->
-> **Related:** [[Ringglass]]
 
 
 # Resonance
