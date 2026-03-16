@@ -32,6 +32,7 @@
 
 - [[Fermata Station]]
 - [[Sithari]]
+- [[The Shear]]
 
 **[[NPCs|NPCs Index]]**
 
