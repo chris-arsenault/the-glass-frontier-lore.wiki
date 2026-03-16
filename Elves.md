@@ -39,7 +39,7 @@ Across the system — in archives on Kaleidos's surface, in ring habs that had n
 
 The pattern is consistent enough that it's hard to attribute to accident. Someone went through the records. Not everywhere, and not perfectly — the elves are still in the history books, still credited with the ring, still remembered. But the personal details are gone. Individual names, family lineages, community records, cultural specifics — scraped away, leaving the broad strokes and removing the texture.
 
-The [[Echo Rivers]] tell the same story. Pre-Glassfall transmissions embedded in the planet's crystal geology show evidence of tampering — conversations that cut to silence mid-sentence, voice signatures replaced with flat harmonic hum. The rivers are hard to edit (you're working with resonance imprints distributed through kilometers of rock), and the results are imperfect. Fragments of elven speech survive in deep deposits. The *Echo Ledger Conclave* *(stub)* treats these fragments as sensitive material. Some archivists have spent careers cataloguing what was erased and what slipped through.
+The [[Echo Rivers]] tell the same story. Pre-Glassfall transmissions embedded in the planet's crystal geology show evidence of tampering — conversations that cut to silence mid-sentence, voice signatures replaced with flat harmonic hum. The rivers are hard to edit (you're working with resonance imprints distributed through kilometers of rock), and the results are imperfect. Fragments of elven speech survive in deep deposits. The [[Echo Ledger Conclave]] treats these fragments as sensitive material. Some archivists have spent careers cataloguing what was erased and what slipped through.
 
 ## What People Think <!-- Perception -->
 

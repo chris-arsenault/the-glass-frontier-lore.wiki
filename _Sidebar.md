@@ -31,12 +31,16 @@
 **[[Locations|Locations Index]]**
 
 - [[Fermata Station]]
+- [[Glasswake]]
+- [[Sable Crescent]]
 - [[Sithari]]
 - [[The Shear]]
 
 **[[NPCs|NPCs Index]]**
 
 - [[Dern Talish]]
+- [[Echo Ledger Conclave]]
+- [[Lattice Proxy Synod]]
 
 **[[History|History Index]]**
 
