@@ -51,7 +51,7 @@ This is both a strength and a vulnerability. Sithari's economic centrality depen
 
 ## Access
 
-Sithari has direct orbital access — shuttle infrastructure connecting to ring habs and the Verge. Shuttle traffic is routine. A space elevator was attempted during the Rekindling; the project was abandoned due to political prioritization rather than technical failure, and the debate about resuming it surfaces every few years.
+Sithari has direct orbital access — shuttle infrastructure connecting to ring habs. Some habs serve as entry points to the Shear for salvage crews. Shuttle traffic is routine. A space elevator was attempted during the Rekindling; the project was abandoned due to political prioritization rather than technical failure, and the debate about resuming it surfaces every few years.
 
 The city is also the terminus of major surface trade routes, including the *Keel* *(stub)* connecting to the *Sable Crescent* *(stub)*. The *Prismwell Kite Guild* *(stub)* maintains its largest surface operations hub in Sithari's eastern sprawl.
 
