@@ -9,9 +9,9 @@ They still have sails. The earliest models were literal sailing vessels with [[r
 
 ## How It Works <!-- How It Works -->
 
-The core of a kite-sail is a kinetic-band ringglass array — a set of tuned crystals that generate a momentum nullification field. Within this field, forces opposing movement are shunted into a resonance null space. The vehicle moves as if nothing is pushing back.
+The core of a kite-sail is a kinetic-band ringglass array — a set of tuned crystals that generate a momentum nullification field. Within this field, forces opposing movement are shunted into a frequency null space. The vehicle moves as if nothing is pushing back.
 
-Mid-bandwidth kinetic work. A kite-sail doesn't need a [[Tuner|Tuners]] to operate, any more than a truck needs a mechanic to drive. Arrays are tuned at manufacture and maintained periodically. Fuel — *veilfire* *(stub)* for high-energy operations, ambient resonance for light duty — sustains the field.
+Mid-bandwidth kinetic work. A kite-sail doesn't need a [[Tuner|Tuners]] to operate, any more than a truck needs a mechanic to drive. Arrays are tuned at manufacture and maintained periodically. Fuel — *Veilfire* *(stub)* for high-energy operations, ambient resonance for light duty — sustains the field.
 
 The result is a vehicle that performs in atmosphere, vacuum, and the distorted environment of [[The Shear]]. The same engine that runs a surface route can lift to orbit, dock at a ring hab, and push into a debris field.
 
@@ -21,7 +21,7 @@ The result is a vehicle that performs in atmosphere, vacuum, and the distorted e
 
 **Personal craft.** Sub-orbital or space-capable vessels owned by individuals. Upper-middle-class luxury — the equivalent of owning a nice sailboat. Comfortable enough for extended trips, not built for deep Shear or interplanetary hauls.
 
-**Commercial haulers and passenger vessels.** The [[Vantara]] fleet and independent operators. Cargo haulers running the [[The Keel]] and other trade lanes. Passenger liners between major settlements. Fast couriers. This is the backbone of system commerce.
+**Commercial haulers and passenger vessels.** The [[Vantara]] fleet and independent operators. Cargo haulers running [[the Keel|The Keel]] and other trade lanes. Passenger liners between major settlements. Fast couriers. This is the backbone of system commerce.
 
 **Shear-rated vessels.** Salvage crews, mining rigs, survey ships. Carry additional structural-band arrays for reality stabilization shielding. The Shear's resonance distortion can interfere with kinetic fields if local physics aren't anchored.
 
