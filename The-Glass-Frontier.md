@@ -1,4 +1,4 @@
-> **Type:** concept
+> **Type:** concept | **Tags:** orbital, ring-hab, salvage
 
 
 # The Glass Frontier

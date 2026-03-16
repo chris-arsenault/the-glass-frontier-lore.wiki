@@ -1,4 +1,6 @@
-> **Type:** concept
+> **Type:** concept | **Tags:** resonance, signal-freq, archives
+>
+> **Related:** [[Resonance]]
 
 
 # Echo Rivers

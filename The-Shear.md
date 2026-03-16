@@ -1,4 +1,6 @@
 > **Type:** location | **Tags:** orbital, salvage, danger, resonance
+>
+> **Related:** [[Ringglass]], [[The Glass Frontier]]
 
 
 # The Shear
