@@ -1,6 +1,6 @@
 > **Type:** concept | **Tags:** social-structure, governance, trade
 >
-> **Related:** [[Sitharian Culture]]
+> **Related:** [[Sithari]]
 
 
 # Sitharian Culture
