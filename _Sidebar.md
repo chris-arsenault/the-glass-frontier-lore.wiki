@@ -36,6 +36,8 @@
 - [[Glasswake]]
 - [[Sable Crescent]]
 - [[Sithari]]
+- [[Span Nine]]
+- [[The Keel]]
 - [[The Shear]]
 
 **[[NPCs|NPCs Index]]**
@@ -43,12 +45,15 @@
 - [[Dern Talish]]
 - [[Echo Ledger Conclave]]
 - [[Lattice Proxy Synod]]
+- [[Vantara]]
 
 **[[History|History Index]]**
 
 - [[The Glassfall]]
 
 **[[Artifacts|Artifacts Index]]**
+
+- [[Kite-sail]]
 
 **[[Creatures|Creatures Index]]**
 
