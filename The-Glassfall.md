@@ -1,4 +1,4 @@
-> **Type:** event | **Tags:** catastrophe, origin | **Date:** 2240 CE
+> **Type:** occurrence | **Tags:** catastrophe, origin | **Date:** 2240 CE
 
 
 # The Glassfall
