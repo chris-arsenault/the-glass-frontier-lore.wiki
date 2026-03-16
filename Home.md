@@ -8,6 +8,9 @@ The orbital ring around Kaleidos broke 130 years ago. The fragments — hundreds
 ## About
 
 - [[Design Principles]] — how this world is built: tone, rules, philosophy
+- [[Thematic Cores]] — the six recurring tensions that unify the world
+- [[Plot Threads]] — the five overarching narrative arcs
+- [[Narrative Loops]] — structural patterns that generate stories
 - [[World Seeds]] — ideas and texture for future development
 
 ## Meta
