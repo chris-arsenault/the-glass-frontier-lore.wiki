@@ -3,7 +3,7 @@
 
 # Gnomes
 
-Bioengineered by the [[elves|The Absent]] during the ring era. Gnomes were designed — there is no polite way around the word — to interface with the orbital ring's [[resonance|Resonance]] systems. Their biology incorporates [[ringglass|Ringglass]] at a fundamental level: crystalline structures threaded through their skeletal system and nervous tissue, grown in place rather than implanted. A gnome is, in a very literal sense, part crystal.
+Bioengineered by the [[elves|Elves]] during the ring era. Gnomes were designed — there is no polite way around the word — to interface with the orbital ring's [[resonance|Resonance]] systems. Their biology incorporates [[ringglass|Ringglass]] at a fundamental level: crystalline structures threaded through their skeletal system and nervous tissue, grown in place rather than implanted. A gnome is, in a very literal sense, part crystal.
 
 ## Biology
 

@@ -7,6 +7,7 @@
 **[[Concepts|Concepts Index]]**
 
 - [[Cultures]]
+- [[Elves]]
 - [[Fae]]
 - [[Gnomes]]
 - [[Hab-Worlder]]
@@ -18,7 +19,6 @@
 - [[Ringglass]]
 - [[Sitharian Culture]]
 - [[Species]]
-- [[The Absent]]
 
 **[[Cosmology|Cosmology Index]]**
 

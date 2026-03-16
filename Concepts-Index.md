@@ -9,7 +9,7 @@ Technology, magic, religion, governance, and other meta-level systems.
 | Ringglass | [[Ringglass]] | complete | mythic | resonance, trade, materials | Sources, grades, processing, supply chain |
 | Jazzocratic Governance | [[Jazzocratic Governance]] | complete | marginal | governance, music | Companion to Fermata Station location entry |
 | Attunement | — | shell | recognized | resonance, training | The process of learning to work with resonance |
-| The Absent | [[The Absent]] | complete | recognized | species, legend, mystery, ring-era, archives | The elves built the ring and then vanished during the Signal Famine |
+| Elves | [[Elves]] | complete | recognized | species, legend, mystery, ring-era, archives | Founding species; ring architects; vanished during the Signal Famine |
 | Humans | [[Humans]] | complete | mythic | species | Alien arrivals; largest population; neutral resonance relationship |
 | Orcs | [[Orcs]] | complete | mythic | species | Alien; beautiful, powerful; material resonance affinity |
 | Gnomes | [[Gnomes]] | complete | mythic | species, resonance, ring-era | Engineered by elves; part ringglass; natural resonance attunement |

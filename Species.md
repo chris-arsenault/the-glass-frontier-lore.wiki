@@ -11,7 +11,7 @@ All known species are roughly bipedal and person-shaped.
 
 | Species | Origin | Resonance Relationship | Status | Entry |
 |---------|--------|----------------------|--------|-------|
-| [[The Absent]] | Native | Deeply attuned; primary resonance scientists | defined | [[The Absent]] |
+| [[Elves]] | Native | Deeply attuned; primary resonance scientists | defined | [[Elves]] |
 | [[Humans]] | Alien | Neutral; trainable but no natural affinity | defined | [[Humans]] |
 | [[Orcs]] | Alien | Physical/material affinity; feel crystal-metal relationships | defined | [[Orcs]] |
 | [[Gnomes]] | Engineered (by elves) | Naturally attuned; part ringglass biology | defined | [[Gnomes]] |
