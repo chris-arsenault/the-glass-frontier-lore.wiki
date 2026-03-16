@@ -8,6 +8,7 @@
 
 - [[Cultures]]
 - [[Elves]]
+- [[Exceptional Resources]]
 - [[Fae]]
 - [[Gnomes]]
 - [[Hab-Worlder]]
@@ -15,6 +16,7 @@
 - [[Jazzocratic Governance]]
 - [[Naming Conventions]]
 - [[Orcs]]
+- [[Practical Resonance]]
 - [[Prominence]]
 - [[Ringglass]]
 - [[Sitharian Culture]]
