@@ -19,6 +19,7 @@
 - [[Practical Resonance]]
 - [[Prominence]]
 - [[Ringglass]]
+- [[Shuttered Habs]]
 - [[Sitharian Culture]]
 - [[Species]]
 - [[Tuners]]
@@ -29,11 +30,13 @@
 - [[Resonance]]
 - [[The Glass Frontier]]
 - [[The Kaleidos System]]
+- [[The Solar System]]
 
 **[[Locations|Locations Index]]**
 
 - [[Fermata Station]]
 - [[Glasswake]]
+- [[Pyre]]
 - [[Sable Crescent]]
 - [[Sithari]]
 - [[Span Nine]]
@@ -42,6 +45,7 @@
 
 **[[NPCs|NPCs Index]]**
 
+- [[Coremark]]
 - [[Dern Talish]]
 - [[Echo Ledger Conclave]]
 - [[Lattice Proxy Synod]]
@@ -49,6 +53,8 @@
 
 **[[History|History Index]]**
 
+- [[Coriolis Breach]]
+- [[Shardfall]]
 - [[The Glassfall]]
 
 **[[Artifacts|Artifacts Index]]**
