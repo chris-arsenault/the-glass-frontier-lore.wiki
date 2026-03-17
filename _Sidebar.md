@@ -33,6 +33,7 @@
 
 **[[Locations|Locations Index]]**
 
+- [[Bloom Zones]]
 - [[Fermata Station]]
 - [[Glasswake]]
 - [[Pyre]]
@@ -46,19 +47,25 @@
 
 - [[Coremark]]
 - [[Dern Talish]]
+- [[Displacement Council]]
 - [[Echo Ledger Conclave]]
 - [[Lattice Proxy Synod]]
+- [[Lira Vashtenri]]
+- [[Shear Compact]]
+- [[Tempered Accord]]
 - [[Vantara]]
 
 **[[History|History Index]]**
 
 - [[Coriolis Breach]]
+- [[Displacement]]
 - [[Shardfall]]
 - [[The Glassfall]]
 
 **[[Artifacts|Artifacts Index]]**
 
 - [[Kite-sail]]
+- [[Lira's Wall]]
 
 **[[Creatures|Creatures Index]]**
 

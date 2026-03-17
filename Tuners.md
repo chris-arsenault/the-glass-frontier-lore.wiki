@@ -61,4 +61,4 @@ At the edges of practice, Tuning gets strange:
 
 - There are habs where only Tuners are permitted to live — communities that have organized their entire social structure around resonance sensitivity.
 - There is a deep-space station, far from any planet or ring fragment, that is held together structurally by the sustained concentration of its Tuner residents. If they stop, the station fails.
-- The *Bloom Zones* *(stub)* are the ultimate test. The reality distortion there registers as overwhelming sensory noise for any Tuner. [[Gnomes]] are particularly vulnerable. The *Displacement Council* *(stub)* employs Tuners for containment work, but exposure limits are strict and the burnout rate is high.
+- The [[Bloom Zones]] are the ultimate test. The reality distortion there registers as overwhelming sensory noise for any Tuner. [[Gnomes]] are particularly vulnerable. The [[Displacement Council]] employs Tuners for containment work, but exposure limits are strict and the burnout rate is high.
