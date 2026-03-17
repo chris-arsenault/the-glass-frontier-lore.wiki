@@ -15,7 +15,7 @@ The inner world. Too hot for comfort, habitable with effort. Close enough to the
 
 ### 2. Kaleidos
 
-The homeworld. The ring. [[Sithari]]. Everything this wiki is mostly about. See [[The Kaleidos System]] and [[The Glass Frontier]].
+The homeworld. The ring. [[Sithari]]. Everything this wiki is mostly about. See [[The Glass Frontier]].
 
 **[[Threshold Station|Span Nine]]** sits at the L1 Lagrange point between Kaleidos and the sun — the [[Lattice Proxy Synod]]'s home, a pre-Glassfall station housing ring-era AI custodians.
 

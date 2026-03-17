@@ -29,7 +29,6 @@
 - [[Echo Rivers]]
 - [[Resonance]]
 - [[The Glass Frontier]]
-- [[The Kaleidos System]]
 - [[The Solar System]]
 
 **[[Locations|Locations Index]]**
