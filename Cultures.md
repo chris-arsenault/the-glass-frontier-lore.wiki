@@ -1,4 +1,4 @@
-> **Type:** concept | **Tags:** social-structure
+> **Type:** culture | **Tags:** social-structure
 
 
 # Cultures
@@ -23,5 +23,3 @@ Each culture defines distinct naming patterns — the primary species-agnostic c
 | *Open* | — | — | slot | — |
 | *Open* | — | — | slot | — |
 | *Open* | — | — | slot | — |
-
-Status: `defined` = individual entry exists. `slot` = reserved, needs development. `bucket` = catch-all category.

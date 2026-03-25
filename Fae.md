@@ -1,4 +1,4 @@
-> **Type:** concept | **Tags:** species, resonance
+> **Type:** species | **Tags:** species, resonance
 
 
 # Fae

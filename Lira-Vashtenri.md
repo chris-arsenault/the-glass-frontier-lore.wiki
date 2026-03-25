@@ -19,10 +19,10 @@ Her gnomish biology is the foundation. The crystal-laced nervous system that eve
 
 She is, by Coremark's standards, one piece of the corporation's partial redemption. Not enough to redeem them. But proof that the corporation wasn't uniformly rotten — that somewhere in the profit-driven machine, someone was doing careful work because careful work mattered.
 
-Sitharian-cultured by upbringing — the formal naming pattern, the measured speech. But her career was blue collar, her expertise was hands-on, and her contributions came from doing, not theorizing. The [[Echo Ledger Conclave]] considers her departure a personal betrayal. She considers it the most useful thing she's ever done.
+Sitharian-cultured by upbringing — the formal naming pattern, the measured speech. But her career was blue collar, her expertise was hands-on, and her contributions came from doing, not theorizing.
 
 ## History <!-- History -->
 
 After developing the containment buoy network, Lira founded the [[Displacement Council]]'s containment operations — scaling her instinctive approach into a training program. She didn't lead the Council (that was *Oram Sells* *(stub)*, then [[Dern Talish]]), but the containment methodology is hers.
 
-Her relationship with the Conclave — her original faction before Coremark recruited her — is complicated. She left the Conclave's academic resonance work for Coremark's practical operations because she wanted to do things, not study things. After the Bloom, when her containment work required the Conclave's *stillwater* *(stub)* for damping buoys, she had to negotiate with the institution she'd left. The Conclave provides the stillwater. They wish there was another way.
+After the Bloom, her containment work required [[stillwater|Stillwater]] for damping buoys. The [[Echo Ledger Conclave]] produces most of the system's stillwater supply, and they had no reason to prioritize a former refinery mechanic's requisitions. Securing that supply line — convincing an academic institution to divert resources toward an unproven containment method proposed by someone they'd never heard of — was its own battle.

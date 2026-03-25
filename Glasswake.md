@@ -1,4 +1,4 @@
-> **Type:** location | **Tags:** surface, trade, ring-era
+> **Type:** installation | **Tags:** surface, trade, ring-era
 
 
 # Glasswake
@@ -25,4 +25,4 @@ A working town that happens to be famous. The streets are dusty from the mines. 
 
 [[Span Nine]] — the relay that carried the first signal — is a landmark on the ridge between Glasswake and [[Sithari]]. Tourists hike to it. Locals use it as a reference point for directions. "Past Span Nine, take the left fork."
 
-A surface-access spur connects Glasswake to [[the Keel|The Keel]], the system's primary orbital trade lane. This makes the town a minor waypoint — not a hub, but a place where kite-sails descending from the Keel stop and crews resupply.
+A surface-access spur connects Glasswake to [[the Keel|The Keel]], the system's primary orbital trade lane. This makes the town a minor waypoint — not a hub, but a place where kites descending from the Keel stop and crews resupply.

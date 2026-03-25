@@ -1,11 +1,9 @@
-> **Type:** concept | **Tags:** species, legend, mystery, ring-era, archives
+> **Type:** species | **Tags:** species, legend, mystery, ring-era, archives
 
 
 # Elves
 
 One of the founding species of the Kaleidos system, primary architects of the [[orbital ring|The Glass Frontier]], and for centuries the most technically sophisticated civilization in the system. Then, during the [[Signal Famine|History Index]], they disappeared. Where they went, why they left, and whether "left" is even the right word are questions that 130 years of scholarship haven't answered.
-
-Older folk traditions call them "the Absent" — the people who were here and then weren't. The academic literature just calls them elves.
 
 ## Who They Were <!-- Biology -->
 
@@ -63,6 +61,6 @@ What nobody can explain:
 - Where did an entire species go during a sixty-year window?
 - Why does the historical record show signs of deliberate tampering?
 - If the elves cleaned their own records, what were they hiding — or hiding from?
-- Are there still elves in the system, somewhere, and if so — what have they been doing for 130 years?
+- Are there still elves in the system, somewhere, and if so — what have they been doing for over two centuries?
 
 The last question is the one people don't ask in polite company. It implies things about the Famine, about the [[Glassfall|The Glassfall]], and about the current state of the system that nobody is prepared to deal with.

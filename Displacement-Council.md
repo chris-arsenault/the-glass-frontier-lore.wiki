@@ -15,7 +15,7 @@ The first leader burned out quickly in the early chaos — the job was impossibl
 
 ## Operations <!-- Operations -->
 
-**Containment.** The Council's primary mission. Cordon stations around every known [[Bloom Zone|Bloom Zones]], crewed by rotating teams who monitor the zones' boundaries and deploy damping buoys when expansion threatens. The containment technology is based on *Lira's Wall* *(stub)* — stillwater resonance dampers that calm the cascade frequencies along zone boundaries. Each buoy represents *stillwater* *(stub)* that the [[Echo Ledger Conclave]] wishes were storing history instead of holding back reality tears.
+**Containment.** The Council's primary mission. Cordon stations around every known [[Bloom Zone|Bloom Zones]], crewed by rotating teams who monitor the zones' boundaries and deploy damping buoys when expansion threatens. The containment technology is based on [[Lira's Wall]] — [[stillwater|Stillwater]] resonance dampers that calm the cascade frequencies along zone boundaries. Each buoy represents [[stillwater|Stillwater]] that the [[Echo Ledger Conclave]] wishes were storing history instead of holding back reality tears.
 
 **Humanitarian.** The Council still supports displaced communities — settlement integration, resource advocacy, cultural preservation for Bloom diaspora populations.
 
@@ -29,4 +29,4 @@ The Council's neutrality is its greatest asset and its greatest constraint. Trus
 
 ## Present Day <!-- Present Day -->
 
-[[Dern Talish]] leads. Containment holds. The situation is not improving.
+[[Dern Talish]] leads. Containment holds. The zones have not contracted.

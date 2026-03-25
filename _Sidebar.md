@@ -7,21 +7,22 @@
 **[[Concepts|Concepts Index]]**
 
 - [[Cultures]]
+- [[Duskgrain]]
 - [[Elves]]
-- [[Exceptional Resources]]
 - [[Fae]]
 - [[Gnomes]]
 - [[Hab-Worlder]]
 - [[Humans]]
-- [[Jazzocratic Governance]]
+- [[Life in the System]]
+- [[Microcavities]]
 - [[Naming Conventions]]
 - [[Orcs]]
-- [[Practical Resonance]]
 - [[Prominence]]
 - [[Ringglass]]
 - [[Shuttered Habs]]
 - [[Sitharian Culture]]
 - [[Species]]
+- [[Stillwater]]
 - [[Tuners]]
 
 **[[Cosmology|Cosmology Index]]**
@@ -29,7 +30,7 @@
 - [[Echo Rivers]]
 - [[Resonance]]
 - [[The Glass Frontier]]
-- [[The Solar System]]
+- [[The Kaleidos System]]
 
 **[[Locations|Locations Index]]**
 
@@ -64,8 +65,10 @@
 
 **[[Artifacts|Artifacts Index]]**
 
-- [[Kite-sail]]
+- [[Bloom Relics]]
+- [[KITE]]
 - [[Lira's Wall]]
+- [[Resonant Instruments]]
 
 **[[Creatures|Creatures Index]]**
 

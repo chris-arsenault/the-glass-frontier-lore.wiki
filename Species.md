@@ -1,4 +1,4 @@
-> **Type:** concept | **Tags:** species
+> **Type:** species | **Tags:** species
 
 
 # Species
@@ -21,5 +21,3 @@ All known species are roughly bipedal and person-shaped.
 | *Native species 2* | Native | TBD | slot | — |
 | *Open* | — | — | slot | — |
 | *Open* | — | — | slot | — |
-
-Status: `defined` = individual entry exists. `slot` = reserved, needs development.

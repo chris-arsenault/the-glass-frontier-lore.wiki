@@ -1,4 +1,4 @@
-> **Type:** location | **Tags:** surface, resonance, archives, signal-freq
+> **Type:** geographic_location | **Tags:** surface, resonance, archives, signal-freq
 
 
 # Sable Crescent

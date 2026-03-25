@@ -1,4 +1,4 @@
-> **Type:** concept | **Tags:** social-structure, ring-hab
+> **Type:** culture | **Tags:** social-structure, ring-hab
 
 
 # Hab-Worlder

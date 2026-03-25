@@ -1,4 +1,4 @@
-> **Type:** location | **Tags:** orbital, danger, resonance
+> **Type:** geographic_location | **Tags:** orbital, danger, resonance
 
 
 # Bloom Zones

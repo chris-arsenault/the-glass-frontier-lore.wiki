@@ -1,4 +1,4 @@
-> **Type:** concept | **Tags:** species
+> **Type:** species | **Tags:** species
 
 
 # Humans
