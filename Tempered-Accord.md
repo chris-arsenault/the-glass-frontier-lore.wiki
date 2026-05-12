@@ -9,7 +9,7 @@ The Accord is four years old.
 
 ## Origin <!-- Origin -->
 
-Born from exhaustion. The *Bloom Coalition* *(stub)* proved that cooperation worked. The *Bitter Reach* *(stub)* proved that the system couldn't survive without it. The [[Shear Compact]] proved that emergency structures could become permanent. By the time the fighting stopped, the preconditions for a broader framework were already in place — they just needed someone to write them down.
+Born from exhaustion. The [[Bloom Coalition]] proved that cooperation worked. The *Bitter Reach* *(stub)* proved that the system couldn't survive without it. The [[Shear Compact]] proved that emergency structures could become permanent. By the time the fighting stopped, the preconditions for a broader framework were already in place — they just needed someone to write them down.
 
 Three institutions shaped the Accord's architecture: the [[Lattice Proxy Synod]] provided a governance model derived from AI custodian outputs, [[Vantara]] shaped the trade provisions and logistics standards, and the [[Displacement Council]] contributed the humanitarian framework and served as trusted mediator.
 

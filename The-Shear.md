@@ -13,11 +13,11 @@ Debris. [[Ringglass]] fragments ranging from dust to structures the size of buil
 
 Ships operating in the Shear are purpose-built or heavily modified. The technology is well-developed at this point — generations of refinement — but "well-developed" means "mature enough to be accessible," not "safe." The technology is mature enough to be standard equipment — ships built for the Shear come ready. The Shear kills the careless and the unlucky, not the unprepared.
 
-The deeper you go — pockets of Shear far from any hab, where debris density is highest and the resonance distortion is worst — the stranger it gets. *Deep Shear* *(stub)* is where the environment becomes genuinely alien: spatial relationships bend, distances don't behave, and things live there that don't live anywhere else.
+The deeper you go — pockets of Shear far from any hab, where debris density is highest and the resonance distortion is worst — the stranger it gets. [[Deep Shear]] is where the environment becomes genuinely alien: spatial relationships bend, distances don't behave, and things live there that don't live anywhere else.
 
 ## Salvage <!-- Economy -->
 
-The Shear is the system's richest source of [[ringglass|Ringglass]]. Fragments of the original ring — some still carrying their pre-Glassfall tuning — are scattered through it. Salvage is the Shear's primary industry and has been since the *Ratters* *(stub)* pioneered it in the 2320s.
+The Shear is the system's richest source of [[ringglass|Ringglass]]. Fragments of the original ring — some still carrying their pre-Glassfall tuning — are scattered through it. Salvage is the Shear's primary industry and has been since the [[Ratters]] pioneered it in the 2320s.
 
 Operations range from one-crew skiffs running quick grabs on the Shear's edges to industrial rigs anchored to large debris masses for long-term extraction. [[Coremark]] built its empire on the industrial end. The independents work the margins. The [[Shear Compact]] regulates both, imperfectly.
 
@@ -33,7 +33,7 @@ What kills people, roughly in order of frequency:
 
 **Structural collapse.** Debris masses that seem stable can shift, fragment, or cascade without warning. An anchored mining rig can lose its mooring. A corridor through the Shear can close.
 
-***Cthonic beasts* *(stub)*.** Things live in the Shear that have no known counterparts anywhere else in the system. They are adapted to the distorted environment in ways that suggest either long evolution within it or an origin nobody has identified. They range from nuisances to existential threats. Crews in the deep Shear carry weapons and know how to use them. The beasts are rare enough that most salvage runs don't encounter them and common enough that nobody goes in unarmed.
+**[[Cthonic beasts|Cthonic Beasts]].** Things live in the Shear that have no known counterparts anywhere else in the system. They are adapted to the distorted environment in ways that suggest either long evolution within it or an origin nobody has identified. They range from nuisances to existential threats. Crews in the deep Shear carry weapons and know how to use them. The beasts are rare enough that most salvage runs don't encounter them and common enough that nobody goes in unarmed.
 
 **Other people.** [[Coremark]] remnants, pirates operating from hidden stations, rival salvage crews willing to cut lines or jam signals. The Shear is vast and the Compact's enforcement is thin. Out past the patrolled routes, the only law is what you bring with you.
 
@@ -47,7 +47,7 @@ Crews track these the way surface settlers track storms. The [[Shear Compact]] m
 
 Most people who enter the Shear leave the same day. But some stay.
 
-Mining rigs with rotating crews operate on weeks-long cycles. Research outposts studying the Shear's resonance environment or the *Cthonic beasts* *(stub)* maintain small permanent populations. And hidden stations — pirate havens, smuggler caches, [[Coremark]] black-market operations — exist in pockets of the Shear that nobody official has charted.
+Mining rigs with rotating crews operate on weeks-long cycles. Research outposts studying the Shear's resonance environment or the [[Cthonic beasts|Cthonic Beasts]] maintain small permanent populations. And hidden stations — pirate havens, smuggler caches, [[Coremark]] black-market operations — exist in pockets of the Shear that nobody official has charted.
 
 These stations are hard to find, easy to lose, and dependent on the Shear's instability for their continued obscurity. A drift event that moves a debris mass can expose a hidden station to open space — or bury it deeper.
 
