@@ -10,11 +10,11 @@ Regions, settlements, landmarks, and other named places across the Kaleidos syst
 | Sithari | [[Sithari]] | complete | mythic | surface, governance, trade, ring-era | De facto capital; largest city in the system; layered on ring-era ruins |
 | Fermata Station (The Jazzocracy) | [[Fermata Station]] | complete | marginal | governance, resonance, ring-hab, fluid-reality, music | Jazz-governed ring hab; sound is load-bearing |
 | Glasswake | [[Glasswake]] | complete | recognized | surface, trade, ring-era | Mining town; first post-Famine reconnection; Plymouth Rock of the Rekindling |
-| Pelhari | — | shell | recognized | outer-system, training, resonance | Moon of the 7th planet (water giant); Clarisant guild headquarters |
-| Threshold Station | — | shell | recognized | orbital, ring-era, AI | Pre-Glassfall station at Lagrange point; Lattice Proxy Synod HQ |
-| Hab Meridian | — | shell | recognized | ring-hab | Ring hab; first to reconnect with Glasswake after the Famine |
+| Pelhari | [[Pelhari]] | complete | recognized | outer-system, training, resonance, trade, ring-era | Moon of the 7th planet; vertical crater city; Clarisant academy; Span Nine terminus |
+| Threshold Station | [[Threshold Station]] | complete | recognized | orbital, ring-era, AI, governance, resonance | Pre-Glassfall sun-aligned spindle at L1; Synod HQ; sealed sectors; Span Nine terminus |
+| Hab Meridian | [[Hab Meridian]] | complete | recognized | ring-hab, archives, trade, rebuilding, social-structure | Ring hab; living-history museum at hab scale; the Period Arc; first reconnection with Glasswake |
 | Ledgerfall | — | shell | marginal | surface, archives | Settlement in the Sable Crescent |
-| Thornvault | — | shell | recognized | surface, archives, resonance | Echo Ledger Conclave headquarters; castle on a canyon bridge |
+| Thornvault | [[Thornvault]] | complete | recognized | surface, archives, resonance, signal-freq, governance | Echo Ledger Conclave HQ; bridge-castle spanning an Echo River canyon; vertical depth = archive depth |
 
 ## Regions
 
@@ -35,4 +35,4 @@ Regions, settlements, landmarks, and other named places across the Kaleidos syst
 | The Keel | [[The Keel]] | complete | recognized | trade, orbital, danger, navigation | Primary orbital trade lane; ringglass production through Sithari to Ashvane |
 | Verathi | — | shell | marginal | orbital, governance | Station at center of first Accord arbitration |
 | Underlayers | — | shell | recognized | surface, ring-era, danger | Sithari's deep strata; ring-era and elven construction beneath the modern city |
-| Deep Shear | — | shell | recognized | orbital, danger, resonance | Deepest pockets of the Shear; spatial distortion, alien fauna |
+| Deep Shear | [[Deep Shear]] | complete | recognized | orbital, danger, resonance, salvage | Deepest pockets of the Shear; the hush; layered distortion; pre-Glassfall finds |

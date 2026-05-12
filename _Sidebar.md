@@ -18,6 +18,7 @@
 - [[Naming Conventions]]
 - [[Orcs]]
 - [[Prominence]]
+- [[Ratters]]
 - [[Ringglass]]
 - [[Shuttered Habs]]
 - [[Sitharian Culture]]
@@ -35,17 +36,24 @@
 **[[Locations|Locations Index]]**
 
 - [[Bloom Zones]]
+- [[Deep Shear]]
 - [[Fermata Station]]
 - [[Glasswake]]
+- [[Hab Meridian]]
+- [[Pelhari]]
 - [[Pyre]]
 - [[Sable Crescent]]
 - [[Sithari]]
 - [[Span Nine]]
 - [[The Keel]]
 - [[The Shear]]
+- [[Thornvault]]
+- [[Threshold Station]]
 
 **[[NPCs|NPCs Index]]**
 
+- [[Bloom Coalition]]
+- [[Clarisant]]
 - [[Coremark]]
 - [[Dern Talish]]
 - [[Displacement Council]]
@@ -72,5 +80,9 @@
 
 **[[Creatures|Creatures Index]]**
 
+- [[Cthonic Beasts]]
+
 **[[Ships|Ships Index]]**
+
+- [[Heavy Hauler]]
 

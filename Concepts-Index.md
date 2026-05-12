@@ -24,6 +24,6 @@ Technology, magic, religion, governance, and other meta-level systems.
 | Stillwater | [[Stillwater]] | complete | recognized | resonance, signal-freq, materials | Purified Echo River water; extraordinary data storage medium |
 | Duskgrain | [[Duskgrain]] | complete | recognized | resonance, danger, materials | Crystallized resonance; powerful and volatile |
 | Resonance Depletion | — | shell | recognized | resonance | Local field depletion and recovery |
-| Ratters | — | shell | recognized | salvage, social-structure | Independent Shear salvage crew subculture |
+| Ratters | [[Ratters]] | complete | recognized | salvage, social-structure, orbital, trade | Independent Shear salvage subculture; long-rat flotillas; sacred debt; universal distress |
 | Shuttered habs | [[Shuttered Habs]] | complete | recognized | ring-hab, governance, social-structure | Habs that refused reconnection; ranges from ascended gods to reverted tribes |
 | Glassfall showers | — | shell | recognized | orbital, danger | Periodic fine debris cascades in the Shear; increase collision risk |
