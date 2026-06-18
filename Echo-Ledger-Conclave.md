@@ -81,3 +81,13 @@ The Conclave is secure, solvent, and slightly too pleased with itself. Their exp
 The Bloom containment work has raised their profile. Before the Silent Bloom, the Conclave was a niche academic institution. Now they're a faction with practical relevance to the system's biggest ongoing crisis. Some senior archivists are uncomfortable with this. Others are enjoying it more than they'd admit.
 
 [[Lira Vashtenri]] left the Conclave to join the [[Displacement Council]], taking her resonance expertise with her. The Conclave considers this a personal betrayal dressed up as public service. Lira considers it the most useful thing she's ever done. They are both correct.
+
+The Conclave exists to read the [[Echo Rivers]] — cataloguing the pre-Glassfall fragments that surface in deep crystal, and the conspicuous gaps where something was scrubbed out.
+
+Its principal seat is in [[Sable Crescent]], where the largest river surfacing points are.
+
+Its archives proper sit deeper, at [[Thornvault]] — the vault from which its most sensitive elf-related material has twice been stolen, both thefts unsolved.
+
+It feeds recovered records to [[Stillwater]], the preservation effort that keeps what the rivers give up from decaying a second time.
+
+Through the Bloom emergency it sat in the [[Bloom Coalition]], lending archival and analytical weight until the coalition dissolved.

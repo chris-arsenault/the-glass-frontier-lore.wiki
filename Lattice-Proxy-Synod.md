@@ -47,3 +47,9 @@ The Synod is remote, neutral, and more influential than its size suggests. Their
 They are aware that this arrangement is precarious. They are also aware that it has worked for sixty years, and that the system's alternatives are worse. The Synod's institutional posture is quiet confidence — not arrogance, but the steady assurance of people who have been right enough, often enough, to earn the benefit of the doubt.
 
 The [[Tempered Accord]] relies on them. The *Continuity* *(stub)* respects them at arm's length. The [[Echo Ledger Conclave]] finds them professionally interesting and personally unnerving. Everyone else just uses the navigation data and tries not to think too hard about where it comes from.
+
+The Synod inhabits [[Threshold Station]] — a ring-era installation it occupies but does not fully control, tending custodian AIs it communicates with through ritual rather than understanding.
+
+Since the Accord it operates within the [[Tempered Accord]]'s framework, its AI-mediated data treated as a strange but valuable input to system governance.
+
+It joined the [[Bloom Coalition]] during the emergency, its custodian archives contributing to containment work until the coalition came apart.

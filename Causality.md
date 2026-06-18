@@ -2,7 +2,6 @@
 
 Cause-and-effect relationships between entities.
 
-- [[Coremark]] → [[Pyre]]
 - [[Displacement]] → [[Displacement Council]]
 - [[Shardfall]] → [[Shear Compact]]
 - [[The Glassfall]] → [[Echo Rivers]]

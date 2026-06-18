@@ -57,3 +57,11 @@ The guild's authority is broad and shallow. Most of the system recognizes the cr
 The future is not certain. Ringglass demand is climbing. The Bloom work continues. The folk tradition is growing faster than the credentialed roster in some regions. The guild is, by its own quiet admission, smaller than the system's resonance needs. The chapters are stretched. The Academy is not training new examiners fast enough.
 
 None of this is yet a crisis. The Clarisant's institutional posture has always been that the work is the answer to the questions about the work. They keep training. They keep certifying. They keep showing up.
+
+The Clarisant trains and certifies [[Tuners]] — a medical-board-style guild that gatekeeps in the name of public safety rather than dogma.
+
+It is headquartered at [[Pelhari]], from which its satellite offices reach as far as the routes allow.
+
+Its central halls sit on the surface at Pelhari, deliberately unthreatening for an institution that decides who may safely touch resonance.
+
+It lends certified Tuners to the [[Displacement Council]] for containment work, under strict exposure limits the Council is glad to honour.

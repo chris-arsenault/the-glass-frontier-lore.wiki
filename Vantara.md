@@ -37,3 +37,9 @@ The [[Ratters]] and independent operators view Vantara with the mix of resentmen
 Vantara is secure, profitable, and expanding. The Accord era has been good for them — stability means more trade, more travel, more demand for reliable logistics. Their fleet is growing. Their waystation network is extending into newly contacted far-drift ring habs. Their Chief Experience Officer is on a media tour promoting Vantara's new luxury cruise line through the scenic segments of [[The Shear]], which is either visionary or reckless depending on your risk tolerance.
 
 The company's bland competence is, in its way, a marker of civilization. Reliable infrastructure enables the system's more volatile pursuits.
+
+Vantara runs its aerial trade logistics out of [[Sithari]], the surface hub where the system's freight is brokered.
+
+Its convoys work [[the Keel|The Keel]] — the main orbital lane — which is also where its armed escorts earn their keep.
+
+It carried the [[Bloom Coalition]]'s logistics through the containment years, moving people and material the cordons couldn't.

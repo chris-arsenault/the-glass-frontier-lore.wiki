@@ -57,3 +57,13 @@ Dense, vertical, old in places you don't expect. The modern surface is clean and
 The light is equatorial and filtered through ring debris. Prismatic weather is normal here — the kind of refracting, color-shifted light that visitors find disorienting and residents stop noticing. Dawn and dusk are long, strange, and beautiful.
 
 Everyone speaks Sitharian. Everyone who doesn't learns to. The register is precise, measured, and carries an assumption of competence that can feel like warmth or condescension depending on which end of it you're on.
+
+Sithari sits on the surface of Kaleidos — the largest planetside settlement and the system's prestige register.
+
+Its wealth runs on [[ringglass|Ringglass]]: Sithari is where Shear salvage is graded, financed, and turned into respectable money.
+
+Like every major settlement it runs on [[resonance|Resonance]] — but Sithari runs on more of it, and more conspicuously, than anywhere else.
+
+Since the Accord's founding it has hosted the [[Tempered Accord]]'s standing offices — a convenience the city wields and resents in equal measure.
+
+It is the surface terminus of [[the Keel|The Keel]], where the orbital trade lane finally touches ground.

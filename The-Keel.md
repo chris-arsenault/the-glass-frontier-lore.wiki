@@ -45,3 +45,13 @@ The Keel is contested and portions are dangerous.
 Control of the Keel has been contested since it was established. During the Contested Reach, route segments changed hands three times. The Bitter Reach added new grievances. The Accord era has stabilized most of the route, but "most" is not "all."
 
 The fundamental tension is economic: the Keel is too valuable for anyone to control exclusively and too important for anyone to ignore. [[Vantara]] maintains the infrastructure but doesn't claim sovereignty. [[Sithari]] regulates the financial layer but can't police the corridor. The [[Shear Compact]] has jurisdiction over Shear segments but not the open-space portions. The result is a patchwork of overlapping authorities, gaps between them, and people who make their living in those gaps.
+
+The Keel runs through Kaleidos orbit — the main trade lane threading the inhabited ring fragments end to end.
+
+Its far arc swings out past Ashenmaw, the lonely outer anchor of the lane.
+
+At the surface end the Keel grounds at [[Sithari]], the largest market it serves.
+
+[[Glasswake]] is its other principal terminus, the first surface settlement the lane reconnected.
+
+Outbound traffic terminates at Ashvane, the far-end settlement that depends on the lane for nearly everything.

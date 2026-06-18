@@ -61,3 +61,11 @@ What nobody can explain:
 - Are there still elves in the system, somewhere, and if so — what have they been doing for over two centuries?
 
 The last question is the one people don't ask in polite company. It implies things about the Famine, about the [[Glassfall|The Glassfall]], and about the current state of the system that nobody is prepared to deal with.
+
+The elves built the orbital ring that became the [[Glass Frontier|The Glass Frontier]] — a generational megastructure project, and the single fact about them no Redaction could erase.
+
+The science of [[resonance|Resonance]] was theirs: the frequency architecture, the tuned-crystal lattice, the whole system that made the ring function as one machine. What modern practitioners use is a simplified inheritance of elven originals.
+
+The [[gnomes|Gnomes]] are an elven creation — engineered, part ringglass, born to attune to resonance in ways no other species manages naturally.
+
+They vanished across the Signal Famine, the sixty-year silence that gave a deliberate disappearance the cover of a natural one.

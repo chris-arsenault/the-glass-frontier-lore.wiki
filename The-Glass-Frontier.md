@@ -33,3 +33,7 @@ The boundary between ring and Shear is not sharp. A hab that was stable for deca
 The Glass Frontier is the defining feature of this civilization. Not Kaleidos the planet, which is one world among several in the system. The ring. It's where the oldest technology lives, where the strangest communities flourish, and where the boundaries of the possible are thinnest.
 
 It's also, still, slowly falling apart. The Shear grows. Habs that were stable for decades occasionally collapse into it. The ring is not safe. It's not tame. But it is, emphatically, alive.
+
+The Frontier still rings Kaleidos the way the old structure always did — a broken halo of habs and debris bound to the planet's orbit, circling it now as a scattered archipelago rather than a single band.
+
+It is one body among many in the [[Kaleidos system|The Kaleidos System]]: the most populous, the most fractured, and the one the rest of the system measures itself against.

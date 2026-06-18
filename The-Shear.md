@@ -57,3 +57,11 @@ The Shear is chronic — it has existed since the Glassfall, it is broadly under
 [[Bloom Zones]] are acute — man-made reality tears caused by the *The Silent Bloom* *(stub)* cascade of 2355. They can occur anywhere in Kaleidos orbit: in the Shear, adjacent to ring habs, or in otherwise clean orbital space. Where the Shear distorts resonance, Bloom Zones break reality. They are orders of magnitude more dangerous, actively expanding, and require constant containment by the [[Displacement Council]].
 
 A Bloom Zone appearing next to a stable ring hab in clean space is the nightmare scenario — and it has happened. The Shear is where you expect problems. Bloom Zones are where problems show up uninvited.
+
+The Shear hangs in Kaleidos's orbit, a turbulent band of wreckage and distorted resonance riding the same lanes the ring once occupied.
+
+It is the most dangerous stretch of Kaleidos orbit — the churning debris field where atmosphere gives way to open space.
+
+The Shear's lethal, ringglass-rich deep pockets are what made [[Coremark]] possible — a company built entirely on going where the salvage was richest and the dying easiest.
+
+It also bred the [[ratters|Ratters]]: the independent crews who work the Shear without a corporation's backing, and a whole scavenger subculture with them.

@@ -109,3 +109,9 @@ The [[Glass Frontier's|The Glass Frontier]] loosened physics manifests on this f
 - Essential labor vs. political power. The Drone keeps everyone alive and has no seat at the table.
 - Listening as virtue vs. listening as control. The highest cultural value is also the most effective tool for keeping people quiet.
 - Beauty vs. justice. Sometimes the most musically satisfying resolution isn't the fair one. The station has no mechanism for distinguishing between the two.
+
+Fermata holds a quiet orbit of Kaleidos, far enough from the busy lanes that its strange internal life goes mostly unwatched.
+
+Like any hab it depends on [[ringglass|Ringglass]] for power and structure, traded in through the same routes that bring everything else.
+
+It is one of the surviving fragments of the [[Glass Frontier|The Glass Frontier]] — a hab that came through the Glassfall intact and went its own way during the long silence that followed.

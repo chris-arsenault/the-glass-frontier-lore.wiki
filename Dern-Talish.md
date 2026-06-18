@@ -26,3 +26,9 @@ Her neutrality during the Bitter Reach is the foundation of her authority. The C
 - Keeps a collection of small objects recovered from Bloom Zone perimeters — not relics, just debris. A child's toy. A door handle. A clock that still ticks at the wrong speed.
 - Her hand tremor is worse when she's tired. She compensates by keeping her right hand in her pocket or wrapped around a cup. Most people who meet her think she's just reserved. The cordon crews know what it means.
 - Speaks three languages fluently and understands fragments of two more, including one that linguists cannot identify. She picked it up from Echo River exposure during a containment operation.
+
+As First Threshold she leads the [[Displacement Council]] — responsible for every containment cordon around every Bloom Zone in the system.
+
+She was born in the mid-drift habs of the [[Glass Frontier|The Glass Frontier]] and evacuated as a child during the displacement — a Bloom refugee who grew up to run the cordons.
+
+Twenty years of cordon work put her inside more [[Bloom Zones]] than almost anyone alive — and left her with the tremor to prove it.

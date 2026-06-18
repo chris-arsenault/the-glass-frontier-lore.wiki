@@ -26,3 +26,9 @@ Some settlements have built around surfacing points. Others avoid them deliberat
 The Echo Rivers are Kaleidos's accidental archive — a phenomenon specific to the planet's surface, where crystal dust has had two centuries to saturate the geology. Ring habs have their own versions of residual memory, but nothing quite like the rivers. They preserve fragments of a civilization that otherwise exists only in salvaged hardware and half-understood ruins. For historians and archivists, they're invaluable. For everyone else, they're eerie — a reminder that the ground itself remembers things the living have forgotten.
 
 Some people find comfort in them. Some find grief. The rivers are indifferent to human interpretation.
+
+The rivers are a [[resonance|Resonance]] phenomenon: signal-band imprints conducted through crystal-laced rock and water rather than any flowing thing.
+
+What they carry are pre-Glassfall transmissions — fragments of voices and signal from before the ring broke, surfacing decades and centuries out of their own time.
+
+Their richest surfacing points are in [[Sable Crescent]], where the deepest crystal deposits hold the clearest fragments.
