@@ -68,6 +68,9 @@
 
 **[[History|History Index]]**
 
+- [[Bloom Coalition Dissolved]]
+- [[Bloom Coalition Formed]]
+- [[Bloom Coalition Hands Off Cordons]]
 - [[Coremark Disgraced]]
 - [[Coremark Expands]]
 - [[Coremark Founded]]

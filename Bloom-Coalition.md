@@ -54,4 +54,10 @@ The Coalition's institutional inheritance is split.
 
 The Coalition is sometimes invoked rhetorically in present-day politics: as a model when cooperation is needed, as a warning when emergency powers are being expanded. The invocations are mostly empty. The Coalition was a specific institution for a specific crisis, and the conditions that produced it were not replicable on purpose. It worked because the alternative was worse. It dissolved because the alternative was, eventually, better.
 
+By 2380 the factions improvising against the Bloom agreed the response needed one head. A five-page charter, signed at an unrecorded meeting in [[Sithari]], stood the Coalition up as a unified command — with a dissolution clause built in from the first day.
+
+In 2384 it handed the physical cordons to the new [[Displacement Council]], keeping only the cross-faction coordination — the politics of holding cooperation together while the system drifted back toward fighting.
+
+It dissolved on schedule in 2396 — not bitterly, just spent. The Council had absorbed the work; the coordination role had decayed into formalities. The Hand of the Coalition title was retired, and the protocols waited twenty-seven years for the [[Tempered Accord]] to borrow them.
+
 When the Coalition finally dissolved, the disputes it had frozen came back sharper than before — the Bitter Reach, the betrayal of a cooperation people had briefly believed in.

@@ -2,6 +2,9 @@
 
 | Entry | Type | Prominence | Tags |
 |---|---|---|---|
+| [[Bloom Coalition Dissolved]] | incident | — |  |
+| [[Bloom Coalition Formed]] | incident | — |  |
+| [[Bloom Coalition Hands Off Cordons]] | incident | — |  |
 | [[Coremark Disgraced]] | incident | — |  |
 | [[Coremark Expands]] | incident | — |  |
 | [[Coremark Founded]] | incident | — |  |
