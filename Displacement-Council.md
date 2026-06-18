@@ -27,3 +27,7 @@ The Council's neutrality is its greatest asset and its greatest constraint. Trus
 ## Present Day
 
 [[Dern Talish]] leads. Containment holds. The zones have not contracted.
+
+The Council's whole purpose is the [[Bloom Zones]]: cordoning them, watching them, and holding the line that keeps the distortion from spreading.
+
+It maintains [[Lira's Wall]] — the containment system the cordons are built around — as its single most important piece of infrastructure.

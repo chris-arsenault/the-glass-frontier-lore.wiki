@@ -73,3 +73,5 @@ Interplanetary travel uses [[KITE]] technology. Transit times planet-to-planet:
 - Fast scout ships can cut these significantly
 
 The system is compressed enough that no destination is truly remote — just inconvenient. Lithren is the farthest, and even that is a week's journey, not a season's.
+
+Everything in the system runs on [[resonance|Resonance]] — the ambient energy that permeates every body in it, from the surface to the outer worlds.

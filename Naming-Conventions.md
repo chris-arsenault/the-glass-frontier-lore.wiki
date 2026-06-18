@@ -291,3 +291,7 @@ These cultures are defined but their naming conventions haven't been established
 | *Spiritual/druid* | TBD | Possibly nature-epithet influenced, but distinct from fae epithets |
 | *Hyper-religious* | TBD | Liturgical naming? Theophoric elements? |
 | *Syndicate* | TBD | Code names? Earned names like orc mononyms but darker? |
+
+[[Sitharian|Sitharian Culture]] naming is the most formal register documented here, all lineage and standing.
+
+[[Hab-worlder|Hab-Worlder]] naming is the counterweight — practical, hab-rooted, and indifferent to surface prestige.

@@ -35,3 +35,5 @@ The downside is overexposure. Gnomes are more sensitive to resonance disruption 
 Gnomes are distributed across the system, found wherever resonance work happens — which is everywhere. They are overrepresented in technical fields and underrepresented in politics, a pattern that gnomes themselves are divided on whether to address. Some see it as a natural consequence of their strengths. Others see it as the system quietly steering them back toward the function they were designed for.
 
 Gnomish communities exist, particularly in settlements built around major ringglass processing operations, but gnomes don't have a species-level homeland. Like most species in the system, their primary identity is cultural.
+
+Gnomes are attuned to [[resonance|Resonance]] by design — part ringglass themselves, they read and work it with an ease no other species matches.

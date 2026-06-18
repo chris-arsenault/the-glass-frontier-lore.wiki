@@ -51,3 +51,7 @@ Outsiders are visible for years. A Tuner who comes to Pelhari for mastery traini
 Pelhari is a working city built around an institution it does not entirely belong to. The Academy is part of the city's identity; the city is not part of the Academy's identity, and the asymmetry is well understood. The miners would still mine. The wrights would still build. The terminus port would still receive Span traffic. The Academy needs Pelhari more than Pelhari needs the Academy, and the Academy is grown-up enough to admit it most of the time.
 
 The sky turns. The terraces light and dim. The work continues.
+
+Pelhari orbits Vastine, far enough out that its independence was never really in question.
+
+It holds the midpoint of [[Span Nine]], the relay that keeps the old conduit's signal coherent across the gap.

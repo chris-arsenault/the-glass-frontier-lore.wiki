@@ -23,3 +23,7 @@ A working town that happens to be famous. The streets are dusty from the mines. 
 [[Span Nine]] — the relay that carried the first signal — is a landmark on the ridge between Glasswake and [[Sithari]]. Tourists hike to it. Locals use it as a reference point for directions. "Past Span Nine, take the left fork."
 
 A surface-access spur connects Glasswake to [[the Keel|The Keel]], the system's primary orbital trade lane. This makes the town a minor waypoint — not a hub, but a place where kites descending from the Keel stop and crews resupply.
+
+Glasswake sits on the surface of Kaleidos — one of the two settlements that first reconnected when the long silence broke.
+
+It has held its stretch of coast since the early Famine, a surface town that kept its lights on through the worst of the isolation.

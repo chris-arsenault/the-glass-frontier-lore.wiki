@@ -35,3 +35,7 @@ The ceiling is real, though. Abstract resonance work — frequency architecture,
 Orcs are distributed across the system without a single species-level homeland or cultural center. Like humans, their primary identity is cultural rather than biological — an orc raised Sithari is Sithari first and orc second. Unlike humans, orcs are numerous enough to be common but not so numerous as to be the default, which means being orc is still *something* in a way that being human mostly isn't.
 
 The lack of a cultural center combines with the species' natural conservatism to produce a recognizable pattern: orc communities, wherever they form, tend to become self-reinforcing. The traditions are maintained. The standards are upheld. New arrivals are welcomed if they meet those standards and quietly frozen out if they don't. This isn't hostility — orcs will tell you it's quality control, and they'll mean it — but the practical effect is that orc-majority communities are some of the most stable settlements in the system and some of the slowest to respond when stability stops being what's needed. An orc neighborhood in a city that's changing around it will be the last block to adapt and the first to wonder why nobody else values doing things properly anymore.
+
+Orcs have lived across the [[Glass Frontier|The Glass Frontier]] since the colony era, woven into ring society long before it broke.
+
+They carry a marked affinity for [[ringglass|Ringglass]] — a material resonance sense that makes good orc salvagers and better orc smiths.

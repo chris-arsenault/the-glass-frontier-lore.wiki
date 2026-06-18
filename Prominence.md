@@ -28,3 +28,5 @@ Five tiers, from least to most widely known:
 Prominence shapes what people talk about and what they've never heard of. A merchant on the Keel knows about [[Vantara]] (renowned) and [[resonance|Resonance]] (mythic) but has probably never heard of [[Fermata Station]] (marginal) unless they've been there. A Tuner on Fermata knows the station intimately but might not know the name of any specific [[Bloom Zone|Bloom Zones]] buoy operator — that knowledge lives at a different scale.
 
 The practical effect is that most people's knowledge has hard boundaries. Mythic concepts are shared context across the entire system. Everything below that is progressively more local, more specialized, more dependent on having been in the right place or the right trade. Two people from opposite ends of the system can discuss the Glassfall. They probably can't discuss each other's neighborhoods.
+
+Even how far a name travels is, in this system, a [[resonance|Resonance]] matter: word moves along the same crystal-bound channels everything else does, and fades the same way with distance.

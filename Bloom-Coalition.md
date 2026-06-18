@@ -53,3 +53,5 @@ The Coalition's institutional inheritance is split.
 **The cultural memory** is broader and harder to measure. The Coalition's eighteen years of forced cooperation produced a generation of operators who had worked across faction lines on a mission that mattered. Many of them are still alive in 2438 CE — old now, retired or near it, scattered across the system. Where they have continued to be active they have been disproportionately involved in the kind of cross-faction work the Accord makes possible. The Coalition is over. The people are not.
 
 The Coalition is sometimes invoked rhetorically in present-day politics: as a model when cooperation is needed, as a warning when emergency powers are being expanded. The invocations are mostly empty. The Coalition was a specific institution for a specific crisis, and the conditions that produced it were not replicable on purpose. It worked because the alternative was worse. It dissolved because the alternative was, eventually, better.
+
+When the Coalition finally dissolved, the disputes it had frozen came back sharper than before — the Bitter Reach, the betrayal of a cooperation people had briefly believed in.

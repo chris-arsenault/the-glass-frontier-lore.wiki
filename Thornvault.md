@@ -49,3 +49,5 @@ The Vault has been the Conclave's headquarters for one hundred and thirty years.
 The Vault is open to visitors with business and inhospitable to visitors without. Authentication clients come through the high road and are received at the upper entrance. Scholars on standing permission make their way to whichever gallery their work requires. The general public, if it shows up — which it does, occasionally — is given a polite tour of the visitor galleries and sent on its way. The Conclave is not unfriendly. It is not, in any sense the general public would recognize, friendly.
 
 The work continues. The records grow. The river keeps surfacing. Thornvault keeps listening.
+
+Thornvault sits within [[Sable Crescent]] — the deep, defensible archive where the Conclave keeps what it least wants stolen, and twice has been.

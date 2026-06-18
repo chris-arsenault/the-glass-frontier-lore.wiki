@@ -23,3 +23,7 @@ Sitharian-cultured by upbringing — the formal naming pattern, the measured spe
 After developing the containment buoy network, Lira founded the [[Displacement Council]]'s containment operations — scaling her instinctive approach into a training program. She didn't lead the Council (that was *Oram Sells* *(stub)*, then [[Dern Talish]]), but the containment methodology is hers.
 
 After the Bloom, her containment work required [[stillwater|Stillwater]] for damping buoys. The [[Echo Ledger Conclave]] produces most of the system's stillwater supply, and they had no reason to prioritize a former refinery mechanic's requisitions. Securing that supply line — convincing an academic institution to divert resources toward an unproven containment method proposed by someone they'd never heard of — was its own battle.
+
+Lira Vashtenri designed [[Lira's Wall]] — the containment architecture that made the Bloom Zones survivable, built from scratch by someone who left the archives to do it.
+
+She built her containment operation into what became the [[Displacement Council]], and has run inside it ever since.

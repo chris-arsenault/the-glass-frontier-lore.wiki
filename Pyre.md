@@ -17,3 +17,7 @@ Pyre is one of the most dangerous and valuable sites in the system. The Bloom Zo
 It is also a rich source of [[Bloom relics|Bloom Relics]] and [[duskgrain|Duskgrain]]. The same reality distortion that makes Pyre lethal also produces artifacts of narrow-bandwidth power that don't exist anywhere else. [[Coremark]]'s black market operations include runs into Pyre's periphery — former employees who know the refinery's layout navigating the warped interior for salvage that commands extraordinary prices.
 
 The name is what Coremark crews called the facility. When the cascade hit and the refinery burned with pale resonance fire visible across the mid-drift, the name took on its other meaning. The name has carried both meanings since.
+
+Pyre is where it started: the refinery whose overload tipped the Silent Bloom into cascade. Its name is a sentence now.
+
+What's left of it holds a dead orbit of Kaleidos, a wreck nobody salvages and nobody approaches.

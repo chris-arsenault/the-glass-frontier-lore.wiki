@@ -27,3 +27,5 @@ The political impact was immediate. Shardfall became the argument for regulation
 "Shardfall" entered common usage as shorthand for reckless salvage operations. In the Accord era, citing Shardfall in a policy debate is the equivalent of invoking a well-known industrial disaster — everyone knows what you mean. The debris field itself was eventually extracted by the hab mining collective after Drossmark was expelled under political pressure. The site is unremarkable now. The name survived the place.
 
 Drossmark Industries did not survive the Contested Reach. The political fallout from Shardfall, combined with escalating Reach-era conflicts, broke the company. Its assets were absorbed by competitors, its personnel scattered across smaller operations. The name is remembered only in connection with the event that killed it.
+
+The deaths at Shardfall turned public opinion against unregulated salvage and produced the [[Shear Compact]] — regulation written in the aftermath of a disaster.

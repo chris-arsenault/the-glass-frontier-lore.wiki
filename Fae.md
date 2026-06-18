@@ -35,3 +35,7 @@ Fae populations are smaller than most other species, partly due to the biologica
 They are found across the system but tend to cluster in settlements with good accommodation infrastructure. Fae-majority communities are rare but exist, usually in ring habs where the original designers (or subsequent inhabitants) built coherence-supporting resonance fields into the structure. These habs are valued by fae out of proportion to their other qualities — a mediocre hab with good coherence architecture is better than a prosperous one without it.
 
 The fae relationship with the system's other engineered species — gnomes — is complicated. Both were made. Both live with the consequences. But gnomes were given a gift (attunement) while fae were given a burden (dislocation). The solidarity is real but asymmetric.
+
+The fae depend on the [[gnomes|Gnomes]] — the best coherence aids are gnomish-made, an economic tie neither engineered species is quite comfortable with.
+
+More fundamentally they depend on [[resonance|Resonance]] itself: the fields in their coherence aids are the prosthetic that makes a coherent life possible.

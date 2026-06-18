@@ -29,3 +29,9 @@ The one near-universal visual marker is posture. Hab-Worlders move differently i
 "Hab-Worlder" is the broadest cultural bucket in the system. It says "I grew up in a can" and nothing more specific. Some Hab-Worlders embrace it as a shared identity. Others consider it reductive — they're from *their* hab, not from "habs" generically. The label is most useful to surface-dwellers, who use it to mean "not from here," and least useful to Hab-Worlders themselves, who know exactly how much internal variation it papers over.
 
 The one context where the label carries unambiguous weight is the Bloom displacement. Hab-Worlders who lost their habs during the Silent Bloom share a specific subset of the identity: people who know what it means to lose a sealed environment. The Displacement Council draws heavily from this population, and the phrase "I'm Hab-Worlder" carries a different resonance when spoken by someone whose hab no longer exists.
+
+Hab-worlder culture was born in the [[Glass Frontier|The Glass Frontier]] — sixty years of sealed, self-sufficient habs each becoming its own small world.
+
+It is still strongest there, in the ring fragments where being from a hab means something specific about who you trust and how you live.
+
+Its sharpest expression survives in the [[shuttered habs|Shuttered Habs]] — the fragments that refused reconnection and kept their isolation on purpose.

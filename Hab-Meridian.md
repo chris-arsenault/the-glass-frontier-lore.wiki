@@ -63,3 +63,7 @@ Hab Meridian in 2438 CE is one of the most stable institutions in the system. Th
 There is a small ongoing argument, mostly internal, about whether the Period Arc should be expanded to preserve later founding-era developments — the 2310s, the 2320s, the early Contested Reach period. The argument has not been resolved. The hab's institutional disposition is conservative; the existing arc covers the founding decade, and the decade is what matters most, and expansion would dilute the focus. The argument will continue. The hab will continue.
 
 The signal Aless Vorrith answered in 2305 is still played, daily, in the radio room she once worked in, by people whose grandparents knew her. The conversation is forty-three minutes long. Visitors who want to hear the whole thing have to schedule a slot. Most do.
+
+Hab Meridian rides Kaleidos orbit, one of the larger surviving fragments and an early, deliberate experiment in reconnection.
+
+Its first formal tie was to [[Glasswake]] — the embassy exchange that became a model for how a ring hab and a surface settlement could deal as equals.

@@ -7,3 +7,5 @@ Purified [[Echo River|Echo Rivers]] water. In its raw state, Echo River water ca
 The result is an effectively infinite storage medium. A vial of stillwater can hold more data than a conventional crystal array ten times its size, because the suspended crystal particulate provides a three-dimensional lattice of microscopic storage surfaces. Writing data to stillwater requires signal-band Tuning. Reading it back requires the same. The medium is fragile — contamination, resonance spikes, or temperature extremes corrupt the contents — but for archival purposes, nothing else comes close.
 
 The [[Echo Ledger Conclave]] is the largest consumer. The [[Lattice Proxy Synod]] uses it to record AI custodian outputs that don't survive transfer to conventional media. Black market stillwater with pre-purification content — original Echo River voices still intact — commands extreme prices from collectors.
+
+Stillwater grew out of the work on the [[Echo Rivers]] — the same impulse to keep what surfaces from being lost again, turned toward the deep reservoirs.

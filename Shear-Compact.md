@@ -23,3 +23,7 @@ The Compact formed in 2358 CE, directly from the [[Bloom Coalition]]'s emergency
 The Compact is the Accord's proof of concept. Before the Accord existed, the Compact demonstrated that emergency cooperation could become permanent regulation. Its charter became the legal template for the Accord's governance provisions. Its mediation process became the model for the Accord's dispute resolution.
 
 It is also, increasingly, tested. Ringglass demand is growing. The Compact's extraction limits slow supply. Someone is always making the argument that safety standards are too conservative — the same argument [[Coremark]] made before Pyre, in different words, from different mouths. "That's what they said about Pyre" still works as a response. It won't work forever.
+
+The Compact exists to regulate the [[Shear|The Shear]] — charting working zones, certifying operators, and trying to make a lethal industry survivable.
+
+That includes the [[ratters|Ratters]], the independent crews it would rather license than chase, with uneven success.

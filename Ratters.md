@@ -53,3 +53,7 @@ The three layers — gear, cant, marks — are not separable. A Ratter wearing t
 There are tens of thousands of Ratters. The exact figure is not knowable; the Compact has tried to count them and given up. They are the system's working majority in the Shear and the cultural template for independent salvage everywhere it happens. Their ships range from immaculate to held-together-by-rumor. Their economic position is precarious by design. Their political relevance is greater than their numbers suggest because they have, for forty years, refused to consolidate.
 
 The subculture is not romantic about itself. Ratters die in the Shear at rates that surface people do not believe when told. The work is hard, the margins are thin, and the long-rat structure is fragile under stress. But the structure has held. The debts get paid. The distress calls get answered. The next generation of skiff captains is already learning the cant.
+
+Ratters work the [[Shear|The Shear]] — independent salvage crews, no corporation behind them, taking the risks for the whole take.
+
+The boldest push into the [[deep Shear|Deep Shear]], where the grade is highest, the charts run out, and [[Coremark]] territory is best avoided.

@@ -35,3 +35,7 @@ Other cultures have opinions about the Sithari. The opinions are remarkably cons
 - They are, grudgingly, often right about institutional design. This makes the condescension worse, not better.
 
 Sithari who travel outside the capital region learn quickly that "I'm from the capital" can close as many doors as it opens. The smart ones learn to read the room. Those who don't adapt find their cultural prestige complicates rather than helps.
+
+Sitharian culture is the culture of [[Sithari]] — the surface city whose habits became the system's idea of prestige.
+
+It is densest in the city itself, where lineage, register, and standing are read in how a person speaks before they say anything.

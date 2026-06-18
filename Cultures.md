@@ -20,3 +20,7 @@ Each culture defines distinct naming patterns — the primary species-agnostic c
 | *Open* | — | — | slot | — |
 | *Open* | — | — | slot | — |
 | *Open* | — | — | slot | — |
+
+[[Hab-worlder|Hab-Worlder]] culture is one of the major registers catalogued here.
+
+So is [[Sitharian|Sitharian Culture]] culture, the system's prestige register.

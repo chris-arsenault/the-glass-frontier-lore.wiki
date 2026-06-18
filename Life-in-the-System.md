@@ -31,3 +31,7 @@ The infrastructure accounts for the improbable. Building codes in most settlemen
 The eighth dimension modifying the configuration of your hallway and resulting in a flooded living room is not a crisis. It's a Tuesday. There is a form. Your insurance covers it if you filed the right paperwork. The repair crew has seen worse. The structures — civic, legal, architectural — exist because this kind of thing happens frequently enough to be anticipated but rarely enough to remain surprising.
 
 This is not chaos. It's a civilization that has learned to build its systems with tolerance for the unexpected, because the alternative is building systems that break every time reality hiccups.
+
+Daily life across the system rests on [[resonance|Resonance]]: it lights the lamps, warms the rooms, and moves the ships.
+
+And on [[ringglass|Ringglass]], the crystal that makes resonance usable — which is why salvage rights are a matter people kill over.

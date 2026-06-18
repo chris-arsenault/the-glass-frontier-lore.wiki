@@ -65,3 +65,5 @@ And resonance is frequency-specific. A piece of ringglass tuned for structural r
 ## Who Controls It
 
 Nobody controls resonance itself — it's ambient, like weather. But the supply chain for refined ringglass is a different matter. See [[Ringglass]].
+
+Resonance travels through [[ringglass|Ringglass]] — through crystal, crystal-laced rock, and crystal-bearing water — and fades fast away from it, which is why all resonance technology is ringglass technology.

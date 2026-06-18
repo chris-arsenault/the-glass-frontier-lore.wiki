@@ -23,3 +23,7 @@ A zone can appear next to a stable ring hab in clean orbital space. This is the 
 The Bloom Zones near Kaleidos have known causes — [[Coremark]]'s overload at [[Pyre]], the *Span replication experiment* *(stub)*. But Bloom-identical reality tears have manifested in the *Fracture* *(stub)*'s asteroid belt, thousands of kilometers from Kaleidos. The Fracture has its own ancient history of destruction — a shattered planet, cosmically older than the ring's collapse.
 
 Why is the Bloom there? Why not anywhere else? Those who look closely are deeply concerned. Most people either don't believe it or don't care. The connection is one of the system's open questions with no satisfying answer.
+
+The Bloom Zones sit in Kaleidos's orbit, clustered across the mid-drift ring fragments where the cascade first took hold.
+
+Their outer edge reaches toward the Fracture, where the distortion is worst and the cordons thinnest.

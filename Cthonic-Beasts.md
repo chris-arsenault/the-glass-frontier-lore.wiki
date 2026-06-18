@@ -63,3 +63,7 @@ The bounty hunters do not constitute a faction. They are an economic niche with 
 The Cthonic beasts are part of the working environment of the Shear. Crews work around them. Hunters work against them. Researchers work on them. The bestiary expands. The bounties get posted and answered. The largest dragons drift across decades of records. The choir-things, when they appear, are recorded by anyone who survives the encounter and the recordings are paid for.
 
 The beasts are not going away. The Deep continues to open onto somewhere. Whatever is on the other side continues to send things through. The crews who work the Shear regard this as the situation rather than the problem, and they regard the situation as theirs to live in.
+
+The cthonic beasts live in the [[Shear|The Shear]], things that took to the distorted resonance the way other creatures take to weather.
+
+They are worst in the [[deep Shear|Deep Shear]], where salvage crews tell the stories that keep new hands from going alone.

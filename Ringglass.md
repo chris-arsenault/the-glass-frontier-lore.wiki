@@ -39,3 +39,7 @@ Turning raw ringglass into something useful is a physical process, not a mystica
 Ringglass is not running out — the debris field is vast and surface deposits are deep. But high-grade material is finite and getting harder to find. The easy Shear salvage was picked over decades ago. The richest surface deposits are claimed and defended. And intact ringglass, by definition, can't be manufactured; there's only what the original builders made.
 
 This creates a slow squeeze. Aggregate stays cheap. Refined stays profitable but competitive. And intact pieces become rarer and more valuable with every year that passes.
+
+Ringglass is what makes [[resonance|Resonance]] usable: the medium that concentrates and channels an energy that is otherwise too diffuse to work.
+
+The richest supply is salvaged from the [[Shear|The Shear]], which is why the debris field is the most contested ground in the system.

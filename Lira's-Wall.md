@@ -17,3 +17,5 @@ Lira's Wall proved that the Bloom could be stopped. Before the first buoy deploy
 The [[Bloom Coalition]] almost didn't approve the deployment. The buoys required stillwater — the Conclave's most valuable archival medium, irreplaceable in the quantities needed. Committing it to containment meant choosing the present over the past. The Conclave recognized the need. They have not stopped wishing there was another way.
 
 Every buoy deployed is stillwater that isn't preserving history. The [[Displacement Council]] maintains the network. The Conclave supplies the stillwater. The tension between these two needs — containment and preservation — is one of the system's quietest and most consequential ongoing negotiations.
+
+Lira's Wall depends on [[Stillwater]] — the deep-water resonance reservoir that gives the containment field something stable to anchor against.

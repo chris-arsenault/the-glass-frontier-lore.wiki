@@ -21,3 +21,5 @@ The refugees brought something besides need: expertise. They had lived in the re
 "I'm from [hab name]" carries weight even when the hab no longer exists. Bloom diaspora communities maintain identity around what they lost — a craft, a tradition, a food that now only exists in memory and practice. The [[Displacement Council]] draws heavily from these communities, and the phrase "Bloom survivor" carries a specific kind of authority in containment work.
 
 The Displacement is the system's most recent mass trauma. Everyone alive remembers it or knows someone who lived through it. It is not history — it is current events, still unfolding, still producing consequences.
+
+The mass evacuation it forced is what called the [[Displacement Council]] into being — an emergency body that never got to stop being one.

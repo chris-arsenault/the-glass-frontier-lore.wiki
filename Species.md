@@ -18,3 +18,7 @@ All known species are roughly bipedal and person-shaped.
 | *Native species 2* | Native | TBD | slot | — |
 | *Open* | — | — | slot | — |
 | *Open* | — | — | slot | — |
+
+[[Humans]] are one of the system's peoples catalogued here — the largest population, with a neutral relationship to resonance.
+
+The [[elves|Elves]] are another — the founding species, vanished, and still the largest gap in the record.

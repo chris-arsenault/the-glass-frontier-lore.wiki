@@ -17,3 +17,7 @@ This ubiquity means humans don't have a strong species-level identity the way so
 Neutral. Humans can learn, but the learning curve is steep and the ceiling is lower than it is for naturally attuned species. The best human resonance practitioners are genuinely skilled — but they'll never feel the resonance landscape the way a gnome does, and they know it.
 
 This produces two reactions: a pragmatic culture of tool-building (if you can't feel it directly, build instruments that translate it into something you can read) and an occasional chip-on-the-shoulder competitiveness with attuned species that is mostly good-natured and occasionally not.
+
+Humans are the majority on the surface, [[Sithari]] chief among their settlements.
+
+They are spread thickly through the [[Glass Frontier|The Glass Frontier]] too — arrivals who were integrated into ring society and outlasted the ring.

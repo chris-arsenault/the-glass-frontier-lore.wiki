@@ -37,3 +37,5 @@ The Accord is young, fragile, and untested. Four years of relative stability doe
 ## Present Day
 
 The Accord holds. The ducks are fine. Whether either condition is permanent remains to be seen.
+
+The Accord keeps its standing offices at [[Sithari]] — convenient, central, and a constant low irritation to a city that would rather not host anyone's authority but its own.

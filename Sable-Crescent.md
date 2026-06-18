@@ -19,3 +19,5 @@ The people are used to hearing things. Background murmur from the rivers is part
 Wet, warm, and acoustically strange. Sound carries differently here — the crystal-saturated ground reflects and channels it. Conversations in a canyon can be heard from the rim. A shout across a marsh arrives distorted, mixed with harmonic undertones from the substrate. [[Tuners]] who visit the Crescent describe the resonance landscape as "loud" — not overwhelming, but dense with information that takes practice to filter.
 
 The light at dusk is distinctive. Exposed crystal strata in the canyon walls catch the setting sun and refract it through the mist rising from the swamps. The locals call it glasslight. Tourists come to see it. The [[Echo Ledger Conclave]] built their headquarters to face it.
+
+Sable Crescent is a surface region of Kaleidos — and the place where the Echo Rivers surface most clearly, which has shaped everything about it.
