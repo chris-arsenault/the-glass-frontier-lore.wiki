@@ -1,8 +1,5 @@
 > **Type:** species | **Tags:** species
 
-
-# Humans
-
 Alien arrivals. Humans reached the Kaleidos system around 2050 CE, during the height of the ring era, and were integrated into the existing multi-species civilization built by the [[elves|Elves]] and others. They were not the first non-native species to arrive, and their integration was unremarkable by the standards of the time — the ring-era civilization was already multi-species and accustomed to new additions.
 
 ## Biology
@@ -15,7 +12,7 @@ Humans represent the largest single population in the system, partly because the
 
 This ubiquity means humans don't have a strong species-level identity the way some smaller populations do. A human's primary identity is cultural — [[Sithari|Cultures]], [[Hab-Worlder|Cultures]], syndicate, independent — rather than biological. Most humans don't think about being human very often. There are too many of them for it to feel distinctive.
 
-## Relationship with Resonance <!-- Resonance -->
+## Relationship with Resonance
 
 Neutral. Humans can learn, but the learning curve is steep and the ceiling is lower than it is for naturally attuned species. The best human resonance practitioners are genuinely skilled — but they'll never feel the resonance landscape the way a gnome does, and they know it.
 

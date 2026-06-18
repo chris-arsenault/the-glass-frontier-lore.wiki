@@ -1,21 +1,8 @@
+# Artifacts Index
 
-# Artifacts
-
-Unique relics and common resonance-tech items.
-
-## Relics
-
-| Entry | Path | Status | Prominence | Tags | Notes |
-|-------|------|--------|------------|------|-------|
-| Lira's Wall | [[Lira's Wall]] | complete | recognized | resonance, danger | Stillwater damping buoy network; first containment device |
-| Compact Charter | — | shell | recognized | governance, trade | Shear Compact founding document; first system-wide regulatory framework |
-| Bloom Relics | [[Bloom Relics]] | complete | recognized | resonance, danger | Pre-Glassfall artifacts and new Bloom Zone reality-distortion relics |
-
-## Common
-
-| Entry | Path | Status | Prominence | Tags | Notes |
-|-------|------|--------|------------|------|-------|
-| KITE | [[KITE]] | complete | renowned | transport, resonance, kinetic-freq, trade | General motive engine; momentum nullification; flitters to capital class |
-| Resonant Instruments | [[Resonant Instruments]] | complete | recognized | resonance, music | Ringglass-free mid-band resonance; rare skilled players; closest to elven capability |
-| Crystal-core lantern | — | shell | mythic | ringglass, household, kinetic-freq | Common household light source; everyone has one |
-| Tuning compass | — | shell | renowned | ringglass, navigation, signal-freq | Resonance-based navigation tool |
+| Entry | Type | Prominence | Tags |
+|---|---|---|---|
+| [[Bloom Relics]] | artifact | recognized | resonance, danger |
+| [[KITE]] | resource | renowned | transport, resonance, kinetic-freq, trade |
+| [[Lira's Wall]] | artifact | recognized | resonance, danger |
+| [[Resonant Instruments]] | resource | recognized | resonance, music |

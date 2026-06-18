@@ -1,13 +1,10 @@
 > **Type:** installation | **Tags:** trade, orbital, salvage, danger, navigation
 
-
-# The Keel
-
 The system's primary trade lane — an orbital route connecting [[ringglass|Ringglass]] production zones in [[The Shear]], major refinement facilities, [[Sithari]], and *Ashvane* *(stub)* at the far end. The Keel was the first major trade route re-established after the Signal Famine, and it remains the single most important corridor for bulk commerce in the Kaleidos system.
 
 The name comes from its shape on a navigation chart — a long central spine with subsidiary routes branching off like ribs. A ship on the Keel is following the spine. A ship heading to a secondary destination peels off at one of the branch points.
 
-## Geography <!-- Geography -->
+## Geography
 
 The Keel is not a road. It's a corridor through orbital space — a navigable path through the ring, skirting Shear zones, connecting the major nodes where things are produced, refined, and consumed. The route threads between ring habs, passes through managed Shear corridors where debris has been cleared or stabilized, and includes several transition points between orbital and surface-access zones.
 
@@ -19,7 +16,7 @@ Key nodes along the Keel:
 
 Transit time end-to-end depends on the vessel. A fast courier makes it in days. A heavy cargo hauler takes weeks. The route is well-charted and well-serviced — [[Vantara]] maintains navigation beacons, refueling stations, and waystations along its length.
 
-## Economy <!-- Economy -->
+## Economy
 
 What moves on the Keel:
 
@@ -31,7 +28,7 @@ What moves on the Keel:
 
 **People.** Passenger traffic on the Keel is substantial. Workers, merchants, migrants, tourists. [[Vantara]] runs scheduled passenger service along the full route.
 
-## Dangers <!-- Dangers -->
+## Dangers
 
 The Keel is contested and portions are dangerous.
 
@@ -43,7 +40,7 @@ The Keel is contested and portions are dangerous.
 
 **Lawlessness.** Portions of the Keel are far enough from any settlement or hab to be effectively ungoverned. The [[Tempered Accord]]'s jurisdiction is theoretical in these zones. Disputes are settled by the parties involved, which sometimes means negotiation and sometimes means something else.
 
-## Tensions <!-- Tensions -->
+## Tensions
 
 Control of the Keel has been contested since it was established. During the Contested Reach, route segments changed hands three times. The Bitter Reach added new grievances. The Accord era has stabilized most of the route, but "most" is not "all."
 

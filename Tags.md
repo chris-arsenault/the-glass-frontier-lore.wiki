@@ -1,80 +1,45 @@
+# Tags
 
-# Tag Taxonomy
-
-Controlled vocabulary for entry frontmatter `tags` field. Tags describe **what an entry is about** — topics, themes, domains. They do not reference specific entities (use the `related` field for that; see CLAUDE.md).
-
-**New tags must be added to this file before use.** If an existing tag covers the concept, use it. If not, add the new tag here with a clear definition, then use it.
-
-## Location Type
+Controlled vocabulary for entry tags.
 
 | Tag | Meaning |
 |-----|---------|
-| `ring-hab` | A habitat on the Glass Frontier ring fragments |
-| `surface` | Located on Kaleidos's planetary surface |
-| `orbital` | In orbit, the ring, or the Shear |
-| `outer-system` | Beyond Kaleidos orbit |
-
-## Physics & Environment
-
-| Tag | Meaning |
-|-----|---------|
-| `fluid-reality` | Physics/reality is loosened or mutable at this location |
-| `resonance` | Involves the resonance energy system |
-| `structural-freq` | Low-band resonance; reinforcement, building |
-| `kinetic-freq` | Mid-band resonance; motion, heat, force |
-| `signal-freq` | High-band resonance; communication, data, memory |
-| `danger` | High-risk environment or situation |
-
-## Materials & Trade
-
-| Tag | Meaning |
-|-----|---------|
-| `ringglass` | Involves ringglass as a material or commodity |
-| `materials` | Physical resources, raw or processed |
-| `trade` | Commerce, supply chains, economics |
-| `salvage` | Shear salvage operations, scavenging |
-| `household` | Everyday items, domestic technology |
-
-## Governance & Society
-
-| Tag | Meaning |
-|-----|---------|
-| `governance` | Political systems, authority structures, law |
-| `social-structure` | Class, caste, citizenship, social hierarchy |
-| `diplomacy` | Inter-faction or inter-settlement negotiation |
-| `military` | Armed forces, warships, defense |
-| `activism` | Political resistance, reform movements |
-
-## Culture & Knowledge
-
-| Tag | Meaning |
-|-----|---------|
-| `music` | Music as cultural or structural force |
-| `religion` | Belief systems, spiritual practice |
-| `cosmology` | The fundamental order of reality; metaphysics of resonance, the Three Forms, the wider cosmic order |
-| `archives` | Record-keeping, history preservation, memory |
-| `training` | Education, apprenticeship, attunement learning |
-| `ecology` | Environmental stewardship, conservation |
-| `navigation` | Wayfinding, piloting, route knowledge |
-| `species` | Intelligent species, biology, racial characteristics |
-| `legend` | Passed into myth; historicity debated by general population |
-| `mystery` | Unexplained gaps, unsolved questions, active investigation |
-
-## Technology & Origin
-
-| Tag | Meaning |
-|-----|---------|
-| `ring-era` | Predates the Glassfall; original builder technology |
 | `AI` | Artificial intelligence, custodian systems |
-| `transport` | Ships, trade routes, logistics infrastructure |
-
-## History
-
-| Tag | Meaning |
-|-----|---------|
+| `activism` | Political resistance, reform movements |
+| `archives` | Record-keeping, history preservation, memory |
 | `catastrophe` | Destructive events |
-| `founding` | Origin events, establishment |
-| `isolation` | Signal Famine era disconnection |
+| `cosmology` | The fundamental order of reality; metaphysics of resonance, the Three Forms, the wider cosmic order |
+| `danger` | High-risk environment or situation |
+| `diplomacy` | Inter-faction or inter-settlement negotiation |
 | `divergence` | Cultural drift between isolated communities |
-| `rebuilding` | Reclamation-era reconnection and reconstruction |
+| `ecology` | Environmental stewardship, conservation |
+| `fluid-reality` | Physics/reality is loosened or mutable at this location |
+| `founding` | Origin events, establishment |
+| `governance` | Political systems, authority structures, law |
+| `household` | Everyday items, domestic technology |
+| `isolation` | Signal Famine era disconnection |
+| `kinetic-freq` | Mid-band resonance; motion, heat, force |
+| `legend` | Passed into myth; historicity debated by general population |
+| `materials` | Physical resources, raw or processed |
+| `military` | Armed forces, warships, defense |
+| `music` | Music as cultural or structural force |
+| `mystery` | Unexplained gaps, unsolved questions, active investigation |
+| `navigation` | Wayfinding, piloting, route knowledge |
+| `orbital` | In orbit, the ring, or the Shear |
 | `origin` | Origin story or inciting incident for current state |
+| `outer-system` | Beyond Kaleidos orbit |
+| `rebuilding` | Reclamation-era reconnection and reconstruction |
+| `religion` | Belief systems, spiritual practice |
+| `resonance` | Involves the resonance energy system |
+| `ring-era` | Predates the Glassfall; original builder technology |
+| `ring-hab` | A habitat on the Glass Frontier ring fragments |
+| `ringglass` | Involves ringglass as a material or commodity |
+| `salvage` | Shear salvage operations, scavenging |
+| `signal-freq` | High-band resonance; communication, data, memory |
+| `social-structure` | Class, caste, citizenship, social hierarchy |
+| `species` | Intelligent species, biology, racial characteristics |
+| `structural-freq` | Low-band resonance; reinforcement, building |
+| `surface` | Located on Kaleidos's planetary surface |
+| `trade` | Commerce, supply chains, economics |
+| `training` | Education, apprenticeship, attunement learning |
+| `transport` | Ships, trade routes, logistics infrastructure |

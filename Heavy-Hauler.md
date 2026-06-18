@@ -1,13 +1,10 @@
 > **Type:** transport | **Tags:** trade, transport, ringglass, kinetic-freq, orbital, navigation
 
-
-# Heavy Hauler
-
 The industrial cargo vessel class that moves bulk goods along [[the Keel|The Keel]] and the outer-system trade routes. Heavy haulers are the largest civilian [[kite|KITE]]-driven vessels in regular commercial service: slow by deliberate choice, sturdy by necessity, and load-bearing for nearly the entire system's bulk economy. [[Vantara]] operates the largest fleet; independent operators run the rest. A heavy hauler is the unglamorous backbone of orbital civilization.
 
 The class is not a single design. It is a recognizable shape and a set of working specifications that several yards build to, with regional and operator variations. What unites the class is what the class is for: moving a lot of mass through a lot of distance reliably enough that the schedule almost always holds.
 
-## What They Carry <!-- Operations -->
+## What They Carry
 
 Most heavy haulers, most of the time, are moving one of four cargoes.
 
@@ -21,7 +18,7 @@ Most heavy haulers, most of the time, are moving one of four cargoes.
 
 A working hauler usually carries mixed cargo, broken into bays, with the bays bulkheaded against each other for both physical and resonance separation. A hauler running a single cargo type for a single buyer is a chartered run and is rare enough to attract notice.
 
-## Construction <!-- Mechanics -->
+## Construction
 
 A heavy hauler is built around its [[kite|KITE]] arrays and its cargo capacity, in that order. Everything else — crew quarters, sensors, hull configuration — is laid out around the two structural priorities.
 
@@ -33,7 +30,7 @@ The cargo holds are modular and rebuildable. A hauler's interior layout can be r
 
 The bridge is small. The crew quarters are surprisingly comfortable. Heavy hauler crews live aboard for weeks at a time on long-leg runs, and the operating economics support reasonable habitation: galleys, common rooms, individual cabins, sometimes a small library or training room. A hauler crew on a routine run does not work continuously; the kite arrays handle most of the active piloting, and the crew rotates through monitoring, maintenance, and rest. Crews tend to be middle-aged and stable. A long-running hauler crew may have been together for fifteen or twenty years.
 
-## Crew <!-- People -->
+## Crew
 
 A typical hauler runs with a crew of eight to twelve. The roster is consistent across operators.
 
@@ -53,15 +50,15 @@ A **cargo officer** handles loading, securing, manifest verification, and the sm
 
 The crew shape varies. The numbers do not vary much.
 
-## Escort <!-- Tensions -->
+## Escort
 
-Heavy haulers do not, in general, fly alone through dangerous space. The Keel's pirated stretches, the outer-system routes past the [*Fracture|The Kaleidos System* *(stub)*], and any run that passes near known [[Coremark]] operating zones are flown with armed escort.
+Heavy haulers do not, in general, fly alone through dangerous space. The Keel's pirated stretches, the outer-system routes past the *Fracture* *(stub)*(../../cosmology/kaleidos-system.md), and any run that passes near known [[Coremark]] operating zones are flown with armed escort.
 
 Vantara operates the largest escort fleet — purpose-built armed kites that fly in formation with chartered haulers — and offers escort as a service to independents at standard rates. Independent escort operators exist and compete. The market is structured enough that a hauler captain planning a run knows roughly what escort the run will require and roughly what it will cost.
 
 The relationship between hauler crews and escort crews is professionally formal and culturally distant. They eat at different mess halls when in port. They party at different bars. They marry each other at lower rates than the general working-spacer population. The cultural separation is partly a function of the different temperaments the two jobs select for — haulers are patient and methodical, escorts are alert and aggressive — and partly a function of long-standing institutional preference for keeping the two functions distinct. The arrangement holds and works.
 
-## Variants <!-- Description -->
+## Variants
 
 The heavy hauler class has several named subtypes that crews and operators recognize:
 
@@ -73,7 +70,7 @@ The heavy hauler class has several named subtypes that crews and operators recog
 
 **The Ring-Tender.** A smaller subtype operating on the short routes between adjacent ring habs. Limited deep-space capability; built for repeated short runs. Sometimes argued to be a separate class rather than a hauler variant; the argument is academic.
 
-## Present Day <!-- Present Day -->
+## Present Day
 
 Heavy haulers are doing what they have always done. The fleet is large, stable, slowly evolving, and quietly profitable. Vantara is expanding cautiously. Independents are holding their own. The Keel sees increasing traffic year over year as the system's economic activity grows. The escort economy is steady. The pirate problem is ongoing and managed.
 

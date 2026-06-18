@@ -1,13 +1,10 @@
 > **Type:** concept | **Tags:** salvage, social-structure, orbital, trade
 
-
-# Ratters
-
 The independent salvage subculture of [[the Shear|The Shear]]. Ratters are the working majority of Shear salvage by ship-count and the minority by tonnage — small crews, fast ships, marginal profits, and a working identity that has held together for nearly forty years across hundreds of vessels and several economic eras. They pioneered Shear salvage in the 2320s. They survive [[Coremark]] by being smaller, faster, and more numerous. They tolerate the [[Shear Compact]] because the Compact tolerates them.
 
 The name is old, originally an insult, and now carried with the kind of stubborn pride that working people develop when an outsider's word for them turns out to be useful.
 
-## Flotillas <!-- Structure -->
+## Flotillas
 
 The basic operational unit is the **flotilla**: a loose grouping of independent ships working a Shear region together under a senior captain known as a **long-rat**. The long-rat is not an employer; the flotilla's ships are not under contract. The long-rat earns the position by knowing the region better than anyone else in it, by holding the contacts that move salvage profitably, and by being someone the other captains in the flotilla can trust enough to share intel with.
 
@@ -17,7 +14,7 @@ Long-rats are not appointed and not elected. They emerge. A captain who consiste
 
 A typical Ratter ship runs three to six crew. The largest carry ten or twelve and are essentially small industrial operations on a hull. The smallest are two-person skiffs that do quick-grab runs on the Shear's accessible edges and never go deeper than their fuel allows. Ratters call their ships **skiffs** regardless of size, which non-Ratters find ridiculous and the Ratters find correct.
 
-## The Code <!-- Culture -->
+## The Code
 
 There is no written Ratter code. There are two unwritten obligations that hold the subculture together across every disagreement about everything else.
 
@@ -31,7 +28,7 @@ The rule has been tested. There are documented cases — names attached, dates k
 
 Beyond these two obligations, Ratter culture is anything-goes. Claim rules are local to flotillas and frequently disputed. Coremark relationships range from open hatred to pragmatic fence-trading. Compact attitudes range from grudging respect to active sabotage. The two obligations hold. The rest is up to the crew.
 
-## Ports <!-- Geography -->
+## Ports
 
 There is no Ratter capital. The subculture lives in a constellation of independent stations scattered through the Shear's accessible edges and the near-orbital periphery — old habs partially recolonized, small custom-built waystations anchored to stable debris masses, repurposed pre-Glassfall installations whose owners no longer exist to object.
 
@@ -39,7 +36,7 @@ Each waystation has its own character. **Skiffmoor** is a Ratter-built station o
 
 The stations are not coordinated. Each is run by whoever runs it — usually a long-rat who has retired from active flying, or a former captain who took on the station because nobody else would. The waystations trade with each other through Ratter traffic and trade out into the larger system through whichever surface settlements are friendliest. [[Glasswake]]'s dock fringe is the most common public-facing port for Ratter business; the Compact's office is uptown, and the Ratters keep their dealings downhill from it.
 
-## Identity <!-- Culture -->
+## Identity
 
 A Ratter is visible across the system within seconds. The identity is layered.
 
@@ -51,7 +48,7 @@ A Ratter is visible across the system within seconds. The identity is layered.
 
 The three layers — gear, cant, marks — are not separable. A Ratter wearing the gear but not speaking the cant is suspect. A speaker of the cant without the gear is a journalist or a tourist or a problem. The combination is the credential, and it is not easily faked.
 
-## Present Day <!-- Present Day -->
+## Present Day
 
 There are tens of thousands of Ratters. The exact figure is not knowable; the Compact has tried to count them and given up. They are the system's working majority in the Shear and the cultural template for independent salvage everywhere it happens. Their ships range from immaculate to held-together-by-rumor. Their economic position is precarious by design. Their political relevance is greater than their numbers suggest because they have, for forty years, refused to consolidate.
 

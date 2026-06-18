@@ -1,9 +1,6 @@
 > **Type:** resource | **Tags:** resonance, trade, materials
 
-
-# Microcavities
-
-## How It Works <!-- How It Works -->
+## How It Works
 
 Sealed [[ringglass|Ringglass]] cells engineered with internal chambers where standing resonant waves are maintained at high density. Each microcavity is a small, self-contained energy store — the resonance inside is locked in place by the cell's geometry and the integrity of its seal. Cracking the seal releases the stored energy in a controlled burst, converting standing waves into usable kinetic-band output far more efficiently than drawing from an ambient field.
 

@@ -1,9 +1,6 @@
 > **Type:** resource | **Tags:** resonance, danger, materials
 
-
-# Duskgrain
-
-## How It Works <!-- How It Works -->
+## How It Works
 
 A crystallized substance found in [[Bloom Zones]] and occasionally in deep [[Shear|The Shear]] pockets. Duskgrain forms where narrow-bandwidth resonance has been sustained for extended periods — it's essentially resonance energy that has solidified into a physical material. The grains are small (rarely larger than a seed), dark, and produce a faint harmonic hum that [[Tuners]] describe as unsettling.
 

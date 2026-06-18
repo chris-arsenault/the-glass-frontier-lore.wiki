@@ -1,13 +1,10 @@
 > **Type:** geographic_location | **Tags:** orbital
 
-
-# The Kaleidos System
-
 Eight planets orbiting a star the elves named in their own language. Everyone else just calls it the sun. The system is compact by cosmic standards — the outermost planet's orbit would fit inside the inner reaches of a larger star's domain — which makes interplanetary travel practical. One planet to the next is a day's transit at minimum, a week for the farther runs. Fast scout ships cut that. Cargo haulers add to it.
 
 Population centers are not exclusively planet-bound. Ring habs, orbital stations, deep-space facilities, and [[Threshold Station|Span Nine]] at the Kaleidos-sun Lagrange point all host significant communities. But the big population centers are planetary or lunar.
 
-## The Planets <!-- Description -->
+## The Planets
 
 ### 1. *Crucible* *(stub)*
 
@@ -59,13 +56,13 @@ Theories abound. A species with radically different biology. Technology that mad
 
 Research stations operate on and around Lithren. The population is tiny — scientists, archaeologists, and the support infrastructure they need. Getting there takes nearly a week. The isolation is the point for some and the deterrent for others.
 
-## Deep Space <!-- Mechanics -->
+## Deep Space
 
 The spaces between planets are not empty. Deep-space stations, military outposts, research facilities, and less legitimate operations dot the interplanetary void. A space casino here. A military listening post there. A smuggler's cache. A [[Clarisant]] retreat for advanced resonance training far from any planetary resonance field.
 
 Population centers are not exclusively planetary. The system is a network, not a set of isolated worlds.
 
-## Transit <!-- Applications -->
+## Transit
 
 Interplanetary travel uses [[KITE]] technology. Transit times planet-to-planet:
 

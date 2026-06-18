@@ -1,13 +1,10 @@
 > **Type:** installation | **Tags:** surface, archives, resonance, signal-freq, governance
 
-
-# Thornvault
-
 The headquarters of the [[Echo Ledger Conclave]]. A literal bridge-castle: a single immense stone span across the deepest canyon in the [[Sable Crescent]], with the Conclave's halls, archives, and residences built into and across the span itself. The [[Echo River|Echo Rivers]] runs at the canyon's base. The Vault listens down into the water.
 
 Thornvault is the Conclave. The Conclave's satellite offices in [[Sithari]] and elsewhere are postings; Thornvault is the institutional center, the deep archive, and the place every senior archivist eventually spends years living in. The structure is older than the Conclave by a margin nobody has measured.
 
-## The Span <!-- Atmosphere -->
+## The Span
 
 The canyon is roughly four hundred meters across at the span's narrowest point and approaches a kilometer deep. The original bridge — a single arched span of pale stone — is pre-Glassfall and possibly older. No surviving record describes its construction. The arch is unbroken stone, joined by methods that current masonry cannot reproduce. The bridge has held weather, earthquake, and the long centuries since the Famine without visible degradation.
 
@@ -17,7 +14,7 @@ The whole structure is layered vertically. **The upper galleries** hold recent r
 
 The architecture is functional and beautiful in roughly equal measure. The crystal inlays in the gallery walls are practical resonance dampening, but they also throw the canyon's reflected light through the halls in patterns that change through the day. The buttresses are structural, but their growth pattern from the bridge's underside makes the lower archive look, from the river, like a hanging forest. The Conclave is aware of the building's beauty and has not, to anyone's knowledge, ever commented on it in writing.
 
-## The Approach <!-- Mechanics -->
+## The Approach
 
 Thornvault has two practical approaches.
 
@@ -27,7 +24,7 @@ Thornvault has two practical approaches.
 
 There is no third approach. The canyon walls are not climbable in any practical sense at the Vault's location, and the airspace above the canyon has [[resonance|Resonance]] properties that interfere with [[kite|KITE]] operation in ways pilots find sufficiently uncomfortable to avoid. The Conclave's predecessors chose the site for these features and the Conclave maintains the choice.
 
-## Daily Life <!-- Culture -->
+## Daily Life
 
 Thornvault houses, at any given time, between two and three hundred resident archivists, plus support staff, students, and the occasional outside scholar on standing permission to consult specific records. The residences are along the eastern half of the upper bridge. The dining halls, the libraries, the lecture rooms, and the conservatory greenhouse (which the Conclave maintains for reasons that are functional, theoretical, and aesthetic in roughly that order) occupy the central span.
 
@@ -35,7 +32,7 @@ The Vault's working rhythm is set by the canyon's light. The reading galleries f
 
 The lower galleries operate on a different schedule. The river-facing halls work in shifts, because the Echo River does not surface material on a daily cycle and the listening posts are staffed around the clock. The lower-gallery archivists are a distinct subculture within the Conclave — quieter, more nocturnal, more comfortable in the company of fragments than people. They eat at odd hours. They surface to the upper galleries for specific consultations and disappear back down. The senior Conclave leadership treats them with the careful respect that any institution shows to the people who do its most specialized and least pleasant work.
 
-## What Is Held <!-- Mechanics -->
+## What Is Held
 
 The Vault's holdings are extensive and not fully catalogued. The Conclave has spent ninety years cataloguing them and estimates that the work is roughly two-thirds complete.
 
@@ -45,7 +42,7 @@ Alongside the transcription archive are the verified pre-Glassfall artifacts the
 
 The deepest holdings — material in the lower galleries that has not been moved upward and probably will not be — include sequences from the *Disappearance* *(stub)* period that the Conclave has classified as unreleased. The classification is not formally secret. The material is available to credentialed researchers who file the right request and accept the right conditions. The Conclave's quiet position is that some of what surfaced in those years was not meant for general circulation and is better held than published. The position is not universally shared inside the Conclave. The argument is old and has not been resolved.
 
-## Present Day <!-- Present Day -->
+## Present Day
 
 The Vault has been the Conclave's headquarters for one hundred and thirty years. It has expanded, in small increments, throughout that period, but its essential architecture — the original pre-Glassfall span, the layered galleries above and below, the deep listening halls at the river's edge — has not changed. The canyon's light still moves through the galleries. The river still surfaces material in the deep halls. The senior archivists still meet in the late afternoon to argue about who gets to see what.
 

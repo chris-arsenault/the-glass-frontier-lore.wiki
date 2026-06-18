@@ -1,9 +1,6 @@
 > **Type:** resource | **Tags:** resonance, signal-freq, materials
 
-
-# Stillwater
-
-## How It Works <!-- How It Works -->
+## How It Works
 
 Purified [[Echo River|Echo Rivers]] water. In its raw state, Echo River water carries resonance imprints — fragments of pre-Glassfall data encoded in the crystal particulate suspended in the flow. With careful filtration and resonance stabilization, the water can be cleaned of its historical content while retaining its extraordinary capacity to hold signal-band information.
 

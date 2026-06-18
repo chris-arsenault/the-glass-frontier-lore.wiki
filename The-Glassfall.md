@@ -1,7 +1,4 @@
-> **Type:** incident | **Tags:** catastrophe, origin | **Date:** 2140 CE
-
-
-# The Glassfall
+> **Type:** incident | **Tags:** catastrophe, origin
 
 In 2140 CE, the orbital rings broke.
 
@@ -11,7 +8,7 @@ The ring didn't vanish. It broke apart — enormous sections cracking free and d
 
 On the surface of Kaleidos, the damage was different. Debris rained down as showers of crystal fragments and dust — dangerous, but not extinction-level. The real destruction was systemic. The rings had been the backbone of the colony's infrastructure: power distribution, climate regulation, communication, orbital logistics. All of it, gone.
 
-## The Cause <!-- Cause -->
+## The Cause
 
 Nobody knows. Not with certainty.
 
@@ -21,7 +18,7 @@ Who did it, and why, is the subject of over two centuries of speculation, invest
 
 Most people have stopped expecting an answer. The Glassfall is history now — the kind that shapes everything but that nobody alive experienced firsthand. It matters the way an earthquake matters: not as a mystery to solve, but as the reason the landscape looks the way it does.
 
-## The Aftermath <!-- Aftermath -->
+## The Aftermath
 
 What followed the Glassfall was worse than the event itself. Communication infrastructure collapsed, plunging settlements — both on the surface and across the ring's surviving habs — into isolation. The period that followed, roughly sixty years of fragmented, disconnected survival, is called the Signal Famine.
 

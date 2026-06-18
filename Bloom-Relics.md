@@ -1,9 +1,6 @@
 > **Type:** artifact | **Tags:** resonance, danger
 
-
-# Bloom Relics
-
-## Significance <!-- Significance -->
+## Significance
 
 Pre-Glassfall artifacts of exceptional power are individually unique and don't constitute a "resource" in the trade sense — they are found, not manufactured. But they circulate through the system's economy as objects of extreme value, and a few categories deserve mention.
 

@@ -1,6 +1,6 @@
 **[[Home]]**
 
-[[Timeline]] | [[Tags]]
+[[Timeline]] | [[Tags]] | [[Causality]]
 
 ---
 

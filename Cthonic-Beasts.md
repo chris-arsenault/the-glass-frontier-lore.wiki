@@ -1,13 +1,10 @@
 > **Type:** creature | **Tags:** danger, orbital, resonance, ecology, mystery
 
-
-# Cthonic Beasts
-
 The collective name for the wide and unrelated family of creatures that live in [[the Shear|The Shear]]. Cthonic beasts have no single body plan, no single ancestor, and no clear taxonomic relationship to any other life in the system. They are grouped by where they live, not by what they are.
 
 Bestiaries divide them into convenient working categories — drift-eels and shellbacks and the rest — but the categories are habits and habitats, not lineages. What unifies the beasts is the place they inhabit, the impossible features they share, and the open question of where they came from.
 
-## What They Have In Common <!-- Atmosphere -->
+## What They Have In Common
 
 A Cthonic beast can be three meters long or three hundred. It can be silicate or fleshy or filamentary, single-bodied or distributed, ambulatory or sessile, predator or grazer or something stranger. None of this constrains the category. The unifying features are narrower.
 
@@ -19,7 +16,7 @@ A Cthonic beast can be three meters long or three hundred. It can be silicate or
 
 The combination of features — the eyes, the mouths, the wrongness — is consistent across the entire Cthonic taxonomy. It is the only thing that is.
 
-## Known Types <!-- Description -->
+## Known Types
 
 The working bestiary is large and growing. The categories below are the best-documented.
 
@@ -41,7 +38,7 @@ The working bestiary is large and growing. The categories below are the best-doc
 
 Beyond these are the dozens of smaller categories, the regional variants, and the named individuals. New types continue to be documented. The bestiary is not closed.
 
-## Where They Come From <!-- Mechanics -->
+## Where They Come From
 
 The deep-runners and the senior Ratters and the [[Tuners]] who have worked the Deep for a long time will tell you what the beasts are. The beasts are not from here. The [[Deep Shear]] opens onto somewhere else, and what crosses through stays. The deeper a beast is found, the more obviously alien it is — the recursive volumes of the inner Deep are full of things whose body plans do not match anything that could have evolved in this system, whose sensory apparatus suggests environments nobody has charted, whose biology does not survive removal from the distortion in stable form.
 
@@ -51,7 +48,7 @@ The deep-runners regard the institutional position with the polite tolerance tha
 
 The rift between practical certainty and academic caution is a real cultural divide in the system. Researchers who have spent enough time in the Deep tend to move toward the deep-runners' position; senior academics who have not, tend to defend the institutional caution. The conversation will probably continue until someone publishes evidence that the institutions cannot decline to evaluate. So far, nobody has.
 
-## Hunting and Bounty <!-- Operations -->
+## Hunting and Bounty
 
 Most crews who deal with Cthonic beasts deal with them by avoiding them. Standard Shear practice is detect, divert, and stay quiet. A working dampening rig and a careful Tuner can keep a ship from being interesting to most of the beasts most of the time.
 
@@ -61,7 +58,7 @@ The named bounties produce a recurring pattern. A dragon takes a ship. The hab a
 
 The bounty hunters do not constitute a faction. They are an economic niche with traditions. Some are Ratters. Some are former Compact operators. Some are independents who do this and nothing else. They share information about the beasts they hunt as freely as they share anything, which is sometimes generously and sometimes not at all. The senior hunters are recognized at sight across the system and treat the recognition with the same mixture of pride and inconvenience that any other small fame produces.
 
-## Present Day <!-- Present Day -->
+## Present Day
 
 The Cthonic beasts are part of the working environment of the Shear. Crews work around them. Hunters work against them. Researchers work on them. The bestiary expands. The bounties get posted and answered. The largest dragons drift across decades of records. The choir-things, when they appear, are recorded by anyone who survives the encounter and the recordings are paid for.
 

@@ -1,13 +1,10 @@
 > **Type:** installation | **Tags:** ring-era, resonance, signal-freq, orbital
 
-
-# Span Nine
-
 A shining white filament stretching from [[Sithari]] to [[Pelhari]] and [[Threshold Station]], visible to the naked eye as an impossibly thin luminous thread against the sky. Span Nine is a pre-Glassfall hardline communication conduit — a physical connection between Kaleidos's surface and two of the system's most important off-world installations, maintained across orbital distances that should make a fixed link impossible.
 
 The name comes from a marking at each terminus connection point. Whether "Nine" indicates this is one of a numbered series (with the other eight destroyed, lost, or undiscovered), or whether the symbol has been misread entirely — it could be a numeral, a glyph, or a designation in a language nobody speaks anymore — is the subject of mild academic debate and zero practical concern. It's what's on the label. Nobody had a better name. It stuck.
 
-## How It Works <!-- Mechanics -->
+## How It Works
 
 Nobody knows.
 
@@ -17,7 +14,7 @@ Efforts to interact with the filament directly do not go well. Not violently —
 
 Intent matters. The Span appears to distinguish between incidental contact and purposeful interference. How is a question the [[Lattice Proxy Synod]] has been investigating for decades without meaningful progress.
 
-## Significance <!-- Significance -->
+## Significance
 
 Span Nine was rediscovered during the Rekindling, after the Signal Famine ended and settlements began looking up and noticing what had been glowing in the sky for sixty years without anyone understanding what it was. Once its function as a communication conduit was established, it became essential infrastructure almost overnight.
 

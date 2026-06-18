@@ -1,13 +1,10 @@
 > **Type:** geographic_location | **Tags:** orbital, danger, resonance, salvage
 
-
-# Deep Shear
-
 The deepest pockets of [[the Shear|The Shear]], where the resonance distortion that characterizes ordinary Shear work passes a threshold and the local laws of distance, angle, and volume begin to behave like suggestions. The Deep Shear is not a region in the geographical sense — it is a property of pockets, scattered through the Shear's interior, identifiable mostly after you have already entered one. Operators know they are in the Deep when the noise drops away.
 
 The Deep Shear is the source of the most valuable salvage in the system and the destination of more lost ships than any other identifiable hazard. Both facts are responsible for its traffic.
 
-## The Hush <!-- Atmosphere -->
+## The Hush
 
 The Shear is a loud environment by resonance standards — ambient distortion at high amplitudes, spikes, tides, the constant interference of debris masses crossing each other's fields. The Deep Shear is quiet. The boundary between ordinary Shear and Deep Shear is marked, for [[Tuners]], by a sudden hush: the ambient noise drops, the instruments lag for minutes before their telemetry catches up, and the crew's resonance-sensitive members go still in a way that experienced captains learn to watch for.
 
@@ -15,7 +12,7 @@ The hush is the only reliable boundary marker. Instruments do not detect the cro
 
 The hush is not silence. It is the sound of resonance withdrawing — the way a room feels when somebody important has just stopped speaking. The Ratters call it **the listen** because it feels less like noise dropping and more like something attentive having arrived. The Clarisant calls it the Deep Threshold and has standard protocols for it. The Deep-runners, who work in it for a living, just call it the Deep.
 
-## What Goes Wrong <!-- Mechanics -->
+## What Goes Wrong
 
 The distortions layer with depth. Crews and researchers distinguish three working bands.
 
@@ -27,7 +24,7 @@ The distortions layer with depth. Crews and researchers distinguish three workin
 
 The bands are not sharp. A pocket of Deep Shear can transition from outer to middle in a hundred meters or hold at outer for kilometers. The crews who survive in the Deep are the crews who pay attention to the transition signs and turn around when they need to.
 
-## What Comes Out <!-- Economy -->
+## What Comes Out
 
 The Deep Shear is the source of three salvage categories that nothing else in the system produces.
 
@@ -39,7 +36,7 @@ The Deep Shear is the source of three salvage categories that nothing else in th
 
 The economics of the Deep run on these three categories. A successful Deep run can fund a flotilla for a year. An unsuccessful Deep run can end the flotilla. Most crews who work the Deep make their living on the outer band and trade in stories about the middle band.
 
-## Traffic <!-- People -->
+## Traffic
 
 There is no gatekeeper. The Deep Shear is open to anyone who can reach it.
 
@@ -51,6 +48,6 @@ Beyond Coremark and the Deep-runners, the Deep sees a steady trickle of small sp
 
 The [[Shear Compact]] has no special restrictions on Deep work. The Compact's position is that the Deep is part of the Shear and the Shear's standards apply. The crews working the Deep know that the standards do not, in practice, address what kills them. The Compact knows this too. The conversation about Deep-specific regulation has been ongoing for fifteen years and has produced no regulation.
 
-## Present Day <!-- Present Day -->
+## Present Day
 
 The Deep Shear is one of the most reliably dangerous places in the system. It is also the source of the most valuable salvage anyone trades. The two facts are inseparable. The hush continues. The pockets shift. The Deep-runners pass charts to apprentices. Coremark loses ships and replaces them. The Conclave waits for the next interesting fragment. Somewhere in the inner Deep, things that nobody has charted continue to be there.

@@ -1,35 +1,23 @@
+A shattered ring world. A planet dusted in crystal. A solar system full of
+people who used to be one civilization and are still figuring out what they
+are now.
 
-# The Glass Frontier
+The orbital ring around Kaleidos broke 130 years ago. The fragments —
+hundreds of them, many still habitable — drifted apart. The surface was cut
+off from orbit. The other worlds in the system carried on alone. When
+everyone finally reconnected, they discovered they'd become strangers. That
+reconciliation is ongoing, messy, and alive.
 
-A shattered ring world. A planet dusted in crystal. A solar system full of people who used to be one civilization and are still figuring out what they are now.
+## Start Here
 
-The orbital ring around Kaleidos broke 130 years ago. The fragments — hundreds of them, many still habitable — drifted apart. The surface was cut off from orbit. The other worlds in the system carried on alone. When everyone finally reconnected, they discovered they'd become strangers. That reconciliation is ongoing, messy, and alive.
+- [[Cosmology Index]] — the rings, [[Resonance]], the physical world
+- [[Concepts Index]] — systems, species, cultures, technology
+- [[Locations Index]] — regions, settlements, landmarks
+- [[NPCs Index]] — factions and the people who run them
+- [[History Index]] · [[Artifacts Index]] · [[Creatures Index]] · [[Ships Index]]
 
-## About
+## Reference
 
-- [[Design Principles]] — how this world is built: tone, rules, philosophy
-- [[World Seeds]] — ideas and texture for future development
-
-## Meta
-
-- [[Timeline]] — major events, colony founding through present day
-- [[Tag Taxonomy|Tags]] — all tags used in entry frontmatter
-- [[Causality DAG]] — cause-and-effect chains between entities
-
-## Cosmology — [[index|Cosmology Index]]
-
-## Concepts — [[index|Concepts Index]]
-
-## Locations — [[index|Locations Index]]
-
-## NPCs — [[index|NPCs Index]]
-
-## History — [[index|History Index]]
-
-## Artifacts — [[index|Artifacts Index]]
-
-## Creatures — [[index|Creatures Index]]
-
-## Ships — [[index|Ships Index]]
-
-## DM Knowledge — index *(not published to wiki)*
+- [[Timeline]] — the eras, founding through the present
+- [[Tags]] — the topic vocabulary
+- [[Causality]] — cause-and-effect chains between events and entities

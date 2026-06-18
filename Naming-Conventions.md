@@ -1,8 +1,5 @@
 > **Type:** culture | **Tags:** social-structure
 
-
-# Naming Conventions
-
 Names in the Kaleidos system are primarily cultural, not species-based. Culture determines naming pattern. Species occasionally influences names as a secondary layer — traditional species-rooted names used as throwbacks, ceremonial names, or by people making a deliberate statement.
 
 Each domain below follows the `name-forge` schema: **phonology** (sound inventory), **morphology** (word construction), **style** (presentation rules).
@@ -19,7 +16,7 @@ Each domain below follows the `name-forge` schema: **phonology** (sound inventor
 
 ---
 
-## Cultural Domains <!-- Naming -->
+## Cultural Domains
 
 ### Sithari
 
@@ -105,7 +102,7 @@ Functional, compact. Names are tools, not statements.
 
 ---
 
-## Species Domains <!-- Naming -->
+## Species Domains
 
 Species naming traditions exist as a secondary layer. Most people use their culture's conventions. Species-traditional names appear as: ceremonial names, deliberate throwbacks, in species-majority communities, or as intimate names within species-specific social contexts.
 
@@ -285,7 +282,7 @@ This tradition is extinct in public use — the elves are gone. Fragments surfac
 
 ---
 
-## Slot Cultures (naming TBD) <!-- Applications -->
+## Slot Cultures (naming TBD)
 
 These cultures are defined but their naming conventions haven't been established yet.
 | Culture | Structural instinct | Notes |

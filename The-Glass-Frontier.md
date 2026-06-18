@@ -1,15 +1,12 @@
 > **Type:** geographic_location | **Tags:** orbital, ring-hab, salvage
 
-
-# The Glass Frontier
-
 The Glass Frontier is what's left of the orbital ring that once encircled Kaleidos — a vast, shattered halo of crystalline megastructures, still habitable, still inhabited, and still very much the center of everything.
 
 The ring didn't just disappear when it broke. It fragmented. Enormous sections — some hundreds of kilometers long — cracked apart and drifted into new orbits, trailing clouds of debris and dust. The spaces between them filled with glass particulate that catches the light and turns the sky prismatic. But the fragments themselves survived. Many of them were self-sustaining habitats before the [[Glassfall|The Glassfall]], and they've remained so since — sealed environments with their own atmospheres, ecosystems, and populations.
 
 People live up there. A lot of people.
 
-## The Habs <!-- Geography -->
+## The Habs
 
 The ring fragments are called habs, and no two are alike. Before the Glassfall, they were standardized modules in an integrated system. After generations of isolation, drift, and improvisation, they've become anything their inhabitants made of them.
 
@@ -19,7 +16,7 @@ Other habs went their own way entirely. Cut off during the Signal Famine, they r
 
 These fluid-reality habs are the hardest to describe and the most dangerous to visit. They're also, for certain kinds of people, the most interesting places in the system.
 
-## Kaleidos Orbit <!-- Geography -->
+## Kaleidos Orbit
 
 The orbital space around Kaleidos — everything that used to be the ring — contains three distinct environments:
 
@@ -31,9 +28,8 @@ The orbital space around Kaleidos — everything that used to be the ring — co
 
 The boundary between ring and Shear is not sharp. A hab that was stable for decades can lose structural integrity and become Shear — just another piece of debris. A section of Shear can be stabilized, sealed, and colonized into a new hab. And a Bloom Zone can erupt next to either. The frontier is, in this sense, always moving.
 
-## What It Means <!-- Significance -->
+## What It Means
 
 The Glass Frontier is the defining feature of this civilization. Not Kaleidos the planet, which is one world among several in the system. The ring. It's where the oldest technology lives, where the strangest communities flourish, and where the boundaries of the possible are thinnest.
 
 It's also, still, slowly falling apart. The Shear grows. Habs that were stable for decades occasionally collapse into it. The ring is not safe. It's not tame. But it is, emphatically, alive.
-

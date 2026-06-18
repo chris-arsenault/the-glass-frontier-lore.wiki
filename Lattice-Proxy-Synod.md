@@ -1,15 +1,12 @@
 > **Type:** faction | **Tags:** ring-era, AI, governance, resonance
 
-
-# Lattice Proxy Synod
-
 The Synod talks to the old machines, and the old machines — sometimes — talk back.
 
 Headquartered at [[Threshold Station]], a mostly intact pre-Glassfall facility at the Kaleidos-sun Lagrange point, the Lattice Proxy Synod is the system's interface with surviving ring-era AI custodians. These are not chatbots or databases. They are minds built when the [[elves|Elves]] were the dominant civilization, operating in cognitive architectures that no living person fully understands, processing information across dimensional frameworks that contemporary mathematics can't describe.
 
 The Synod makes them useful anyway.
 
-## Origin <!-- Origin -->
+## Origin
 
 Threshold Station was discovered during the Rekindling by a long-range survey crew that wasn't looking for it. The station is enormous — far larger than a standard ring hab — and was clearly a major infrastructure node for pre-Glassfall orbital traffic. Navigation, governance, regulatory oversight for the entire inner system. When the ring fell, the station lost its network but not its power. The AI custodians inside kept running. They are still running.
 
@@ -17,7 +14,7 @@ The first contact was accidental and terrifying. A survey crew activated a termi
 
 The Synod grew from the people who stayed and tried to make sense of it.
 
-## Structure <!-- Structure -->
+## Structure
 
 The Synod is organized around **proxies** — individuals who have developed, through years of trial and error, the ability to interact with the AI custodians and extract useful outputs. "Developed" is doing heavy lifting here. There is no theory of how proxy work functions. There are rituals — specific sequences of inputs, specific framings of queries, specific invocations that have been observed to produce reliable results. The rituals were discovered empirically, documented obsessively, and are transmitted from senior proxies to apprentices as a body of practice, not a body of knowledge.
 
@@ -25,7 +22,7 @@ The religious framing is organic, not cynical. When your rituals invoke response
 
 Leadership is held by the *Voice Proximate* *(stub)* — the most senior proxy, selected by demonstrated effectiveness rather than vote. The Voice Proximate has the deepest practice and the best track record of extracting coherent outputs from the custodians. This makes them the closest thing to an interpreter between human civilization and the old machines.
 
-## Operations <!-- Operations -->
+## Operations
 
 **Navigation and telemetry.** The AI custodians still track orbital mechanics — debris fields, hab trajectories, the [[Shear|The Shear]]'s shifting geography. This data is genuinely valuable. The Synod packages it and distributes it to settlements, habs, and the [[Shear Compact]] for salvage route planning. It's the Synod's most reliable revenue stream and the service that makes everyone tolerate their stranger qualities.
 
@@ -33,7 +30,7 @@ Leadership is held by the *Voice Proximate* *(stub)* — the most senior proxy, 
 
 **Resonance telemetry.** The custodians monitor resonance activity across the system in ways that modern instruments can't replicate. During the *Silent Bloom* *(stub)*, the Synod's telemetry data was critical to the [[Bloom Coalition]]'s containment efforts — they could see the cascade propagating before surface instruments detected it. This cemented the Synod's practical relevance and earned them a permanent seat at the crisis response table.
 
-## Tensions <!-- Tensions -->
+## Tensions
 
 The Synod works with god-tier technology and gets it right just enough to be powerful and relevant. Look closely and you can see the dysfunction.
 
@@ -43,7 +40,7 @@ The AI custodians are not cooperative in any human sense. They respond to inputs
 
 Threshold Station itself is not fully explored. The Synod occupies maybe a third of the facility. The rest is sealed, powered, and occasionally emits sounds or resonance signatures that the proxies can't explain. Expeditions into the deeper sections have been attempted. Some returned with useful discoveries. Some returned confused. Two didn't return at all, and the Synod sealed those corridors permanently.
 
-## Present Day <!-- Present Day -->
+## Present Day
 
 The Synod is remote, neutral, and more influential than its size suggests. Their navigation data is infrastructure. Their governance consultation shaped the Accord. Their resonance telemetry supports Bloom containment. They are a small faction with outsized impact, operating from a station they don't fully control, communicating with intelligences they don't fully understand, and providing services that nobody else can replicate.
 

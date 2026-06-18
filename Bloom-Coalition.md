@@ -1,13 +1,10 @@
 > **Type:** faction | **Tags:** governance, diplomacy, resonance, danger, rebuilding
 
-
-# Bloom Coalition
-
 The unified operational command that contained the *Silent Bloom* *(stub)* during the first eighteen years of its expansion. Not a political body and not a treaty organization — the Coalition was an operational structure that drew personnel directly from every faction with a stake in containment and answered to a single chain of command. It existed for one purpose: keep the [[Bloom Zones]] from spreading. It did the job. It dissolved on schedule.
 
 The Coalition is not active in the present day. Its successor for cordon operations is the [[Displacement Council]]. Its successor for cross-faction emergency coordination is, in spirit if not in name, the [[Tempered Accord]].
 
-## Formation <!-- Origin -->
+## Formation
 
 The Bloom ignited in 2378 at the [[Pyre]] refinery. Within weeks the affected zone had expanded past the boundaries that any single faction could contain. Within months the [[Displacement]] was underway — tens of thousands of [[Hab-Worlders|Hab-Worlder]] evacuating habs that were structurally failing under uncontrolled resonance amplification.
 
@@ -17,7 +14,7 @@ By 2380 the participating factions had agreed that the response needed a single 
 
 The charter contained one structural feature that proved load-bearing: a dissolution clause. The Coalition existed for as long as the containment mission required a unified command. When the standing institutions of the system had absorbed the operational functions, the Coalition would dissolve. The clause was insisted on by Sithari and the Synod. The smaller member factions accepted it on the understanding that without it the Coalition would not have been ratified.
 
-## Command <!-- Structure -->
+## Command
 
 The Coalition's operational structure was deliberately flat and deliberately hard-edged.
 
@@ -29,7 +26,7 @@ Below the executive, the Coalition operated **field commands** keyed to specific
 
 The unified command was effective. It was also, by the testimony of nearly everyone who served under it, exhausting. The Coalition burned through senior personnel from every member faction. The retention rate among field-command leads was bad in the first year and worse in the third. The Coalition's response to this was to widen the recruitment pool and accept the burnout as the cost of the mission. The Council inherited better practices later.
 
-## The Handover <!-- Operations -->
+## The Handover
 
 The [[Displacement Council]] was originally a refugee advocacy body. Through 2382 and 2383 the Council and the Coalition operated in parallel — the Coalition running the cordons, the Council running the resettlement of evacuated Hab-Worlders. The Council's institutional culture (neutral, patient, focused on long-term care for displaced populations) was a mismatch with the Coalition's culture (fast, decisive, willing to absorb casualties), and the early relationship was prickly.
 
@@ -37,7 +34,7 @@ In 2384 the Council formalized as a standing containment order. The architects o
 
 This division of labor held for twelve years. The Council managed the cordons. The Coalition managed the politics of keeping cooperation alive between factions that had returned, by the late 2380s, to fighting each other on every issue that wasn't directly Bloom-related. The Bitter Reach was beginning. The Coalition's continued existence kept the cordon mission insulated from the deteriorating political environment.
 
-## Dissolution <!-- Tensions -->
+## Dissolution
 
 The Coalition dissolved formally in 2396. The dissolution was not bitter. It was not contested. It had been on the calendar, in one form or another, since the charter.
 
@@ -45,7 +42,7 @@ By 2396 the Council had absorbed the operational functions the Coalition was sti
 
 There were ceremonies. They were small and largely internal. Most of the people who attended had served in the Coalition for at least a decade. Several of them have said, on the record, that the dissolution felt like the end of something important and the beginning of nothing in particular. The institutional follow-up — the [[Tempered Accord]], ratified twenty-seven years later in 2423 — would borrow the Coalition's protocols extensively. At the time of the dissolution, this future was not visible.
 
-## Legacy <!-- Present Day -->
+## Legacy
 
 The Coalition's institutional inheritance is split.
 

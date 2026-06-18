@@ -1,8 +1,5 @@
 > **Type:** species | **Tags:** species
 
-
-# Orcs
-
 Alien origin, arriving in the Kaleidos system independently — not engineered, not native. The second alien species after humans, though the order of arrival is debated and ultimately doesn't matter much. They are here. They have been here for a long time. They are not going anywhere.
 
 ## Biology
@@ -17,7 +14,7 @@ This is not a subjective cultural assessment. It is the near-universal reaction 
 
 Orcs are aware of this effect and have learned to navigate it, the same way anyone learns to navigate being noticed for their appearance before their substance.
 
-## The Stereotype <!-- Culture -->
+## The Stereotype
 
 The reputation for simplicity is a cultural misread. Orcs communicate with a directness that other species — particularly humans, who developed elaborate indirection as a social technology — interpret as unsophisticated. An orc will tell you what they think, what they want, and what they're willing to do about it, in that order, without padding. This is not a lack of depth. It is a communicative preference that prizes clarity over diplomacy.
 
@@ -27,7 +24,7 @@ Orc art, architecture, and craftsmanship are anything but simple. Orc metalwork 
 
 But the culture that produces that craftsmanship is demanding in ways outsiders rarely see. Orc creative traditions emphasize mastery through repetition — doing the same thing ten thousand times until it is perfect. Apprenticeships are long, critique is blunt and unsparing, and work that falls short of standard is destroyed, not displayed. This produces extraordinary results and deeply unhappy apprentices. Orcs who don't fit the mold — who work intuitively rather than methodically, who want to experiment before they've mastered the foundations — find orc creative culture suffocating. Many leave. The ones who stay are brilliant and rigid in roughly equal measure, which is how you get a species capable of producing the best metalwork in the system and almost constitutionally incapable of adopting a new technique until three generations have argued about it.
 
-## Relationship with Resonance <!-- Resonance -->
+## Relationship with Resonance
 
 Orcs can learn attunement, but their natural affinity is physical rather than energetic. Where a gnome feels the resonance landscape directly, an orc is more likely to feel how resonance affects materials — the way a ringglass-laced alloy responds to stress, the way a crystal structure wants to vibrate. Orc resonance practitioners tend toward structural and kinetic applications. The best orc smiths produce ringglass-integrated tools and weapons that nobody else can match, because they feel the relationship between the crystal and the metal in their hands.
 

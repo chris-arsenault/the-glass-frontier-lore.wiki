@@ -1,15 +1,12 @@
 > **Type:** faction | **Tags:** trade, transport, governance
 
-
-# Vantara
-
 *"Every journey, elevated."*
 
 The system's largest travel and logistics corporation. Vantara operates [[KITE]] fleets, manages trade route infrastructure, runs hospitality venues across the ring and major surface settlements, and generally positions itself as the entity that makes moving through the Kaleidos system comfortable, reliable, and — if you pay for the premium tier — pleasant.
 
 The name is corporate-smooth by design. Vantara was founded during the Rekindling when the first inter-settlement trade networks needed someone to handle the boring parts: scheduling, maintenance, crew rotation, waystation provisioning. The founders understood that the money wasn't in the cargo — it was in making the journey tolerable for the people carrying it.
 
-## Structure <!-- Structure -->
+## Structure
 
 Vantara operates under conventional corporate structures. Two details set it apart:
 
@@ -17,7 +14,7 @@ The CEO carries the title **Chief Experience Officer**, because the current one 
 
 Vantara is publicly traded, politically neutral, and genuinely multinational — operations span surface settlements, ring habs, outer-system stations, and [[the Keel|The Keel]] trade lane. Their neutrality is economic, not ideological. They don't take sides because taking sides is bad for business. This makes them useful to the [[Tempered Accord]] as a logistics backbone that everyone can work with.
 
-## Operations <!-- Operations -->
+## Operations
 
 **Transport.** Vantara operates the largest civilian kite fleet in the system. Cargo haulers, passenger vessels, fast couriers, and the *flitters* *(stub)* — autonomous local kites that function as public transit in major settlements. If you've ridden a kite and didn't own it, there's a decent chance Vantara operated it.
 
@@ -27,7 +24,7 @@ Vantara is publicly traded, politically neutral, and genuinely multinational —
 
 **Armed escorts.** During the Contested Reach, Vantara started arming convoy escorts after their ships were targeted on disputed corridors. The escorts remain. Piracy on [[the Keel|The Keel]] and other routes is an ongoing problem, and Vantara's security division is the largest private armed force operating in civilian space. They are not a military. They are very clear about this. Their ships carry weapons anyway.
 
-## Tensions <!-- Tensions -->
+## Tensions
 
 Vantara is a corporation, and it behaves like one. Their services are affordable but not cheap. Their neutrality serves their bottom line. Their hospitality is optimized for consistency, not character — a Vantara waystation on the Keel feels identical to a Vantara waystation in a ring hab, which is either the point or the problem depending on your disposition.
 
@@ -35,7 +32,7 @@ The criticism — that Vantara desaturates everything it touches into corporate-
 
 The [[Ratters]] and independent operators view Vantara with the mix of resentment and grudging reliance that independent operators everywhere feel toward large companies that provide infrastructure they can't build themselves. Vantara's route beacons and rescue coverage keep independents alive. Vantara's pricing squeezes independents' margins. The relationship is stable and unhappy.
 
-## Present Day <!-- Present Day -->
+## Present Day
 
 Vantara is secure, profitable, and expanding. The Accord era has been good for them — stability means more trade, more travel, more demand for reliable logistics. Their fleet is growing. Their waystation network is extending into newly contacted far-drift ring habs. Their Chief Experience Officer is on a media tour promoting Vantara's new luxury cruise line through the scenic segments of [[The Shear]], which is either visionary or reckless depending on your risk tolerance.
 

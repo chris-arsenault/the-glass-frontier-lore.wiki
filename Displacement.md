@@ -1,11 +1,8 @@
 > **Type:** incident | **Tags:** danger, ring-hab
 
-
-# Displacement
-
 The mass evacuation of mid-drift ring habs during the *Silent Bloom* *(stub)* cascade, beginning 2355 CE. Tens of thousands of [[Hab-Worlders|Hab-Worlder]] lost their sealed environments — the thing that defined their identity — in days to weeks.
 
-## Course <!-- Course -->
+## Course
 
 The evacuation was mostly chaotic. Some habs handled it with discipline — organized departures, resource triage, designated reception points. Others fell apart. The Bloom cascade didn't give consistent warning: some habs had hours between the first resonance distortion and structural failure, others had days. The variance made coordinated response impossible.
 
@@ -13,13 +10,13 @@ Some people were trapped — in sections that sealed automatically, in habs that
 
 Nobody stayed by genuine informed choice. The Bloom Zones are not habitable by anyone's definition.
 
-## Aftermath <!-- Aftermath -->
+## Aftermath
 
 Bloom refugees scattered into existing settlements across the system — surface cities, ring habs with capacity, outer-world stations. The displacement created immediate tension with host communities: resource strain, cultural friction, the disruption of accepting thousands of people who'd just lost everything.
 
 The refugees brought something besides need: expertise. They had lived in the resonance environment that just broke. Their instinctive understanding of distorted resonance conditions — how to move in warped space, how to read resonance signatures that instruments couldn't parse — became the foundation of containment operations.
 
-## Legacy <!-- Legacy -->
+## Legacy
 
 "I'm from [hab name]" carries weight even when the hab no longer exists. Bloom diaspora communities maintain identity around what they lost — a craft, a tradition, a food that now only exists in memory and practice. The [[Displacement Council]] draws heavily from these communities, and the phrase "Bloom survivor" carries a specific kind of authority in containment work.
 

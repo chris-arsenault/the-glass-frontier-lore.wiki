@@ -1,13 +1,10 @@
 > **Type:** installation | **Tags:** ring-hab, archives, trade, rebuilding, social-structure
 
-
-# Hab Meridian
-
 The ring hab that first reconnected with [[Glasswake]], and which has, in the generations since, transformed that founding moment into the entirety of its civic identity. Hab Meridian today is a living-history hab — a working museum operating at hab scale, where one full segment of the ring's habitable arc is preserved in early-Rekindling period, staffed by residents who have made the reconnection era their life's work, and visited by anyone in the system curious about what those years actually felt like.
 
 The hab has banked on the reconnection. There is no other Meridian. There is no contemporary Meridian. The hab does one thing and does it as completely as a community can do anything.
 
-## The First Signal <!-- Origin -->
+## The First Signal
 
 The reconnection happened in 2305 CE. A salvage crew in [[Glasswake]] repaired a half-buried pre-Glassfall transmitter and pushed a signal into orbit; Hab Meridian's standing watch — a single technician on a long shift, working an old receiver that nobody had expected to ever do anything — heard the carrier wave come in, recognized it for what it was, and answered. The first cross-channel conversation in sixty years lasted forty-three minutes and was largely about whether the signal was real.
 
@@ -15,7 +12,7 @@ The conversation was recorded. The Hab Meridian side of the recording survives i
 
 The hab's continuing relationship with Glasswake is one of the closest cross-orbit partnerships in the system. Trade flows freely between them. Delegations cross at the major civic anniversaries. The two communities' children study each other's histories as a matter of course. But the relationship is a working one, not a sentimental one. The sentimental work happens elsewhere in the hab.
 
-## The Period Arc <!-- Atmosphere -->
+## The Period Arc
 
 A ring hab is a torus, and Hab Meridian's habitable interior is divided into two roughly equal arcs by old structural seams. The Period Arc is one of them.
 
@@ -27,7 +24,7 @@ Visitors enter the arc through a single transition gate at the segment boundary.
 
 The Period Arc receives several thousand visitors a month at peak. School groups from across the system. Researchers from the [[Echo Ledger Conclave]] (who consider the arc a useful primary source and an unsettling one). Diplomats and dignitaries on official courtesy visits. Tourists. The Hab Meridian visitor service handles arrivals with a practiced courtesy that is itself slightly period.
 
-## The Other Arc <!-- Mechanics -->
+## The Other Arc
 
 The hab's other arc — informally called the **Outer**, by the period residents, or simply **the rest** — is not preserved. It is a working ring hab segment with modern infrastructure, modern resonance equipment, and a population of about fifteen thousand who run the hab.
 
@@ -37,7 +34,7 @@ The Outer's residents are not actors either. They are administrators, technician
 
 The hab has no other industries. There is no manufacturing for export. There is no significant resonance work. There is no scholarship that is not, in some way, about the hab's own history. The hab is a museum, plus the institutional apparatus required to run a museum at hab scale, plus the demographic footprint that supports both.
 
-## How It Pays For Itself <!-- Economy -->
+## How It Pays For Itself
 
 The hab's economy runs on five overlapping flows.
 
@@ -51,7 +48,7 @@ The hab's economy runs on five overlapping flows.
 
 **Endowment.** The hab has accumulated, across more than a century of operation, an endowment fund that absorbs revenue volatility. The endowment is conservatively managed. The hab council has a standing policy of never spending capital. Whether the policy will survive a sufficiently bad year remains untested.
 
-## The Critique <!-- Tensions -->
+## The Critique
 
 Not everyone in the system finds Hab Meridian's choice admirable. The standard critique, voiced more politely in some quarters than in others, is that the hab has surrendered the possibility of becoming anything else. The Period Arc is impressive; the question is what Meridian could have been if it had not committed so completely to being what it was. The hab has no contemporary culture of its own. It has no contemporary art, no contemporary science, no contemporary anything that is not in some way commentary on or service to the founding era. A century and a third of civic life and the hab's residents have made nothing that is theirs in the way the [[Fermata Station]] jazz governance, or the [[Sithari]] ringglass aesthetic, or the [[Pelhari]] instrument-wright tradition is theirs.
 
@@ -59,7 +56,7 @@ The Meridian council has heard the critique often enough to have prepared respon
 
 Inside the hab, the critique exists too — most actively among Outer residents in middle age, who occasionally wonder out loud what they would have made of themselves elsewhere. The Period Arc residents are largely insulated from the question by the structure of their commitment. The hab's young people leave or stay in roughly the same proportions as other habs; those who stay sort themselves into the two arcs by temperament. The system continues.
 
-## Present Day <!-- Present Day -->
+## Present Day
 
 Hab Meridian in 2438 CE is one of the most stable institutions in the system. The visitor traffic has been steady for decades. The Period Arc's preservation work is in good order. The hab council is competent. The relationships with Glasswake, Sithari, and the Accord are durable. The hab is not growing and not shrinking. It is doing what it has done for one hundred and thirty-three years.
 

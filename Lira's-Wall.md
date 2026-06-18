@@ -1,11 +1,8 @@
 > **Type:** artifact | **Tags:** resonance, danger
 
-
-# Lira's Wall
-
 The first resonance containment device. A network of stillwater damping buoys deployed along [[Bloom Zone|Bloom Zones]] boundaries, designed by [[Lira Vashtenri]] and built from the [[Echo Ledger Conclave]]'s most precious substance.
 
-## How It Works <!-- Function -->
+## How It Works
 
 Bloom Zone boundaries follow the ambient resonance gradients in orbital space — the reality distortion propagates along paths of densest ringglass debris concentration, the way a current follows the most conductive material. Lira discovered this by observation, not theory: she noticed the zones weren't expanding uniformly, they were bleeding along specific corridors through the [[Shear|The Shear]].
 
@@ -13,7 +10,7 @@ The damping buoys contain [[stillwater|Stillwater]] — purified [[Echo River|Ec
 
 The technology is mid-bandwidth kinetic and signal work — within the range of trained [[Tuners]], deployable at industrial scale. It doesn't reverse the Bloom. It doesn't heal the reality tears. It stops them from getting bigger. Containment, not cure.
 
-## Significance <!-- Significance -->
+## Significance
 
 Lira's Wall proved that the Bloom could be stopped. Before the first buoy deployment, the prevailing assumption was that the zones would expand until they ran out of ringglass-dense space to distort — which, in a system built on ringglass, meant everywhere. The Wall turned "unstoppable catastrophe" into "difficult but manageable problem."
 

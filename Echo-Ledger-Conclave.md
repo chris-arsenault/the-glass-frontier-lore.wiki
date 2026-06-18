@@ -1,19 +1,16 @@
 > **Type:** faction | **Tags:** archives, resonance, signal-freq, governance
 
-
-# Echo Ledger Conclave
-
 Archivists. Gatekeepers. The people who catalogue what the ground remembers and decide who gets to hear it.
 
 The Conclave exists because the [[Echo Rivers]] exist, and because someone had to take responsibility for what surfaces in them. They are headquartered in the [[Sable Crescent]], where the rivers are densest, and they have made themselves indispensable to anyone who needs the past authenticated, interpreted, or — occasionally — suppressed.
 
-## Origin <!-- Origin -->
+## Origin
 
 The Conclave formed during the Rekindling, roughly 2310 CE, when reconnecting settlements began comparing notes about the [[Echo Rivers]] and realized the same phenomenon was surfacing across the planet. Early archivists were just listeners — people who sat near surfacing points and wrote down what they heard. The Conclave organized them, standardized their methods, and — critically — claimed custodianship over the material.
 
 The claim stuck because nobody else wanted the job. Cataloguing fragments of dead strangers' conversations is not glamorous work. It attracts a specific personality: patient, obsessive, comfortable with ambiguity, and inclined to treat knowledge as an end in itself. The Conclave selected for these traits and has been selecting for them ever since.
 
-## Structure <!-- Structure -->
+## Structure
 
 Mid-tier faction — larger than a guild, smaller than a government. The Conclave operates from [[Thornvault]], their headquarters in the Sable Crescent: a castle-like complex built on a natural bridge spanning a canyon, positioned to face the glasslight at dusk. The architecture is deliberately imposing — soaring crystal-laced buttresses, open galleries that channel ambient river sound through the halls. The building is a statement: we are serious people doing serious work.
 
@@ -21,7 +18,7 @@ Satellite offices exist in [[Sithari]] (for political and legal access), several
 
 Leadership is academic. The head of the Conclave holds the title *Chief Ledgrist* *(stub)* and is selected by internal vote among senior archivists. The position is respected externally and envied internally, which is exactly how the Conclave likes it.
 
-## Operations <!-- Operations -->
+## Operations
 
 What the Conclave actually does, day to day:
 
@@ -33,7 +30,7 @@ What the Conclave actually does, day to day:
 
 **Relic validation.** Even [[Coremark]]'s black-market buyers need provenance. A Bloom Zone relic of uncertain origin has more value if a Conclave archivist can attest to its resonance signature. The Conclave officially does not authenticate goods of questionable provenance. Individual archivists, on their own time, occasionally do. The Conclave officially does not know about this.
 
-## Field Cells <!-- Operations -->
+## Field Cells
 
 The Conclave's operational personnel deploy as **field cells** — small teams seconded from [[Thornvault]] or from a satellite office for the duration of a specific assignment. The cell is the working unit; the chapter or office is the administrative home. Three cell patterns do most of the Conclave's field work.
 
@@ -67,7 +64,7 @@ The crews' specific work is historical: pulling Echo River fragments that origin
 
 The cordon-support crews are also, structurally, the inheritance of the [[Bloom Coalition]]'s cross-faction working culture. The Coalition put Conclave personnel inside Council operations during the active emergency, and the practice continued after the Coalition's dissolution. The relationship between the Conclave and the Council is, as a result, deeper than the relationship between the Conclave and most other factions — the two institutions have been doing dangerous work together for sixty years.
 
-## Tensions <!-- Tensions -->
+## Tensions
 
 The Conclave hoards knowledge. This is not a criticism — it's their self-description. They consider themselves custodians, not distributors. Knowledge shared carelessly is knowledge misused. Knowledge kept carefully is knowledge preserved.
 
@@ -77,7 +74,7 @@ Their relationship with [[Sithari]] and the *Continuity* *(stub)* is grudgingly 
 
 Within the Conclave, the Redaction theorists — archivists who believe the [[elven|Elves]] historical gaps are evidence of deliberate tampering — are a respected fringe. Not mainstream, not suppressed. The kind of position that gets you invited to interesting dinners and passed over for administrative promotion. The eccentric professor, not the ideological dissident.
 
-## Present Day <!-- Present Day -->
+## Present Day
 
 The Conclave is secure, solvent, and slightly too pleased with itself. Their expertise is genuinely irreplaceable — nobody else has the institutional knowledge, the listening infrastructure, or the legal standing to do what they do. This makes them confident in ways that sometimes shade into arrogant.
 

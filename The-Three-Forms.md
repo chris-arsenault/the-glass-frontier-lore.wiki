@@ -1,13 +1,10 @@
 > **Type:** concept | **Tags:** resonance, cosmology, religion | **Alias:** the Trine, the Triptych
 
-
-# The Three Forms
-
 The Three Forms is the oldest surviving way of thinking about [[resonance|Resonance]] — older than the band-and-bandwidth model the [[Tuners]] work by, older, some say, than the ring. Its single claim is simple and strange: resonance is not formless. A vibration has a shape, and a vibration left to find its own way will try to close that shape into a figure. The figure it closes into is what it does.
 
 Most people meet the idea as a picture before they meet it as a theory. The Three Forms is drawn as a triptych — two figures of confident, lawful order flanking a third that the diagram itself marks as false. Tuners hang cheap printed versions over their benches. Scholars argue over the geometry. Devotional readers — the keepers of the *Tessellan Communion* *(stub)* chief among them — treat the three panels as a creed. The line written under every honest copy is the same: *Three forms, one conflict, one truth.*
 
-## The Closing of the Figure <!-- How It Works -->
+## The Closing of the Figure
 
 A coherent resonance traces a path. The purer the coherence — the narrower the band, the truer the single wavelength — the more that path wants to return to where it began and close. A closed figure is stable: it braces itself, holds its frequency, and does reliable work. An open path bleeds, wanders, and fails. This is the whole of the model. Coherence is closure. To tune well is to help a vibration find its figure.
 
@@ -19,7 +16,7 @@ Two figures dominate everything the system builds, because between them they cov
 
 The **signal** band is not given a figure of its own, and that absence is the heart of the cosmology. Signal is the path *between* the two lawful figures — the band along which a vibration is still deciding what to close into. Climb the coherence of a signal high enough, toward the single-wavelength horizon the [[elves|Elves]] reached for, and the keepers hold that Form and Will stop being two figures and resolve into one: a single perfectly closed figure that holds and moves at once, with no waste and no bleed. They call it the One Truth, and no one alive has drawn it. It is the same horizon resonance scholars describe as perfect coherence — named as a destination rather than a limit.
 
-## The Figure That Will Not Close <!-- The Third Panel -->
+## The Figure That Will Not Close
 
 The third panel of every complete triptych is the [[False Form|The False Form]] — drawn as an impossible figure, a rhombus whose edges meet in ways no real edge can, shimmering where the other two are solid. It is the one path that returns to its beginning and yet does not close; the proof that contradicts itself; the figure that *is, and is not, all at once.*
 
@@ -27,7 +24,7 @@ Almost everyone treats it as a teaching device. You draw the thing that cannot e
 
 The keepers insist the panel is not decoration, and they read the closing line as a warning rather than a flourish: *Order is not enough.* The two lawful figures, balanced, are still only order — a wall and an engine, holding and moving, and a system can be all of that and still be hollow. *Truth is more.* The One Truth is a thing beyond mere order, the figure the lawful two are reaching toward. *But falsehood is not.* The False Form, for all that it shimmers and draws the eye, has no real being of its own — it is the open dressed as the closed, an absence wearing the costume of a figure. That, at least, is the comfort the cosmology offers. Whether the comfort is earned is the kind of question the *Tessellan Communion* *(stub)* is built to argue and never settle.
 
-## A Question of Will <!-- Significance -->
+## A Question of Will
 
 Whether the Three Forms are *forces* or *beings* is the oldest argument in the tradition, and it has never closed either. The plain reading is that they are principles — the way resonance behaves, no more willful than weather. But the older devotional readings speak of the figures as though they choose: the Tetrahedron *holding* the world, the Triangulum *driving* it, the False Form *pressing* against both. Most resonance scholars find the willful reading embarrassing and the principle reading sufficient. The keepers find the principle reading complacent. The triptych is content to show three figures and one conflict and leave the matter of whose conflict it is to the viewer.
 

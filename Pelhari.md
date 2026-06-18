@@ -1,13 +1,10 @@
 > **Type:** installation | **Tags:** outer-system, training, resonance, trade, ring-era
 
-
-# Pelhari
-
 A moon of the seventh planet, the outer-system [[water giant|The Kaleidos System]]. Pelhari is a single vertical city carved down the wall of a kilometers-deep crater — terraces stacked on terraces, gas-giant-facing terraces brightest, shadow-side terraces densest. The crater opens to a sky dominated by the banded face of the parent planet, which fills a fifth of the upper hemisphere and turns slowly through colors that the locals know by name.
 
 The [[Clarisant]] holds the upper terraces and built its academy here. The rest of the crater belongs to people who were doing other things first, or who have come since to do something else.
 
-## The Crater <!-- Atmosphere -->
+## The Crater
 
 The crater is older than the settlement and older than the ring. It pre-dates the Glassfall by an unknown margin and was probably formed by impact, although the geometry is too regular for some geologists' comfort and the question is occasionally revived in lecture halls. Whatever made it left a roughly cylindrical pit some two kilometers across and nearly as deep, with walls steep enough to terrace cleanly.
 
@@ -15,7 +12,7 @@ The terraces were cut over generations. The upper rim, broadest and brightest, h
 
 Walking up the crater is a measure of social ascent that everyone notices and no one mentions politely. The lifts run anyway. The terraces speak.
 
-## The Observatory <!-- Origin -->
+## The Observatory
 
 The Clarisant did not build the upper rim. They settled it.
 
@@ -25,7 +22,7 @@ The Academy was built around the observatory. The crater's resonance-quiet pocke
 
 The observatory itself still functions. The Academy uses it for examinations and for the deepest stages of mastery training. What it was originally observing remains an open question.
 
-## Economy <!-- Economy -->
+## Economy
 
 The Academy is the largest single employer and the city's defining institution, but it is not the only one. Pelhari runs several industries in parallel:
 
@@ -39,7 +36,7 @@ The Academy is the largest single employer and the city's defining institution, 
 
 No single industry owns the city. The Academy does not employ the miners. The miners do not work the docks. The dock-houses do not run the wright shops. Pelhari is plural in a way that habs and surface settlements often aren't.
 
-## Sky-Watcher Culture <!-- Culture -->
+## Sky-Watcher Culture
 
 The parent planet rules the sky. The gas giant's banded face fills a fifth of the upper hemisphere at any time, turning through a slow procession of colors that the Pelharin read like weather. The bands have names. The standing storms have names. The seasonal shifts in the banding pattern — local effects that recur in roughly the same form year after year — have names. A Pelharin child learns the names of the storm-faces before they learn to read.
 
@@ -49,7 +46,7 @@ Festivals follow the gas giant. The major civic celebrations align with banding 
 
 Outsiders are visible for years. A Tuner who comes to Pelhari for mastery training and stays after may live there for a decade before they stop being read as new. A Pelharin who leaves the moon and returns can pick up local conversation within a day.
 
-## Present Day <!-- Present Day -->
+## Present Day
 
 Pelhari is a working city built around an institution it does not entirely belong to. The Academy is part of the city's identity; the city is not part of the Academy's identity, and the asymmetry is well understood. The miners would still mine. The wrights would still build. The terminus port would still receive Span traffic. The Academy needs Pelhari more than Pelhari needs the Academy, and the Academy is grown-up enough to admit it most of the time.
 

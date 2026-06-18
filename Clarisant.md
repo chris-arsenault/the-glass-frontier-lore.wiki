@@ -1,13 +1,10 @@
 > **Type:** faction | **Tags:** resonance, training, governance, social-structure
 
-
-# Clarisant
-
 The professional guild of [[Tuners]]. The Clarisant trains, certifies, and disciplines the practitioners who shape the system's working relationship with [[resonance|Resonance]]. It is not a government, not a religion, and not an order. It is closer to a medical board — gatekeeping in the service of public safety, supported by fees, and structurally hostile to dogma.
 
 Headquartered on [[Pelhari]], the guild operates a network of chapter houses across the system. A Clarisant credential means something in any settlement that recognizes it, which is most of them.
 
-## Chapter Houses <!-- Structure -->
+## Chapter Houses
 
 The Clarisant is decentralized by design. Each region runs its own **chapter house** — a satellite office staffed by a small permanent roster and headed by a senior Tuner answerable to Pelhari only on matters of accreditation and serious malpractice. The chapter is the operational unit. Field commissions are assembled bespoke per job from the chapter's roster: a survey Tuner here, a containment specialist there, an instrument wright when the work needs one, a runner who can keep notes when nobody else has the time.
 
@@ -17,7 +14,7 @@ This produces reputations at chapter scale rather than crew scale. "The Sithari 
 
 Chapter houses range from the Pelhari academy itself (hundreds of resident Tuners and a teaching program) down to single-Tuner outposts on outer-system stations that operate alone for months at a time. The smallest chapters are a desk, a casebook, and someone who answers the door.
 
-## Credentials <!-- Operations -->
+## Credentials
 
 Income comes from credential fees and safety inspections, not contracts. The Clarisant certifies individual Tuners (entrance, journeyman, mastery), inspects resonance-critical infrastructure (ringglass installations, hab structural arrays, [[Span Nine]]-adjacent equipment), and investigates malpractice. Every certified Tuner pays a chapter levy. Every certified installation pays an inspection fee. The numbers are small per item and large in aggregate.
 
@@ -29,7 +26,7 @@ Alongside the pin, every credentialed Tuner keeps a **casebook**: a logged journ
 
 There is no uniform. The pin and the casebook are the only formal markers. Most Tuners dress for the work and the weather.
 
-## Internal Tensions <!-- Tensions -->
+## Internal Tensions
 
 Two arguments run the length of the guild.
 
@@ -41,19 +38,19 @@ The Academy controls accreditation standards. The chapters control who actually 
 
 The argument has not resolved. The Hawks have won most of the procedural votes. The Skeptics have won most of the resignations.
 
-## Folk Tuners <!-- Culture -->
+## Folk Tuners
 
 The Clarisant credential covers roughly seventy percent of practicing [[Tuners]]. The remainder are folk practitioners outside the guild — by choice, by isolation, or by tradition. The Clarisant's official position is that folk Tuning is legitimate practice and folk Tuners are colleagues without credentials. The unofficial position varies by chapter, by individual, and by how the last conversation with a folk Tuner happened to go.
 
 There is a small reformist current inside the guild that wants to formalize folk-track credentials — examinations that test competence without imposing Academy methodology. The current is decades old and has not advanced significantly. The Academy's view is that a credential is meaningless without standardized methodology. The reformists' view is that the methodology is the point of disagreement, not the gatekeeping criterion. The conversation continues.
 
-## The Hidden Programs <!-- Operations -->
+## The Hidden Programs
 
 The guild runs a quiet extraction service for [[Tuners]] practicing in secret — communities that prosecute resonance work, habs whose authorities treat Tuners as elven sympathizers, surface settlements where being recognized is dangerous. The service is run out of two chapters by reputation and out of the Pelhari academy on paper. It moves a small number of people every year and is paid for out of the credential fees the recipients will eventually earn back.
 
 The program has no formal name in any public document. Hidden Tuners who have been extracted refer to it as **the long door**. The Clarisant does not deny the program exists. It does not advertise it either.
 
-## Present Day <!-- Present Day -->
+## Present Day
 
 The guild's authority is broad and shallow. Most of the system recognizes the credential. Almost none of the system is obligated to. The Clarisant works because it sells something people want — credibility, safety, and a Tuner you can hire without first having to verify they aren't going to kill someone — and because it has spent sixty years not embarrassing itself often enough to lose the market.
 

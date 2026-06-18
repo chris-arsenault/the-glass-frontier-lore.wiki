@@ -1,13 +1,10 @@
 > **Type:** installation | **Tags:** orbital, ring-era, AI, governance, resonance
 
-
-# Threshold Station
-
 A pre-Glassfall station at the inner Lagrange point between [[Kaleidos|The Kaleidos System]] and the system's sun. Threshold is a vast spindle aligned along the sun-line — kilometers long, narrow at the ends, broader through the middle — and has held station at the L1 point since before any living memory begins. The [[Lattice Proxy Synod]] operates from the spindle's central band. [[Span Nine]] terminates at the Kaleidos-facing end. The sun-facing end is sealed and has been for as long as the Synod has occupied the station.
 
 The name is the Synod's. It refers to what crossing the station means: the threshold of mind, the door between human cognition and the elven AI custodians who still run, in some form, inside the spindle's core.
 
-## Shape and Reach <!-- Atmosphere -->
+## Shape and Reach
 
 The spindle's outer hull is white and seamless from a distance. Closer inspection finds the seams — the station is segmented, with each segment serving a different function, and the seams are tight enough that no surviving record can identify them at long range. The Synod's working sections cluster in the central band: the proxy halls, the resident quarters, the dock complex, the envoys' quarter. The Kaleidos-facing end holds the Span terminus and the Synod's primary entrance for visiting traffic. The sun-facing end is the deep station, sealed by sectors and patrolled by [Threshold Wardens](#threshold-wardens).
 
@@ -15,7 +12,7 @@ The light is strange. The sun-facing end is bathed in unfiltered Kaleidos-sun li
 
 A spinal corridor runs the spindle's accessible length. Auxiliary lifts and side passages branch off at intervals. The corridor is wide enough for cargo and crowded only during shift changes and Synod observances. Most of the time it is quiet in a way that is hard to describe to people who have not walked it.
 
-## Population <!-- People -->
+## Population
 
 The station holds three resident populations besides the Synod's proxies and their apprentices.
 
@@ -27,7 +24,7 @@ The station holds three resident populations besides the Synod's proxies and the
 
 There is no scholar class. There is no pilgrim economy. People who come to Threshold come to work or to talk to the Synod, and people who finish their business leave. The station is many things; a destination for the curious is not one of them.
 
-## Threshold Wardens <!-- Operations -->
+## Threshold Wardens
 
 The Wardens are the corps responsible for the boundary between the active station and the sealed sectors. They are semi-independent of the Synod: paid by the Synod, sworn to the station rather than to the proxies, and structured to refuse Synod orders that would compromise the seals. The arrangement has held since the second lost expedition. The Synod does not love it. The station does not run without it.
 
@@ -35,7 +32,7 @@ What the Wardens actually do is straightforward and difficult. They maintain the
 
 A Warden's working kit is heavy: shielding rig, dampening kit, a Clarisant-credentialed Tuner on every patrol team (the Clarisant's [[Pelhari]] chapter trains a small specialist track for Warden work), and weapons that have not been needed in some years and are maintained anyway. Warden recruits come from the dock crews, from outside, occasionally from the Synod itself. They are trained slowly. The corps is small and old and proud and has a reputation across the system as the most disciplined boundary unit anyone employs.
 
-## Sealed Sectors <!-- Tensions -->
+## Sealed Sectors
 
 The boundary is not a wall. It is a list.
 
@@ -47,11 +44,11 @@ Specific identified-dangerous sectors of the station are hard-sealed: bulkheads 
 
 The other sectors are sealed by policy rather than by incident. The Synod and the Wardens together maintain the list, which is reviewed annually and grows more often than it shrinks.
 
-## What the Synod Actually Does <!-- Operations -->
+## What the Synod Actually Does
 
 The technical detail of the Synod's proxy work — the rituals, the AI custodians, the navigation outputs, the governance consultations, the resonance telemetry — is in the [[Lattice Proxy Synod]] entry. Threshold is where it happens. The proxy halls are the Synod's deepest working space; the envoys come for outputs; the Wardens keep the unspoken parts of the station from waking up unprepared.
 
-## Present Day <!-- Present Day -->
+## Present Day
 
 The station has been at L1 for as long as anyone remembers and shows no sign of moving. The Synod has been in residence for sixty-odd years. The Wardens have held the seals for almost as long. The terminus has carried Span traffic continuously since rediscovery. The envoys cycle through.
 

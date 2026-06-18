@@ -1,8 +1,5 @@
 > **Type:** species | **Tags:** species, resonance, ring-era
 
-
-# Gnomes
-
 Bioengineered by the [[elves|Elves]] during the ring era. Gnomes were designed — there is no polite way around the word — to interface with the orbital ring's [[resonance|Resonance]] systems. Their biology incorporates [[ringglass|Ringglass]] at a fundamental level: crystalline structures threaded through their skeletal system and nervous tissue, grown in place rather than implanted. A gnome is, in a very literal sense, part crystal.
 
 ## Biology
@@ -19,7 +16,7 @@ This makes gnomish longevity a class issue. Gnomes in well-funded technical posi
 
 Elderly gnomes in either case experience a gradual dulling of their resonance sense as the lattice degrades — the gnomish equivalent of going deaf, and treated with a similar mix of pragmatism and grief.
 
-## The Ethics <!-- Culture -->
+## The Ethics
 
 Gnomes were *made*. Designed by the elves to serve a function in the ring's infrastructure. This is historical fact, not speculation, and the ethical implications are a live issue in the present day even though nobody involved in the decision is still around to answer for it.
 
@@ -27,7 +24,7 @@ The debate is not abstract. Gnomes are people — fully autonomous, fully intell
 
 Gnomes themselves have complicated and varied feelings about this. Some consider their attunement a gift — a richer experience of the world than any other species has access to. Some consider it a brand — a reminder that they exist because someone wanted a product. Most hold both views simultaneously and don't appreciate outsiders trying to resolve the tension for them.
 
-## Relationship with Resonance <!-- Resonance -->
+## Relationship with Resonance
 
 Unmatched among living species. The elves were more knowledgeable, but gnomish attunement is more *immediate* — a gnome doesn't understand resonance intellectually, they experience it sensorially. This makes them invaluable in any resonance-related field: tuning, repair, prospecting, containment, medical applications. A gnome tuner can do in minutes what takes a human technician an hour with instruments.
 

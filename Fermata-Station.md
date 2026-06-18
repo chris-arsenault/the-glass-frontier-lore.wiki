@@ -1,8 +1,5 @@
 > **Type:** installation | **Tags:** governance, resonance, ring-hab, fluid-reality, music, social-structure | **Region:** glass-frontier | **Alias:** The Jazzocracy
 
-
-# Fermata Station
-
 *Known colloquially — and almost universally outside the station — as the Jazzocracy.*
 
 A ring hab governed by jazz. Not jazz-themed, not jazz-inspired — governed by the actual practice of playing jazz, through structured improvisation sessions where policy is proposed, contested, and resolved in real time by musicians playing together. The system works better than it has any right to, and worse than its inhabitants believe.
@@ -15,7 +12,7 @@ When the ring shattered, the fragment that would become Fermata Station containe
 
 A hundred and thirty years of ordinary human behavior did the rest.
 
-The [[Signal Famine|History Index]] sealed it. Cut off from the rest of the ring and the surface, Fermata had no model for governance except the one it was already practicing. By the time contact was re-established decades later, the system had calcified into something no outside observer would have designed on purpose and no inside resident could imagine replacing.
+The Signal Famine sealed it. Cut off from the rest of the ring and the surface, Fermata had no model for governance except the one it was already practicing. By the time contact was re-established decades later, the system had calcified into something no outside observer would have designed on purpose and no inside resident could imagine replacing.
 
 ## How It Works
 
@@ -47,7 +44,7 @@ In practice:
 
 **The Drone** — musicians who maintain the station's [[resonant frequencies|Resonance]] around the clock. Sound has structural consequences on this fragment; certain chord voicings physically hold the station together. The Drone is simultaneously the most essential function on the station and the least politically powerful, because its members can't leave their post to attend Session. Culturally revered. Practically ignored.
 
-## Notable Figures <!-- People -->
+## Notable Figures
 
 | Name | Species | Role | Notes |
 |------|---------|------|-------|
@@ -57,11 +54,11 @@ In practice:
 | Goruth | Orc | Comp player | Guitarist. The most politically effective person on the station who will never be accused of it. An orc who never solos, never draws attention, never leverages the directness his species is known for — his voicings during Sessions have a way of making certain resolutions feel natural and others feel forced. He describes himself as a servant of the music. He is not wrong, exactly. |
 | Dez Morrn | Human | Free Jazz leader | Trumpeter, organizer, and the reason the station's emergency repair crews stay busy. Genuinely believes the Standards have ossified into instruments of control. Also genuinely talented, which makes her harder to dismiss. Has been arrested — a concept the station barely has a framework for — twice. Both times, the Session called to resolve her case couldn't reach resolution, which she considers proof of her thesis. |
 
-## The Sit-In <!-- Governance -->
+## The Sit-In
 
 The citizenship test. You perform with the house ensemble. The evaluation isn't technical skill — it's whether you can listen, respond, hold space, and know when to stop. People train their entire lives for it. Some freeze. Some play beautifully and fail because they never once responded to what anyone else was doing. The word for someone who fails their Sit-In is said with genuine compassion, which somehow makes it worse.
 
-## The Standards <!-- Governance -->
+## The Standards
 
 The station's body of law. Not written statutes — jazz standards, each carrying accumulated meaning from every significant performance in which it was played. Calling a tune in Session isn't choosing music. It's invoking precedent.
 
@@ -71,7 +68,7 @@ Banned standards exist not by decree but by consensus. Certain tunes reopen sett
 
 New compositions are the equivalent of proposing new legislation. Most fail. The ones that enter the repertoire reshape the political landscape.
 
-## The Fermata Open <!-- Economy -->
+## The Fermata Open
 
 Once a year, Fermata Station holds the Open — a week-long festival that is simultaneously the station's biggest cultural event, its most important political season, and its primary source of trade revenue.
 
@@ -85,7 +82,7 @@ This is by design. The founders understood — or stumbled into understanding �
 
 **The Closing Session:** The last night of the Open is the Closing Session — the single most watched, most attended, most consequential performance of the year. Every unresolved political question that's been deferred gets called. The Chair picks the setlist. The room is standing-only. By tradition, the final tune is always a new composition — proposed legislation for the year ahead. Most of the station's landmark policies trace back to a Closing Session. So do most of its worst mistakes.
 
-## The Free Jazz Problem <!-- Tensions -->
+## The Free Jazz Problem
 
 A philosophical movement, an activist tradition, and occasionally a terrorist cell, often in the same room at the same time.
 
@@ -95,7 +92,7 @@ The complication: they're not entirely wrong. Some are genuinely trying to evolv
 
 The station doesn't know what to do with them. Suppressing them violates the foundational ethos. Ignoring them risks structural damage to the station. Co-opting them works until it doesn't.
 
-## Physics <!-- Mechanics -->
+## Physics
 
 The [[Glass Frontier's|The Glass Frontier]] loosened physics manifests on this fragment as a material relationship between sound and structure. This is not metaphor.
 
