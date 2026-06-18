@@ -27,3 +27,5 @@ The political impact was immediate and lasting. Forced entry went from "controve
 Hab Coriolis remains shuttered. The breach was sealed from outside after the surviving team member escaped. Nobody has attempted contact since. Whether the inhabitants are aware that the outside world exists, or whether the breach has been incorporated into their cosmology as a confirmed demonic incursion, is unknown.
 
 The survivor — *Venn Talis* *(stub)* — is a recognized figure in the present day. Not active — a recluse who gave testimony, refused further public engagement, and withdrew from the faction that mounted the expedition. Their account is studied in diplomatic training programs. "Coriolis" is shorthand in Accord politics for the consequences of assuming your values are universal.
+
+Coriolis ended the forced-contact era: forced entry went from controversial-but-sometimes-necessary to unconscionable. When the [[Tempered Accord]] was drafted years later, its sovereignty provisions — habs may legally refuse contact, and no faction may force entry — existed because of what happened here.

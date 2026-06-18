@@ -2,7 +2,7 @@
 
 Man-made reality tears. Places where the [[resonance|Resonance]] environment has broken so thoroughly that physics stops behaving consistently. They exist in Kaleidos orbit — in the [[Shear|The Shear]], adjacent to ring habs, in otherwise clean orbital space — and, for reasons nobody can explain, in the *Fracture* *(stub)*'s asteroid belt.
 
-The Bloom Zones were created by the *Silent Bloom* *(stub)* cascade of 2355 CE. They are expanding slowly. They require constant containment by the [[Displacement Council]]. They are the system's most dangerous ongoing crisis and its most productive source of artifacts nobody understands.
+The Bloom Zones were created by the *Silent Bloom* *(stub)* cascade of 2378 CE. They are expanding slowly. They require constant containment by the [[Displacement Council]]. They are the system's most dangerous ongoing crisis and its most productive source of artifacts nobody understands.
 
 ## What They're Like
 

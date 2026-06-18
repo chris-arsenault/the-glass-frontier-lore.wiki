@@ -1,6 +1,6 @@
 > **Type:** incident | **Tags:** danger, ring-hab
 
-The mass evacuation of mid-drift ring habs during the *Silent Bloom* *(stub)* cascade, beginning 2355 CE. Tens of thousands of [[Hab-Worlders|Hab-Worlder]] lost their sealed environments — the thing that defined their identity — in days to weeks.
+The mass evacuation of mid-drift ring habs during the *Silent Bloom* *(stub)* cascade, beginning 2378 CE. Tens of thousands of [[Hab-Worlders|Hab-Worlder]] lost their sealed environments — the thing that defined their identity — in days to weeks.
 
 ## Course
 
@@ -23,3 +23,5 @@ The refugees brought something besides need: expertise. They had lived in the re
 The Displacement is the system's most recent mass trauma. Everyone alive remembers it or knows someone who lived through it. It is not history — it is current events, still unfolding, still producing consequences.
 
 The mass evacuation it forced is what called the [[Displacement Council]] into being — an emergency body that never got to stop being one.
+
+The Silent Bloom cascade is what forced the evacuation: as mid-drift habs lost their sealed environments in days, tens of thousands of [[Hab-Worlders|Hab-Worlder]] had to flee the only world they knew.
