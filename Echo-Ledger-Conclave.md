@@ -78,6 +78,8 @@ The Bloom containment work has raised their profile. Before the Silent Bloom, th
 
 The Conclave formed during the Rekindling, when reconnecting settlements compared notes about the [[Echo Rivers]] and realized the same fragments were surfacing planet-wide. The early archivists were just listeners — people who sat near surfacing points and wrote down what they heard. The Conclave organized them, standardized their methods, and claimed custodianship over the material. The claim stuck because nobody else wanted the job: cataloguing the conversations of dead strangers attracts a specific patient, obsessive, ambiguity-tolerant personality, and the Conclave has been selecting for it ever since.
 
+The [[Echo Ledger Conclave]] supplies the [[stillwater|Stillwater]] the buoys consume — every buoy deployed is archival medium that is no longer preserving history.
+
 The Conclave exists to read the [[Echo Rivers]] — cataloguing the pre-Glassfall fragments that surface in deep crystal, and the conspicuous gaps where something was scrubbed out.
 
 Its principal seat is in [[Sable Crescent]], where the largest river surfacing points are.

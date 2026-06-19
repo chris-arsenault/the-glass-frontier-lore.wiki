@@ -16,9 +16,9 @@ Walking up the crater is a measure of social ascent that everyone notices and no
 
 The Clarisant did not build the upper rim. They settled it.
 
-Embedded in the upper terraces is a pre-Glassfall observatory — a ring-era installation whose original purpose is not recorded but whose architecture is unmistakable. The observatory's central hall is a long crystalline chamber tuned to a resonance state so quiet that a Tuner standing inside it can feel the rest of the system as background hum. The Famine-era founders of the guild discovered this property by accident and recognized what it meant: the observatory was a clean room for resonance practice, a place where a trained sense could be calibrated against silence.
+Embedded in the upper terraces is a pre-Glassfall observatory — a ring-era installation whose original purpose is not recorded but whose architecture is unmistakable. The observatory's central hall is a long crystalline chamber tuned to a resonance state so quiet that a Tuner standing inside it can feel the rest of the system as background hum: a clean room for resonance practice, a place where a trained sense can be calibrated against silence.
 
-The Academy was built around the observatory. The crater's resonance-quiet pocket — a function of orbital geometry, the parent planet's mass, and properties of the crater itself that nobody fully understands — extends to most of the upper terraces. Pelhari is not the only resonance-quiet place in the system, but it is the most reliable and the easiest to live in.
+The crater's resonance-quiet pocket — a function of orbital geometry, the parent planet's mass, and properties of the crater itself that nobody fully understands — extends to most of the upper terraces. Pelhari is not the only resonance-quiet place in the system, but it is the most reliable and the easiest to live in.
 
 The observatory itself still functions. The Academy uses it for examinations and for the deepest stages of mastery training. What it was originally observing remains an open question.
 
@@ -51,6 +51,8 @@ Outsiders are visible for years. A Tuner who comes to Pelhari for mastery traini
 Pelhari is a working city built around an institution it does not entirely belong to. The Academy is part of the city's identity; the city is not part of the Academy's identity, and the asymmetry is well understood. The miners would still mine. The wrights would still build. The terminus port would still receive Span traffic. The Academy needs Pelhari more than Pelhari needs the Academy, and the Academy is grown-up enough to admit it most of the time.
 
 The sky turns. The terraces light and dim. The work continues.
+
+The Famine-era founders of the [[Clarisant]] discovered by accident that the embedded pre-Glassfall observatory was a clean room for [[resonance|Resonance]] practice — a place where a trained sense could be calibrated against silence — and built the Academy around it. What the observatory was originally observing remains an open question.
 
 Pelhari orbits Vastine, far enough out that its independence was never really in question.
 

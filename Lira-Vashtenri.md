@@ -24,6 +24,8 @@ After developing the containment buoy network, Lira founded the [[Displacement C
 
 After the Bloom, her containment work required [[stillwater|Stillwater]] for damping buoys. The [[Echo Ledger Conclave]] produces most of the system's stillwater supply, and they had no reason to prioritize a former refinery mechanic's requisitions. Securing that supply line — convincing an academic institution to divert resources toward an unproven containment method proposed by someone they'd never heard of — was its own battle.
 
+[[Lira Vashtenri]] designed it, after noticing the [[Bloom Zones]] bled along specific corridors rather than expanding uniformly — containment by observation, not theory.
+
 Lira Vashtenri designed [[Lira's Wall]] — the containment architecture that made the Bloom Zones survivable, built from scratch by someone who left the archives to do it.
 
 She built her containment operation into what became the [[Displacement Council]], and has run inside it ever since.

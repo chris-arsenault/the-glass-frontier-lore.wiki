@@ -89,7 +89,9 @@
 - [[Glasswake Founded]]
 - [[Keel Reestablished]]
 - [[Lattice Proxy Synod Formed]]
+- [[Liras Wall First Deployment]]
 - [[Meridian Answered First Signal]]
+- [[Pelhari Academy Founded]]
 - [[Pyre Overload]]
 - [[Shardfall]]
 - [[Shear Compact Formed]]
@@ -98,6 +100,8 @@
 - [[Span Nine Rediscovered]]
 - [[Tempered Accord Ratified]]
 - [[The Glassfall]]
+- [[Threshold Lower Vault Incident]]
+- [[Threshold Telleran Lost]]
 - [[Vantara Arms Escorts]]
 - [[Vantara Founded]]
 

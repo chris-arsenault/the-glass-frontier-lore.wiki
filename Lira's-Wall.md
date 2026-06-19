@@ -12,10 +12,10 @@ The technology is mid-bandwidth kinetic and signal work — within the range of 
 
 ## Significance
 
-Lira's Wall proved that the Bloom could be stopped. Before the first buoy deployment, the prevailing assumption was that the zones would expand until they ran out of ringglass-dense space to distort — which, in a system built on ringglass, meant everywhere. The Wall turned "unstoppable catastrophe" into "difficult but manageable problem."
-
-The [[Bloom Coalition]] almost didn't approve the deployment. The buoys required stillwater — the Conclave's most valuable archival medium, irreplaceable in the quantities needed. Committing it to containment meant choosing the present over the past. The Conclave recognized the need. They have not stopped wishing there was another way.
+Lira's Wall proved that the Bloom could be stopped. The prevailing assumption had been that the zones would expand until they ran out of ringglass-dense space to distort — which, in a system built on ringglass, meant everywhere. The Wall turned "unstoppable catastrophe" into "difficult but manageable problem."
 
 Every buoy deployed is stillwater that isn't preserving history. The [[Displacement Council]] maintains the network. The Conclave supplies the stillwater. The tension between these two needs — containment and preservation — is one of the system's quietest and most consequential ongoing negotiations.
+
+The [[Bloom Coalition]] almost didn't approve it: the buoys required [[stillwater|Stillwater]], the [[Echo Ledger Conclave]]'s most valuable archival medium, and committing it to containment meant choosing the present over the past. The Conclave recognized the need and approved. The first buoy network went out along an active [[Bloom Zone|Bloom Zones]] boundary and held — proof that the Bloom could be contained.
 
 Lira's Wall depends on [[Stillwater]] — the deep-water resonance reservoir that gives the containment field something stable to anchor against.
