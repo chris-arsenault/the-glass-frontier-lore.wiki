@@ -17,11 +17,18 @@
 | [[Displacement Council Takes Cordons]] | incident | — |  |
 | [[Duthrek Takes Coremark]] | incident | — |  |
 | [[Echo Ledger Conclave Formed]] | incident | — |  |
+| [[Fermata Founded]] | incident | — |  |
+| [[Fermata Sealed By Famine]] | incident | — |  |
+| [[Glasswake First Signal]] | incident | — |  |
+| [[Glasswake Founded]] | incident | — |  |
 | [[Keel Reestablished]] | incident | — |  |
 | [[Lattice Proxy Synod Formed]] | incident | — |  |
+| [[Meridian Answered First Signal]] | incident | — |  |
 | [[Pyre Overload]] | incident | — |  |
 | [[Shardfall]] | incident | recognized | salvage, military, danger |
 | [[Shear Compact Formed]] | incident | — |  |
+| [[Sithari Becomes Capital]] | incident | — |  |
+| [[Sithari Held The Glassfall]] | incident | — |  |
 | [[Span Nine Rediscovered]] | incident | — |  |
 | [[Tempered Accord Ratified]] | incident | — |  |
 | [[The Glassfall]] | incident | mythic | catastrophe, origin |

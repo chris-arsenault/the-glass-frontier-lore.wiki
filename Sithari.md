@@ -4,14 +4,6 @@ The largest city in the Kaleidos system by a wide margin. Population a few milli
 
 Sithari is a Sitharian word that means, roughly, "the place that kept going." It did.
 
-## Origin
-
-Before the [[Glassfall|The Glassfall]], this was a ring-era research complex — a fortified campus tied to [[resonance|Resonance]] science, probably built with elven involvement given the sophistication of what survives in the deepest levels. The complex was designed to endure. Hardened walls, independent power systems, sealed laboratories that could run without the ring's infrastructure. The work inside was considered too important to lose.
-
-When the ring fell, the campus held. Power stayed on. The walls stayed up. The institutional culture — committees, schedules, chains of authority — stayed intact while the world outside came apart. People consolidated around it within weeks. The campus became a refugee center, then a settlement, then a city.
-
-The transition from research outpost to capital wasn't planned. It happened because Sithari had three things nobody else did in the early Signal Famine: functioning infrastructure, an organizational culture that could scale, and walls. By the time the Famine ended, the campus was a neighborhood in a city of hundreds of thousands, and nobody remembered when the settlement had stopped being temporary.
-
 ## The Layers
 
 Sithari is vertical in a way that isn't immediately obvious from the surface. The modern city sits on top of the ring-era campus, which sits on top of older construction that predates the research complex. Go down far enough and you find rooms that don't appear on any survey, corridors that follow geometries the original builders understood and nobody since has replicated, and — occasionally — sealed chambers that open onto spaces larger than they should be.
@@ -58,6 +50,10 @@ The light is equatorial and filtered through ring debris. Prismatic weather is n
 
 Everyone speaks Sitharian. Everyone who doesn't learns to. The register is precise, measured, and carries an assumption of competence that can feel like warmth or condescension depending on which end of it you're on.
 
+Before the [[Glassfall|The Glassfall]] this was a ring-era [[resonance|Resonance]]-science complex — hardened walls, independent power, sealed labs that could run without the ring. When the ring fell, the campus held: power stayed on, the walls stayed up, and the institutional culture stayed intact while the world outside came apart. People consolidated around it within weeks.
+
+By the time the Signal Famine ended, the campus was a neighborhood in a city of hundreds of thousands, and nobody remembered when the settlement had stopped being temporary. Functioning infrastructure, an organizational culture that could scale, and walls had turned a research outpost into the de facto capital of the system.
+
 Sithari sits on the surface of Kaleidos — the largest planetside settlement and the system's prestige register.
 
 Its wealth runs on [[ringglass|Ringglass]]: Sithari is where Shear salvage is graded, financed, and turned into respectable money.
@@ -67,3 +63,5 @@ Like every major settlement it runs on [[resonance|Resonance]] — but Sithari r
 Since the Accord's founding it has hosted the [[Tempered Accord]]'s standing offices — a convenience the city wields and resents in equal measure.
 
 It is the surface terminus of [[the Keel|The Keel]], where the orbital trade lane finally touches ground.
+
+Sithari is run by the Continuity — the party that has held power effectively unchallenged since the city stabilized during the Famine, and whose name is its argument: the alternative to their governance is discontinuity.

@@ -1,12 +1,8 @@
 > **Type:** installation | **Tags:** surface, trade, ring-era
 
-A mining town on Kaleidos's surface, built around the ruins of a ring hab fragment that fell during the [[Glassfall|The Glassfall]]. The fragment's inter-hab communication equipment — buried in the wreckage for sixty years — turned out to need only minor repair to function. Glasswake didn't set out to reconnect the world. A salvage crew poking through old wreckage found a transmitter that still had power, and one of them knew enough to make it talk.
-
-That was roughly 2305 CE. The first long-range signal after the Signal Famine went from Glasswake to [[Hab Meridian]], a ring hab whose receiver happened to still be listening. The reconnection began with two communities that stumbled into it.
+A mining town on Kaleidos's surface, built around the ruins of a ring hab fragment that fell during the [[Glassfall|The Glassfall]]. The fragment's inter-hab communication equipment — buried in the wreckage for sixty years — turned out to need only minor repair to function. Glasswake didn't set out to reconnect the world; a salvage crew poking through old wreckage found a transmitter that still had power, and one of them knew enough to make it talk.
 
 ## Origin
-
-Before the Glassfall, the site was nothing — open ground near the impact zone of a ring fragment large enough to survive descent mostly intact. The fragment hit hard enough to half-bury itself, creating a ridge of fused crystal and stone that the first settlers built against for shelter during the Famine. The settlement grew around the wreckage the way a town grows around a crossroads: not by plan, but because people kept showing up.
 
 What it was before the Famine — what the original ring hab was, who lived in it, what it was called — nobody knows, and nobody particularly cares. The fragment is a resource, not a heritage site. Miners work the ringglass deposits in the impact debris. The old hab structures serve as foundations, warehouses, and — in one case — a pub.
 
@@ -24,6 +20,12 @@ A working town that happens to be famous. The streets are dusty from the mines. 
 
 A surface-access spur connects Glasswake to [[the Keel|The Keel]], the system's primary orbital trade lane. This makes the town a minor waypoint — not a hub, but a place where kites descending from the Keel stop and crews resupply.
 
+A ring fragment fell during the [[Glassfall|The Glassfall]] and half-buried itself, leaving a ridge of fused crystal and stone. The first settlers built against it for shelter during the Famine, and the town grew around the wreckage the way a town grows around a crossroads — not by plan, but because people kept showing up.
+
+A salvage crew found a pre-Glassfall transmitter that still had power, and one of them knew enough to make it talk. The first long-range signal after the Signal Famine went from Glasswake to [[Hab Meridian]], whose receiver happened to still be listening. The reconnection of the system began with two communities that stumbled into it.
+
 Glasswake sits on the surface of Kaleidos — one of the two settlements that first reconnected when the long silence broke.
 
 It has held its stretch of coast since the early Famine, a surface town that kept its lights on through the worst of the isolation.
+
+Its oldest tie is to [[Hab Meridian]] — the hab that answered the First Signal — and the partnership has run continuously ever since.

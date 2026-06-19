@@ -6,14 +6,6 @@ A ring hab governed by jazz. Not jazz-themed, not jazz-inspired — governed by 
 
 The inhabitants call it Fermata. The name predates the Glassfall — it was the ring-era module designation, and the station kept it out of a stubbornness that passes for tradition. Everyone else calls it the Jazzocracy, a term Fermata's residents consider reductive but have stopped correcting.
 
-## Origin
-
-When the ring shattered, the fragment that would become Fermata Station contained, among other things, a bar. The bar had power, social structure, and a culture of resolving tension through call-and-response. That was more than most fragments had. The bartender kept pouring. The band kept playing. Adjacent compartments were absorbed not through force but through need — the bar was the only place with a functioning social contract.
-
-A hundred and thirty years of ordinary human behavior did the rest.
-
-The Signal Famine sealed it. Cut off from the rest of the ring and the surface, Fermata had no model for governance except the one it was already practicing. By the time contact was re-established decades later, the system had calcified into something no outside observer would have designed on purpose and no inside resident could imagine replacing.
-
 ## How It Works
 
 Three principles hold the system together:
@@ -109,6 +101,10 @@ The [[Glass Frontier's|The Glass Frontier]] loosened physics manifests on this f
 - Essential labor vs. political power. The Drone keeps everyone alive and has no seat at the table.
 - Listening as virtue vs. listening as control. The highest cultural value is also the most effective tool for keeping people quiet.
 - Beauty vs. justice. Sometimes the most musically satisfying resolution isn't the fair one. The station has no mechanism for distinguishing between the two.
+
+When the ring shattered, the fragment that would become Fermata contained a bar — power, social structure, and a culture of resolving tension through call-and-response. That was more than most fragments had. The bartender kept pouring, the band kept playing, and adjacent compartments were absorbed not through force but through need: the bar was the only place with a functioning social contract.
+
+The Signal Famine sealed it. Cut off from the ring and the surface, Fermata had no model for governance except the one it was already practicing. By the time contact was re-established decades later, the jazz system had calcified into something no outsider would have designed and no resident could imagine replacing.
 
 Fermata holds a quiet orbit of Kaleidos, far enough from the busy lanes that its strange internal life goes mostly unwatched.
 

@@ -6,8 +6,6 @@ The hab has banked on the reconnection. There is no other Meridian. There is no 
 
 ## The First Signal
 
-The reconnection happened in 2305 CE. A salvage crew in [[Glasswake]] repaired a half-buried pre-Glassfall transmitter and pushed a signal into orbit; Hab Meridian's standing watch — a single technician on a long shift, working an old receiver that nobody had expected to ever do anything — heard the carrier wave come in, recognized it for what it was, and answered. The first cross-channel conversation in sixty years lasted forty-three minutes and was largely about whether the signal was real.
-
 The conversation was recorded. The Hab Meridian side of the recording survives in the hab's archives. The Glasswake side does not survive — the transmitter shorted out three days later and the recording medium degraded — but the Meridian recording captures both sides of the exchange. The technician who answered the call, **Aless Vorrith**, lived to be ninety-one years old and spent the last forty years of her life giving the same five-minute talk to visiting groups, three times a day, in the small chamber where she had taken the signal. She was buried in the hab. Her successor in the role is the great-granddaughter of her apprentice and gives a version of the same five-minute talk.
 
 The hab's continuing relationship with Glasswake is one of the closest cross-orbit partnerships in the system. Trade flows freely between them. Delegations cross at the major civic anniversaries. The two communities' children study each other's histories as a matter of course. But the relationship is a working one, not a sentimental one. The sentimental work happens elsewhere in the hab.
@@ -63,6 +61,8 @@ Hab Meridian in 2438 CE is one of the most stable institutions in the system. Th
 There is a small ongoing argument, mostly internal, about whether the Period Arc should be expanded to preserve later founding-era developments — the 2310s, the 2320s, the early Contested Reach period. The argument has not been resolved. The hab's institutional disposition is conservative; the existing arc covers the founding decade, and the decade is what matters most, and expansion would dilute the focus. The argument will continue. The hab will continue.
 
 The signal Aless Vorrith answered in 2305 is still played, daily, in the radio room she once worked in, by people whose grandparents knew her. The conversation is forty-three minutes long. Visitors who want to hear the whole thing have to schedule a slot. Most do.
+
+Hab Meridian's standing watch — a single technician, **Aless Vorrith**, on a long shift at an old receiver nobody expected to ever do anything — heard the carrier wave come in from [[Glasswake]], recognized it, and answered. The first cross-channel conversation in sixty years lasted forty-three minutes and was largely about whether the signal was real. Meridian has banked its entire civic identity on that moment ever since.
 
 Hab Meridian rides Kaleidos orbit, one of the larger surviving fragments and an early, deliberate experiment in reconnection.
 
