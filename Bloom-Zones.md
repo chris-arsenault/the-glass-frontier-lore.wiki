@@ -2,7 +2,7 @@
 
 Man-made reality tears. Places where the [[resonance|Resonance]] environment has broken so thoroughly that physics stops behaving consistently. They exist in Kaleidos orbit — in the [[Shear|The Shear]], adjacent to ring habs, in otherwise clean orbital space — and, for reasons nobody can explain, in the *Fracture* *(stub)*'s asteroid belt.
 
-The Bloom Zones were created by the *Silent Bloom* *(stub)* cascade of 2378 CE. They are expanding slowly. They require constant containment by the [[Displacement Council]]. They are the system's most dangerous ongoing crisis and its most productive source of artifacts nobody understands.
+They are expanding slowly. They require constant containment by the [[Displacement Council]]. They are the system's most dangerous ongoing crisis and its most productive source of artifacts nobody understands.
 
 ## What They're Like
 
@@ -23,6 +23,8 @@ A zone can appear next to a stable ring hab in clean orbital space. This is the 
 The Bloom Zones near Kaleidos have known causes — [[Coremark]]'s overload at [[Pyre]], the *Span replication experiment* *(stub)*. But Bloom-identical reality tears have manifested in the *Fracture* *(stub)*'s asteroid belt, thousands of kilometers from Kaleidos. The Fracture has its own ancient history of destruction — a shattered planet, cosmically older than the ring's collapse.
 
 Why is the Bloom there? Why not anywhere else? Those who look closely are deeply concerned. Most people either don't believe it or don't care. The connection is one of the system's open questions with no satisfying answer.
+
+The Bloom Zones were born in the Silent Bloom cascade — the resonance disaster that tore the first reality fractures open across the mid-drift and left a crisis that has only spread since.
 
 The Bloom Zones sit in Kaleidos's orbit, clustered across the mid-drift ring fragments where the cascade first took hold.
 

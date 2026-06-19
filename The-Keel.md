@@ -1,6 +1,6 @@
 > **Type:** installation | **Tags:** trade, orbital, salvage, danger, navigation
 
-The system's primary trade lane — an orbital route connecting [[ringglass|Ringglass]] production zones in [[The Shear]], major refinement facilities, [[Sithari]], and *Ashvane* *(stub)* at the far end. The Keel was the first major trade route re-established after the Signal Famine, and it remains the single most important corridor for bulk commerce in the Kaleidos system.
+The system's primary trade lane — an orbital route connecting [[ringglass|Ringglass]] production zones in [[The Shear]], major refinement facilities, [[Sithari]], and *Ashvane* *(stub)* at the far end. It remains the single most important corridor for bulk commerce in the Kaleidos system.
 
 The name comes from its shape on a navigation chart — a long central spine with subsidiary routes branching off like ribs. A ship on the Keel is following the spine. A ship heading to a secondary destination peels off at one of the branch points.
 
@@ -45,6 +45,8 @@ The Keel is contested and portions are dangerous.
 Control of the Keel has been contested since it was established. During the Contested Reach, route segments changed hands three times. The Bitter Reach added new grievances. The Accord era has stabilized most of the route, but "most" is not "all."
 
 The fundamental tension is economic: the Keel is too valuable for anyone to control exclusively and too important for anyone to ignore. [[Vantara]] maintains the infrastructure but doesn't claim sovereignty. [[Sithari]] regulates the financial layer but can't police the corridor. The [[Shear Compact]] has jurisdiction over Shear segments but not the open-space portions. The result is a patchwork of overlapping authorities, gaps between them, and people who make their living in those gaps.
+
+When the Signal Famine broke, the Keel was the first major trade route brought back into service — the spine along which bulk commerce reconnected, and the corridor every later route branched from.
 
 The Keel runs through Kaleidos orbit — the main trade lane threading the inhabited ring fragments end to end.
 

@@ -5,6 +5,7 @@
 | [[Bloom Coalition Dissolved]] | incident | — |  |
 | [[Bloom Coalition Formed]] | incident | — |  |
 | [[Bloom Coalition Hands Off Cordons]] | incident | — |  |
+| [[Bloom Zones Created]] | incident | — |  |
 | [[Clarisant Bloom Hawk Split]] | incident | — |  |
 | [[Coremark Disgraced]] | incident | — |  |
 | [[Coremark Expands]] | incident | — |  |
@@ -16,9 +17,12 @@
 | [[Displacement Council Takes Cordons]] | incident | — |  |
 | [[Duthrek Takes Coremark]] | incident | — |  |
 | [[Echo Ledger Conclave Formed]] | incident | — |  |
+| [[Keel Reestablished]] | incident | — |  |
 | [[Lattice Proxy Synod Formed]] | incident | — |  |
+| [[Pyre Overload]] | incident | — |  |
 | [[Shardfall]] | incident | recognized | salvage, military, danger |
 | [[Shear Compact Formed]] | incident | — |  |
+| [[Span Nine Rediscovered]] | incident | — |  |
 | [[Tempered Accord Ratified]] | incident | — |  |
 | [[The Glassfall]] | incident | mythic | catastrophe, origin |
 | [[Vantara Arms Escorts]] | incident | — |  |

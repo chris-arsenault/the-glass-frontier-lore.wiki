@@ -1,0 +1,3 @@
+> **Type:** incident
+
+Pyre was a mid-drift refinery — part of [[Coremark]]'s expansion beyond its deep-Shear niche in the 2340s–2350s, at peak one of the highest-throughput plants in the Shear. It ran in an environment already past its limits: decades of unrestrained harvesting had depleted the ambient resonance ecology, and the nearby *Span replication experiment* *(stub)* had fractured local space. The overload was not one dramatic failure but a cascade of small negligences — safety margins treated as obstacles, precursor readings dismissed as noise by operators who lacked the [[elven|Elves]] knowledge to recognize them. The refinery burned with pale resonance fire visible across the mid-drift, and the Silent Bloom began.
