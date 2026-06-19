@@ -20,8 +20,6 @@ The elves didn't just build the ring. They understood it. And then they were gon
 
 ## The Disappearance
 
-During the Signal Famine, communications across the system collapsed for roughly sixty years. When they resumed, the elves were not among the voices that came back online. No settlements reported elven populations. No ring habs contained elven communities. No individuals came forward.
-
 Sixty years is a long time for most species. For elves, with their centuries-long lifespans, it's barely a generation. Whatever happened, it wasn't that they simply died out during the Famine. The timeline doesn't support it.
 
 What the timeline does support is something more deliberate. The Famine provided cover — communications were already down, records were already fragmenting, entire communities were already losing track of each other. If you wanted to vanish from a civilization, the Famine was the moment to do it.
@@ -61,6 +59,8 @@ What nobody can explain:
 - Are there still elves in the system, somewhere, and if so — what have they been doing for over two centuries?
 
 The last question is the one people don't ask in polite company. It implies things about the Famine, about the [[Glassfall|The Glassfall]], and about the current state of the system that nobody is prepared to deal with.
+
+When communications resumed after roughly sixty years of Signal Famine, the elves were not among the voices that came back online. No settlement reported elven populations; no ring hab contained an elven community; no individuals came forward. Their centuries-long lifespans rule out simple die-off — whatever happened, it was not attrition.
 
 The elves built the orbital ring that became the [[Glass Frontier|The Glass Frontier]] — a generational megastructure project, and the single fact about them no Redaction could erase.
 
