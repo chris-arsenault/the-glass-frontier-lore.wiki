@@ -57,3 +57,5 @@ The subculture is not romantic about itself. Ratters die in the Shear at rates t
 Ratters work the [[Shear|The Shear]] — independent salvage crews, no corporation behind them, taking the risks for the whole take.
 
 The boldest push into the [[deep Shear|Deep Shear]], where the grade is highest, the charts run out, and [[Coremark]] territory is best avoided.
+
+[[Glasswake]]'s dock fringe is the most common public-facing Ratter port — where flotillas put in to sell salvage, hire on, and settle debts.

@@ -32,4 +32,8 @@ The Accord holds. The ducks are fine. Whether either condition is permanent rema
 
 Born from exhaustion at the end of the Bitter Reach. The [[Bloom Coalition]] had proved cooperation worked; the Bitter Reach proved the system couldn't survive without it; the [[Shear Compact]] proved emergency structures could become permanent. By the time the fighting stopped the preconditions only needed writing down. Three institutions shaped it: the [[Lattice Proxy Synod]] supplied an AI-derived governance model, [[Vantara]] the trade provisions, and the [[Displacement Council]] the humanitarian framework and the trusted-mediator role.
 
+The [[Tempered Accord]] was substantially architected by Sithari political thinkers — its procedural rigor, its institutional memory, and its bureaucratic inertia all bear the Sithari stamp, which other cultures have not failed to notice.
+
 The Accord keeps its standing offices at [[Sithari]] — convenient, central, and a constant low irritation to a city that would rather not host anyone's authority but its own.
+
+Its sovereignty provisions legally permit the [[shuttered habs|Shuttered Habs]] to refuse contact — the hard-won principle, born at Coriolis, that no faction may force entry.
