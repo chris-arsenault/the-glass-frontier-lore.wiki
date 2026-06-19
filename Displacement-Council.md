@@ -2,14 +2,6 @@
 
 A neutral containment order born from the [[Displacement]] refugee crisis. The Council maintains [[Bloom Zone|Bloom Zones]] containment cordons, provides humanitarian support to displaced communities, and serves as a trusted mediator precisely because they refused to take sides during the Bitter Reach.
 
-## Origin
-
-The Council formed around 2358 CE from Bloom refugees who organized first for advocacy — demanding settlement rights, resource access, recognition — and then evolved into something the system needed more: a dedicated containment force. The people who'd lost their habs to the Bloom turned out to be the ones best equipped to contain it.
-
-Neutrality was written into the founding charter from day one. The [[Bloom Coalition]] had just fractured into the Bitter Reach, and the founders watched cooperation die because factions used the crisis for political leverage. The Council's charter explicitly prohibits taking sides in inter-faction disputes. Containment requires everyone's cooperation. You can't maintain cordons if half the system won't talk to you.
-
-The first leader burned out quickly in the early chaos — the job was impossible at that scale with those resources. *Oram Sells* *(stub)* became the second First Threshold, held the position for eleven years, and built the Council into what it is today. [[Dern Talish]] is the fourth.
-
 ## Operations
 
 **Containment.** The Council's primary mission. Cordon stations around every known [[Bloom Zone|Bloom Zones]], crewed by rotating teams who monitor the zones' boundaries and deploy damping buoys when expansion threatens. The containment technology is based on [[Lira's Wall]] — [[stillwater|Stillwater]] resonance dampers that calm the cascade frequencies along zone boundaries. Each buoy represents [[stillwater|Stillwater]] that the [[Echo Ledger Conclave]] wishes were storing history instead of holding back reality tears.
@@ -27,6 +19,10 @@ The Council's neutrality is its greatest asset and its greatest constraint. Trus
 ## Present Day
 
 [[Dern Talish]] leads. Containment holds. The zones have not contracted.
+
+Born from the [[Displacement]] — Bloom refugees who first organized for advocacy (settlement rights, resource access, recognition) and turned out to be the people best equipped to contain the thing that had displaced them. Neutrality was written into the founding charter from day one: the founders had just watched the [[Bloom Coalition]] strain as factions used the crisis for leverage, and they prohibited the Council from ever taking sides. You cannot hold cordons if half the system won't talk to you.
+
+It formalized as a standing containment order and took the physical Bloom cordons over from the [[Bloom Coalition]]. The first generation of Thresholds came straight from the Coalition's field-command leads. The first burned out fast — the job was impossible at that scale — and *Oram Sells* *(stub)* became the second First Threshold, held it eleven years, and built the Council into its modern form. [[Dern Talish]] is the fourth.
 
 The Council's whole purpose is the [[Bloom Zones]]: cordoning them, watching them, and holding the line that keeps the distortion from spreading.
 

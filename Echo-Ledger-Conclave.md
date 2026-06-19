@@ -4,12 +4,6 @@ Archivists. Gatekeepers. The people who catalogue what the ground remembers and 
 
 The Conclave exists because the [[Echo Rivers]] exist, and because someone had to take responsibility for what surfaces in them. They are headquartered in the [[Sable Crescent]], where the rivers are densest, and they have made themselves indispensable to anyone who needs the past authenticated, interpreted, or — occasionally — suppressed.
 
-## Origin
-
-The Conclave formed during the Rekindling, roughly 2310 CE, when reconnecting settlements began comparing notes about the [[Echo Rivers]] and realized the same phenomenon was surfacing across the planet. Early archivists were just listeners — people who sat near surfacing points and wrote down what they heard. The Conclave organized them, standardized their methods, and — critically — claimed custodianship over the material.
-
-The claim stuck because nobody else wanted the job. Cataloguing fragments of dead strangers' conversations is not glamorous work. It attracts a specific personality: patient, obsessive, comfortable with ambiguity, and inclined to treat knowledge as an end in itself. The Conclave selected for these traits and has been selecting for them ever since.
-
 ## Structure
 
 Mid-tier faction — larger than a guild, smaller than a government. The Conclave operates from [[Thornvault]], their headquarters in the Sable Crescent: a castle-like complex built on a natural bridge spanning a canyon, positioned to face the glasslight at dusk. The architecture is deliberately imposing — soaring crystal-laced buttresses, open galleries that channel ambient river sound through the halls. The building is a statement: we are serious people doing serious work.
@@ -81,6 +75,8 @@ The Conclave is secure, solvent, and slightly too pleased with itself. Their exp
 The Bloom containment work has raised their profile. Before the Silent Bloom, the Conclave was a niche academic institution. Now they're a faction with practical relevance to the system's biggest ongoing crisis. Some senior archivists are uncomfortable with this. Others are enjoying it more than they'd admit.
 
 [[Lira Vashtenri]] left the Conclave to join the [[Displacement Council]], taking her resonance expertise with her. The Conclave considers this a personal betrayal dressed up as public service. Lira considers it the most useful thing she's ever done. They are both correct.
+
+The Conclave formed during the Rekindling, when reconnecting settlements compared notes about the [[Echo Rivers]] and realized the same fragments were surfacing planet-wide. The early archivists were just listeners — people who sat near surfacing points and wrote down what they heard. The Conclave organized them, standardized their methods, and claimed custodianship over the material. The claim stuck because nobody else wanted the job: cataloguing the conversations of dead strangers attracts a specific patient, obsessive, ambiguity-tolerant personality, and the Conclave has been selecting for it ever since.
 
 The Conclave exists to read the [[Echo Rivers]] — cataloguing the pre-Glassfall fragments that surface in deep crystal, and the conspicuous gaps where something was scrubbed out.
 

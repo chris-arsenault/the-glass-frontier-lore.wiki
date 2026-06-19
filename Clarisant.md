@@ -58,6 +58,8 @@ The future is not certain. Ringglass demand is climbing. The Bloom work continue
 
 None of this is yet a crisis. The Clarisant's institutional posture has always been that the work is the answer to the questions about the work. They keep training. They keep certifying. They keep showing up.
 
+When the Silent Bloom ignited, a faction of Tuners — the Hawks — began pressing the guild to make Bloom-containment work its future; the Skeptics called it a meatgrinder. The argument never resolved: the Hawks win the votes, the Skeptics win the resignations.
+
 The Clarisant trains and certifies [[Tuners]] — a medical-board-style guild that gatekeeps in the name of public safety rather than dogma.
 
 It is headquartered at [[Pelhari]], from which its satellite offices reach as far as the routes allow.

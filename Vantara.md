@@ -4,7 +4,7 @@
 
 The system's largest travel and logistics corporation. Vantara operates [[KITE]] fleets, manages trade route infrastructure, runs hospitality venues across the ring and major surface settlements, and generally positions itself as the entity that makes moving through the Kaleidos system comfortable, reliable, and — if you pay for the premium tier — pleasant.
 
-The name is corporate-smooth by design. Vantara was founded during the Rekindling when the first inter-settlement trade networks needed someone to handle the boring parts: scheduling, maintenance, crew rotation, waystation provisioning. The founders understood that the money wasn't in the cargo — it was in making the journey tolerable for the people carrying it.
+The name is corporate-smooth by design.
 
 ## Structure
 
@@ -22,7 +22,7 @@ Vantara is publicly traded, politically neutral, and genuinely multinational —
 
 **Route management.** Vantara doesn't own trade routes — nobody does, formally — but they maintain the infrastructure: navigation beacons, refueling stations, emergency rescue coverage. This is expensive public-good work that Vantara performs because it supports their core business and because nobody else was going to do it. The [[Tempered Accord]] subsidizes some of it. The rest comes from usage fees that everyone complains about and everyone pays.
 
-**Armed escorts.** During the Contested Reach, Vantara started arming convoy escorts after their ships were targeted on disputed corridors. The escorts remain. Piracy on [[the Keel|The Keel]] and other routes is an ongoing problem, and Vantara's security division is the largest private armed force operating in civilian space. They are not a military. They are very clear about this. Their ships carry weapons anyway.
+**Armed escorts.** Piracy on [[the Keel|The Keel]] and other routes is an ongoing problem, and Vantara's security division is the largest private armed force operating in civilian space. They are not a military. They are very clear about this. Their ships carry weapons anyway.
 
 ## Tensions
 
@@ -37,6 +37,10 @@ The [[Ratters]] and independent operators view Vantara with the mix of resentmen
 Vantara is secure, profitable, and expanding. The Accord era has been good for them — stability means more trade, more travel, more demand for reliable logistics. Their fleet is growing. Their waystation network is extending into newly contacted far-drift ring habs. Their Chief Experience Officer is on a media tour promoting Vantara's new luxury cruise line through the scenic segments of [[The Shear]], which is either visionary or reckless depending on your risk tolerance.
 
 The company's bland competence is, in its way, a marker of civilization. Reliable infrastructure enables the system's more volatile pursuits.
+
+Founded during the Rekindling, when the first inter-settlement trade networks needed someone to handle the boring parts — scheduling, maintenance, crew rotation, waystation provisioning. The founders understood the money wasn't in the cargo; it was in making the journey tolerable for the people carrying it.
+
+During the Contested Reach, after its ships were targeted on disputed corridors, Vantara began arming its convoy escorts. The escorts never stood down — its security division is now the largest private armed force in civilian space, a fact it is very clear does not make it a military.
 
 Vantara runs its aerial trade logistics out of [[Sithari]], the surface hub where the system's freight is brokered.
 

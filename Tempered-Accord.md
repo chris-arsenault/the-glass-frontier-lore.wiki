@@ -2,15 +2,7 @@
 
 The system's governance framework. Not a government — a mediation structure. A set of shared norms that most settlements have agreed to honor most of the time. It holds because the alternative is the Bitter Reach again, and nobody wants that.
 
-The Accord is four years old.
-
-## Origin
-
-Born from exhaustion. The [[Bloom Coalition]] proved that cooperation worked. The *Bitter Reach* *(stub)* proved that the system couldn't survive without it. The [[Shear Compact]] proved that emergency structures could become permanent. By the time the fighting stopped, the preconditions for a broader framework were already in place — they just needed someone to write them down.
-
-Three institutions shaped the Accord's architecture: the [[Lattice Proxy Synod]] provided a governance model derived from AI custodian outputs, [[Vantara]] shaped the trade provisions and logistics standards, and the [[Displacement Council]] contributed the humanitarian framework and served as trusted mediator.
-
-Ratified approximately 2365 CE. Signatories include surface settlements, ring habs, and outer-system representatives.
+The Accord is barely a decade old, and it has never been tested by a crisis as bad as the ones that made it.
 
 ## Structure
 
@@ -30,12 +22,14 @@ The Accord's operations rely on member organizations for actual enforcement. It 
 
 ## Tensions
 
-The Accord is young, fragile, and untested. Four years of relative stability doesn't prove the framework works — it proves that nothing has broken it yet. Legitimate questions exist about what happens when it is genuinely tested: a faction that defies an Accord ruling and faces no real consequences, a crisis that requires action faster than the mediation process allows, a dispute where the stakes are too high for reputation damage to matter.
+The Accord is young, fragile, and untested. A decade of relative stability doesn't prove the framework works — it proves that nothing has broken it yet. Legitimate questions exist about what happens when it is genuinely tested: a faction that defies an Accord ruling and faces no real consequences, a crisis that requires action faster than the mediation process allows, a dispute where the stakes are too high for reputation damage to matter.
 
 [[Sithari]]'s influence is structural and resented. The Accord sits in Sithari, uses Sitharian legal language, and was partly designed by Sitharian political thinkers. The [[Continuity|Sithari]] was a combatant during the Contested Reach and Bitter Reach while the city claimed neutrality. This distinction — the city is neutral, the government is a participant — was technically valid and practically meaningless. The resentment is still live.
 
 ## Present Day
 
 The Accord holds. The ducks are fine. Whether either condition is permanent remains to be seen.
+
+Born from exhaustion at the end of the Bitter Reach. The [[Bloom Coalition]] had proved cooperation worked; the Bitter Reach proved the system couldn't survive without it; the [[Shear Compact]] proved emergency structures could become permanent. By the time the fighting stopped the preconditions only needed writing down. Three institutions shaped it: the [[Lattice Proxy Synod]] supplied an AI-derived governance model, [[Vantara]] the trade provisions, and the [[Displacement Council]] the humanitarian framework and the trusted-mediator role.
 
 The Accord keeps its standing offices at [[Sithari]] — convenient, central, and a constant low irritation to a city that would rather not host anyone's authority but its own.

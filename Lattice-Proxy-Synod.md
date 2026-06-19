@@ -6,14 +6,6 @@ Headquartered at [[Threshold Station]], a mostly intact pre-Glassfall facility a
 
 The Synod makes them useful anyway.
 
-## Origin
-
-Threshold Station was discovered during the Rekindling by a long-range survey crew that wasn't looking for it. The station is enormous — far larger than a standard ring hab — and was clearly a major infrastructure node for pre-Glassfall orbital traffic. Navigation, governance, regulatory oversight for the entire inner system. When the ring fell, the station lost its network but not its power. The AI custodians inside kept running. They are still running.
-
-The first contact was accidental and terrifying. A survey crew activated a terminal and received a response in a format nobody could parse. The AI was communicating — but in eighteen-dimensional relational structures that the elves had designed for, and that human cognition bounces off of like light off a mirror. The raw output is mathematically valid and semantically opaque.
-
-The Synod grew from the people who stayed and tried to make sense of it.
-
 ## Structure
 
 The Synod is organized around **proxies** — individuals who have developed, through years of trial and error, the ability to interact with the AI custodians and extract useful outputs. "Developed" is doing heavy lifting here. There is no theory of how proxy work functions. There are rituals — specific sequences of inputs, specific framings of queries, specific invocations that have been observed to produce reliable results. The rituals were discovered empirically, documented obsessively, and are transmitted from senior proxies to apprentices as a body of practice, not a body of knowledge.
@@ -47,6 +39,8 @@ The Synod is remote, neutral, and more influential than its size suggests. Their
 They are aware that this arrangement is precarious. They are also aware that it has worked for sixty years, and that the system's alternatives are worse. The Synod's institutional posture is quiet confidence — not arrogance, but the steady assurance of people who have been right enough, often enough, to earn the benefit of the doubt.
 
 The [[Tempered Accord]] relies on them. The *Continuity* *(stub)* respects them at arm's length. The [[Echo Ledger Conclave]] finds them professionally interesting and personally unnerving. Everyone else just uses the navigation data and tries not to think too hard about where it comes from.
+
+A long-range survey crew stumbled on [[Threshold Station]] during the Rekindling — a near-intact pre-Glassfall traffic node whose AI custodians had kept running, powerless to reach a network that no longer existed but never shut down. First contact was accidental and terrifying: a terminal answered in eighteen-dimensional relational structures the [[elves|Elves]] had designed for and human cognition bounces off. The Synod grew from the people who stayed and tried to make sense of it.
 
 The Synod inhabits [[Threshold Station]] — a ring-era installation it occupies but does not fully control, tending custodian AIs it communicates with through ritual rather than understanding.
 

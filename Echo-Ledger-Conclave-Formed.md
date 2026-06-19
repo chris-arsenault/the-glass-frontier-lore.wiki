@@ -1,0 +1,3 @@
+> **Type:** incident
+
+The Conclave formed during the Rekindling, when reconnecting settlements compared notes about the [[Echo Rivers]] and realized the same fragments were surfacing planet-wide. The early archivists were just listeners — people who sat near surfacing points and wrote down what they heard. The Conclave organized them, standardized their methods, and claimed custodianship over the material. The claim stuck because nobody else wanted the job: cataloguing the conversations of dead strangers attracts a specific patient, obsessive, ambiguity-tolerant personality, and the Conclave has been selecting for it ever since.
