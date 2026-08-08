@@ -2,7 +2,7 @@ A shattered ring world. A planet dusted in crystal. A solar system full of
 people who used to be one civilization and are still figuring out what they
 are now.
 
-The orbital ring around Kaleidos broke 130 years ago. The fragments —
+The orbital ring around Kaleidos broke 295 years ago. The fragments —
 hundreds of them, many still habitable — drifted apart. The surface was cut
 off from orbit. The other worlds in the system carried on alone. When
 everyone finally reconnected, they discovered they'd become strangers. That

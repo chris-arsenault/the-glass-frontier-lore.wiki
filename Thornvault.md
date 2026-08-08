@@ -44,7 +44,7 @@ The deepest holdings — material in the lower galleries that has not been moved
 
 ## Present Day
 
-The Vault has been the Conclave's headquarters for one hundred and thirty years. It has expanded, in small increments, throughout that period, but its essential architecture — the original pre-Glassfall span, the layered galleries above and below, the deep listening halls at the river's edge — has not changed. The canyon's light still moves through the galleries. The river still surfaces material in the deep halls. The senior archivists still meet in the late afternoon to argue about who gets to see what.
+The Vault has been the Conclave's headquarters for one hundred and twenty-five years. It has expanded, in small increments, throughout that period, but its essential architecture — the original pre-Glassfall span, the layered galleries above and below, the deep listening halls at the river's edge — has not changed. The canyon's light still moves through the galleries. The river still surfaces material in the deep halls. The senior archivists still meet in the late afternoon to argue about who gets to see what.
 
 The Vault is open to visitors with business and inhospitable to visitors without. Authentication clients come through the high road and are received at the upper entrance. Scholars on standing permission make their way to whichever gallery their work requires. The general public, if it shows up — which it does, occasionally — is given a polite tour of the visitor galleries and sent on its way. The Conclave is not unfriendly. It is not, in any sense the general public would recognize, friendly.
 

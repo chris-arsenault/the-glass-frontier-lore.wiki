@@ -1,6 +1,6 @@
 > **Type:** installation | **Tags:** surface, trade, ring-era
 
-A mining town on Kaleidos's surface, built around the ruins of a ring hab fragment that fell during the [[Glassfall|The Glassfall]]. The fragment's inter-hab communication equipment — buried in the wreckage for sixty years — turned out to need only minor repair to function. Glasswake didn't set out to reconnect the world; a salvage crew poking through old wreckage found a transmitter that still had power, and one of them knew enough to make it talk.
+A mining town on Kaleidos's surface, built around the ruins of a ring hab fragment that fell during the [[Glassfall|The Glassfall]]. The fragment's inter-hab communication equipment — buried in the wreckage for a hundred and sixty-five years — turned out to need only minor repair to function. Glasswake didn't set out to reconnect the world; a salvage crew poking through old wreckage found a transmitter that still had power, and one of them knew enough to make it talk.
 
 ## Origin
 

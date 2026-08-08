@@ -88,7 +88,7 @@ The station doesn't know what to do with them. Suppressing them violates the fou
 
 The [[Glass Frontier's|The Glass Frontier]] loosened physics manifests on this fragment as a material relationship between sound and structure. This is not metaphor.
 
-**[[Resonance]]** — certain frequencies and chord voicings have load-bearing properties. The Drone exists because if they stop playing, bulkheads fail. The fragment's [[ringglass|Ringglass]] structure responds to sustained harmonic input in the signal-frequency range, and two centuries of continuous music have tuned the station's crystal lattice to depend on it.
+**[[Resonance]]** — certain frequencies and chord voicings have load-bearing properties. The Drone exists because if they stop playing, bulkheads fail. The fragment's [[ringglass|Ringglass]] structure responds to sustained harmonic input in the signal-frequency range, and nearly three centuries of continuous music have tuned the station's crystal lattice to depend on it.
 
 **Dissonance** — unresolved harmonic tension causes material stress. Minor at small scale (a bad practice session might crack a window). Catastrophic at volume (a coordinated free jazz action could breach a hull).
 

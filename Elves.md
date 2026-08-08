@@ -56,7 +56,7 @@ What nobody can explain:
 - Where did an entire species go during a sixty-year window?
 - Why does the historical record show signs of deliberate tampering?
 - If the elves cleaned their own records, what were they hiding — or hiding from?
-- Are there still elves in the system, somewhere, and if so — what have they been doing for over two centuries?
+- Are there still elves in the system, somewhere, and if so — what have they been doing for over a century?
 
 The last question is the one people don't ask in polite company. It implies things about the Famine, about the [[Glassfall|The Glassfall]], and about the current state of the system that nobody is prepared to deal with.
 
