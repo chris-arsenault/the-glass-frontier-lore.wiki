@@ -20,7 +20,7 @@ Before the Span, communication between Kaleidos's surface and off-world installa
 
 The Span is also a reminder. Whoever built it — and the engineering is consistent with [[elven|Elves]] work, though no surviving record credits them specifically — operated at a level of capability that the current civilization cannot approach. The filament has survived the Glassfall, nearly three centuries of orbital debris, and every attempt to study it, and it continues to function perfectly. It is the most visible evidence that the Ring Age produced things nobody alive knows how to make.
 
-Span Nine was rediscovered in the Rekindling, when settlements emerging from the Signal Famine finally looked up and understood what had been glowing in the sky for a hundred and sixty-five years. Once its function as a signal-band conduit was established it became essential infrastructure almost overnight, restoring real-time links between [[Sithari]] and the off-world installations.
+Span Nine was rediscovered in the Rekindling, when settlements emerging from the Signal Famine finally looked up and understood what had been glowing in the sky for 165 years. Once its function as a signal-band conduit was established it became essential infrastructure almost overnight, restoring real-time links between [[Sithari]] and the off-world installations.
 
 Span Nine grounds at [[Sithari]], one of the three nodes its pre-Glassfall hardline still binds together.
 

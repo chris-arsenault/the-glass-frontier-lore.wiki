@@ -9,7 +9,7 @@ The result is underground rivers that carry sound. Not just any sound — voices
 The echoes aren't recordings in any intentional sense. They're artifacts — residual impressions left in the crystal lattice when the rings were still whole and carrying data. The water picks them up, carries them, sometimes amplifies them. What surfaces is unpredictable:
 
 - Routine transmissions between ring stations. Logistics, schedules, the mundane business of a functioning orbital system.
-- Personal messages. Someone calling home. A child's voice. Laughter from a party that happened three centuries ago.
+- Personal messages. Someone calling home. A child's voice. Laughter from a party that happened nearly three centuries ago.
 - Technical data. Strings of numbers, calibration sequences, system reports that mean nothing unless you know the context.
 - And very rarely, something from the days immediately before or during the Glassfall itself. These fragments are the most sought-after and the most contested. The [[Echo Ledger Conclave]] claims custodianship over all such material.
 

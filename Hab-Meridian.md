@@ -56,7 +56,7 @@ Inside the hab, the critique exists too — most actively among Outer residents 
 
 ## Present Day
 
-Hab Meridian in 2435 CE is one of the most stable institutions in the system. The visitor traffic has been steady for decades. The Period Arc's preservation work is in good order. The hab council is competent. The relationships with Glasswake, Sithari, and the Accord are durable. The hab is not growing and not shrinking. It is doing what it has done for one hundred and thirty years.
+Hab Meridian in 2435 CE is one of the most stable institutions in the system. The visitor traffic has been steady for decades. The Period Arc's preservation work is in good order. The hab council is competent. The relationships with Glasswake, Sithari, and the Accord are durable. The hab is not growing and not shrinking. It is doing what it has done for 130 years.
 
 There is a small ongoing argument, mostly internal, about whether the Period Arc should be expanded to preserve later founding-era developments — the 2310s, the 2320s, the early Contested Reach period. The argument has not been resolved. The hab's institutional disposition is conservative; the existing arc covers the founding decade, and the decade is what matters most, and expansion would dilute the focus. The argument will continue. The hab will continue.
 

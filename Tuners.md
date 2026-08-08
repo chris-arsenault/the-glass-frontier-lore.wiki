@@ -14,7 +14,7 @@ The original practitioners are recognized retroactively as the founders of a tra
 - **Wildfelt** — the folk term. More respectful than it sounds. These people felt something wild and didn't flinch.
 - **Reckless** — what some communities called them, and not affectionately. Early Tuning killed people. Not every settlement appreciated someone experimenting with forces they didn't understand.
 
-The first generation spans the entire Famine — sixty years of independent discovery across hundreds of isolated communities. Some of their techniques survived and became foundational. Others were dead ends, literally. The diversity of early practice is why modern Tuning has so many regional variations and why the [[Clarisant]] spends considerable effort standardizing what doesn't want to be standardized.
+The first generation spans the entire Famine — 165 years of independent discovery across hundreds of isolated communities. Some of their techniques survived and became foundational. Others were dead ends, literally. The diversity of early practice is why modern Tuning has so many regional variations and why the [[Clarisant]] spends considerable effort standardizing what doesn't want to be standardized.
 
 ## The Clarisant
 

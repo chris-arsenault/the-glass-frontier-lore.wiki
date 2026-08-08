@@ -12,7 +12,7 @@ At one extreme, there is at least one documented case of accelerated evolution â
 
 At the other extreme, there are habs that reverted. Garden habs where the environmental controls drifted, the interior rewilded, and the inhabitants adapted by abandoning technology entirely. Tribal communities that are self-sufficient, no longer understand the machinery around them, and consider outsiders demons to be killed on sight. These habs are shuttered because the people inside no longer have the framework to understand what "contact" means.
 
-Between these extremes: habs with functioning societies that simply prefer isolation. Habs with internal politics that would collapse if exposed to outside influence. Habs with secrets. Habs with nothing to trade and nothing to gain. Each one a different answer to the question of what sixty years of isolation produces.
+Between these extremes: habs with functioning societies that simply prefer isolation. Habs with internal politics that would collapse if exposed to outside influence. Habs with secrets. Habs with nothing to trade and nothing to gain. Each one a different answer to the question of what 165 years of isolation produces.
 
 ## Sovereignty
 

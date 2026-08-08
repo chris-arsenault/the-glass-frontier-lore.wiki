@@ -60,7 +60,7 @@ What nobody can explain:
 
 The last question is the one people don't ask in polite company. It implies things about the Famine, about the [[Glassfall|The Glassfall]], and about the current state of the system that nobody is prepared to deal with.
 
-When communications resumed after roughly sixty years of Signal Famine, the elves were not among the voices that came back online. No settlement reported elven populations; no ring hab contained an elven community; no individuals came forward. Their centuries-long lifespans rule out simple die-off — whatever happened, it was not attrition.
+When communications resumed after 165 years of Signal Famine, the elves were not among the voices that came back online. No settlement reported elven populations; no ring hab contained an elven community; no individuals came forward. Their centuries-long lifespans rule out simple die-off — whatever happened, it was not attrition.
 
 The elves built the orbital ring that became the [[Glass Frontier|The Glass Frontier]] — a generational megastructure project, and the single fact about them no Redaction could erase.
 
