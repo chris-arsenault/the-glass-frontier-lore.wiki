@@ -24,9 +24,13 @@ The name carries a quiet threat that nobody in the Continuity would acknowledge:
 
 ## The Accord Seat
 
-The [[Tempered Accord]] is headquartered in Sithari, in a complex deliberately separated from the Continuity's government buildings. The Accord is an international body seated in a national capital — technically independent, practically influenced by proximity.
+The Accord operates from a district in Sithari — a complex deliberately separated from the Continuity's government buildings. Tranquil. An artificial lake. Ducks. The architectural statement is intentional: this is not a seat of power, it's a place where disputes come to be resolved.
 
-This arrangement was a compromise. Other settlements wanted the Accord seated somewhere neutral. Sithari argued that they had the infrastructure, the security, and the institutional capacity. They were right, and everyone resented them for it. The Accord operates independently, staffed by representatives from across the system, but the physical reality of being in Sithari — eating Sitharian food, hearing Sitharian language, navigating Sitharian bureaucracy — shapes the institution in ways that are hard to quantify and impossible to ignore.
+The Accord is an international body in a national capital — technically independent, practically shaped by proximity. Other settlements wanted it seated somewhere neutral. Sithari argued they had the infrastructure, the security and the institutional capacity. They were right, and everyone resented them for it.
+
+The Accord's operations rely on member organizations for actual enforcement. It carries weight because people say it does. The sanctions for violating an Accord provision are reputational and economic — expulsion from the framework means losing access to the Compact's mediation, Vantara's trade infrastructure, and the legal recognition that makes inter-settlement commerce possible.
+
+What that arrangement does to the city is the part Sithari feels. The Accord operates independently, staffed by representatives from across the system, but the physical reality of being here — eating Sitharian food, hearing Sitharian language, navigating Sitharian bureaucracy — shapes the institution in ways that are hard to quantify and impossible to ignore.
 
 During the Contested Reach and the Bitter Reach, this caused real problems. Sithari the city remained neutral. The Continuity, as a political entity, was a combatant — providing logistical support, applying economic pressure, backing specific factions. The distinction between "the city is neutral" and "the government is a participant" was technically valid and practically meaningless. Other factions noticed. The resentment is still live.
 

@@ -42,7 +42,7 @@ The cells will not engage in violence on their own initiative. They will travel 
 
 Authentication teams travel to evaluate artifacts and recordings on site. The work is quieter than retrieval — it is rooms and tables and careful instruments, not extractions and chartered transports — but it is the Conclave's most legally consequential operational activity. An authentication team's findings carry weight under the [[Tempered Accord]], in commercial disputes, and in the [[Sithari]] courts.
 
-A standard authentication team is two senior archivists with specialist credentials — one for the artifact's physical and resonance properties, one for its provenance and historical context — accompanied by a junior archivist on note-taking duty and, depending on the assignment, by a Tuner for in-the-room resonance work. Teams travel to wherever the client requires the work done: a private collector's gallery, a hab's civic chamber, a [[Vantara]] trade compound, an [[Echo Ledger Conclave]] satellite office prepared to receive the work.
+A standard authentication team is two senior archivists with specialist credentials — one for the artifact's physical and resonance properties, one for its provenance and historical context — accompanied by a junior archivist on note-taking duty and, depending on the assignment, by a Tuner for in-the-room resonance work. Teams travel to wherever the client requires the work done: a private collector's gallery, a hab's civic chamber, a [[Vantara]] trade compound, an Echo Ledger Conclave satellite office prepared to receive the work.
 
 The teams operate under formal procedure. Findings are issued in writing, sealed at the team level, and registered with Thornvault. Disputes about findings are appealed back to Thornvault and adjudicated by senior archivists who were not on the original team. The procedure is slow and accountable and has produced a working reputation that the Conclave guards carefully. An authentication team's finding is not the final word in any legal sense, but it is the last word that most parties contesting the question will pay to obtain.
 
@@ -78,7 +78,7 @@ The Bloom containment work has raised their profile. Before the Silent Bloom, th
 
 The Conclave formed during the Rekindling, when reconnecting settlements compared notes about the [[Echo Rivers]] and realized the same fragments were surfacing planet-wide. The early archivists were just listeners — people who sat near surfacing points and wrote down what they heard. The Conclave organized them, standardized their methods, and claimed custodianship over the material. The claim stuck because nobody else wanted the job: cataloguing the conversations of dead strangers attracts a specific patient, obsessive, ambiguity-tolerant personality, and the Conclave has been selecting for it ever since.
 
-The [[Echo Ledger Conclave]] supplies the [[stillwater|Stillwater]] the buoys consume — every buoy deployed is archival medium that is no longer preserving history.
+The Echo Ledger Conclave supplies the [[stillwater|Stillwater]] the buoys consume — every buoy deployed is archival medium that is no longer preserving history.
 
 The Conclave exists to read the [[Echo Rivers]] — cataloguing the pre-Glassfall fragments that surface in deep crystal, and the conspicuous gaps where something was scrubbed out.
 

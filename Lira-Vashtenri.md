@@ -18,7 +18,7 @@ When the [[Bloom Coalition]] needed containment and nothing worked, someone trac
 
 Having proven the damping-buoy network, Lira founded the [[Displacement Council]]'s containment operations, scaling her instinct into a training program. She never led the Council — that was *Oram Sells* *(stub)*, then [[Dern Talish]] — but the containment methodology is hers. Securing the [[stillwater|Stillwater]] her buoys needed, from a Conclave that had never heard of her, was its own long battle.
 
-[[Lira Vashtenri]] designed it, after noticing the [[Bloom Zones]] bled along specific corridors rather than expanding uniformly — containment by observation, not theory.
+Lira Vashtenri designed it, after noticing the [[Bloom Zones]] bled along specific corridors rather than expanding uniformly — containment by observation, not theory.
 
 Lira Vashtenri designed [[Lira's Wall]] — the containment architecture that made the Bloom Zones survivable, built from scratch by someone who left the archives to do it.
 
