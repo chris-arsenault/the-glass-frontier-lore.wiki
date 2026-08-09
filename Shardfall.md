@@ -1,12 +1,12 @@
 > **Type:** incident | **Tags:** salvage, military, danger
 
-A salvage battle in the mid-drift [[Shear|The Shear]] during the Contested Reach, roughly 2340s CE. Three parties — *Drossmark Industries* *(stub)*, a hab mining collective, and a pirate group — fought over a high-value ringglass debris field near a ring hab. The engagement killed dozens, including civilians, and was the incident that turned public opinion decisively against unregulated Shear salvage.
+A salvage battle in the mid-drift [[Shear|The Shear]] during the Contested Reach, roughly 2340s CE. Three parties — Drossmark Industries<!-- stub: no entry yet -->, a hab mining collective, and a pirate group — fought over a high-value ringglass debris field near a ring hab. The engagement killed dozens, including civilians, and was the incident that turned public opinion decisively against unregulated Shear salvage.
 
 ## Cause
 
 A ringglass debris field of unusual quality appeared in mid-drift space — not deep Shear, but close to an inhabited ring hab. The field contained intact-grade material, the kind that commands extreme prices. Three groups moved on it simultaneously:
 
-*Drossmark Industries* *(stub)*, a mid-drift extraction company that had expanded aggressively during the Reach, deployed heavy equipment designed for volume rather than precision. A hab-based mining collective — not a corporation, a community operation — had already staked a claim. And a pirate group saw an opportunity in the confusion.
+Drossmark Industries<!-- stub: no entry yet -->, a mid-drift extraction company that had expanded aggressively during the Reach, deployed heavy equipment designed for volume rather than precision. A hab-based mining collective — not a corporation, a community operation — had already staked a claim. And a pirate group saw an opportunity in the confusion.
 
 The problem wasn't just the three-way dispute. Drossmark's extraction methods — high-energy, high-throughput, optimized for speed over safety — destabilized the resonance ecology of the surrounding area. In open Shear, that's a calculated risk. Near a hab, it threatened structural integrity.
 

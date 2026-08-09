@@ -8,7 +8,7 @@ Lira worked at a Coremark refinery — not [[Pyre]], a different one. She mainta
 
 ## Traits
 
-Her gnomish biology is the foundation. The crystal-laced nervous system that every gnome carries gave her a sensory relationship with resonance that human or orc mechanics couldn't develop — she could feel when an array was drifting before instruments registered it. But gnomish attunement alone doesn't explain what she did. Plenty of gnomes work in Shear operations. Lira's specific contribution was translating instinct into a deployable technology — *Lira's Wall* *(stub)*.
+Her gnomish biology is the foundation. The crystal-laced nervous system that every gnome carries gave her a sensory relationship with resonance that human or orc mechanics couldn't develop — she could feel when an array was drifting before instruments registered it. But gnomish attunement alone doesn't explain what she did. Plenty of gnomes work in Shear operations. Lira's specific contribution was translating instinct into a deployable technology — Lira's Wall<!-- stub: no entry yet -->.
 
 She is, by Coremark's standards, one piece of the corporation's partial redemption. Not enough to redeem them. But proof that the corporation wasn't uniformly rotten — that somewhere in the profit-driven machine, someone was doing careful work because careful work mattered.
 
@@ -16,7 +16,7 @@ Sitharian-cultured by upbringing — the formal naming pattern, the measured spe
 
 When the [[Bloom Coalition]] needed containment and nothing worked, someone traced the maintenance records to the one deep-Shear refinery that had never reported the chronic failures — and found the mechanic behind it. Pulled from her regular work and given resources she'd never had, Lira realized Bloom Zone boundaries follow the crystal substrate's natural fault lines: dampen the channels, stop the flow.
 
-Having proven the damping-buoy network, Lira founded the [[Displacement Council]]'s containment operations, scaling her instinct into a training program. She never led the Council — that was *Oram Sells* *(stub)*, then [[Dern Talish]] — but the containment methodology is hers. Securing the [[stillwater|Stillwater]] her buoys needed, from a Conclave that had never heard of her, was its own long battle.
+Having proven the damping-buoy network, Lira founded the [[Displacement Council]]'s containment operations, scaling her instinct into a training program. She never led the Council — that was Oram Sells<!-- stub: no entry yet -->, then [[Dern Talish]] — but the containment methodology is hers. Securing the [[stillwater|Stillwater]] her buoys needed, from a Conclave that had never heard of her, was its own long battle.
 
 Lira Vashtenri designed it, after noticing the [[Bloom Zones]] bled along specific corridors rather than expanding uniformly — containment by observation, not theory.
 

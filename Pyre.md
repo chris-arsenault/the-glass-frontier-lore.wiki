@@ -1,6 +1,6 @@
 > **Type:** installation | **Tags:** orbital, salvage, danger, resonance
 
-The ruin of a [[Coremark]] ringglass refinery in the mid-drift [[Shear|The Shear]], and the origin point of the *Silent Bloom* *(stub)* resonance cascade. Pyre sits inside a *Bloom Zone* *(stub)* now — one of the worst ones. Space is badly warped. The refinery's structure is still recognizable from outside the containment cordon, but what's inside doesn't follow consistent geometry anymore.
+The ruin of a [[Coremark]] ringglass refinery in the mid-drift [[Shear|The Shear]], and the origin point of the Silent Bloom<!-- stub: no entry yet --> resonance cascade. Pyre sits inside a Bloom Zone<!-- stub: no entry yet --> now — one of the worst ones. Space is badly warped. The refinery's structure is still recognizable from outside the containment cordon, but what's inside doesn't follow consistent geometry anymore.
 
 ## Present Day
 
@@ -10,7 +10,7 @@ It is also a rich source of [[Bloom relics|Bloom Relics]] and [[duskgrain|Duskgr
 
 The name is what Coremark crews called the facility. When the cascade hit and the refinery burned with pale resonance fire visible across the mid-drift, the name took on its other meaning. The name has carried both meanings since.
 
-Pyre was a mid-drift refinery — part of [[Coremark]]'s expansion beyond its deep-Shear niche in the 2340s–2350s, at peak one of the highest-throughput plants in the Shear. It ran in an environment already past its limits: decades of unrestrained harvesting had depleted the ambient resonance ecology, and the nearby *Span replication experiment* *(stub)* had fractured local space. The overload was not one dramatic failure but a cascade of small negligences — safety margins treated as obstacles, precursor readings dismissed as noise by operators who lacked the [[elven|Elves]] knowledge to recognize them. The refinery burned with pale resonance fire visible across the mid-drift, and the Silent Bloom began.
+Pyre was a mid-drift refinery — part of [[Coremark]]'s expansion beyond its deep-Shear niche in the 2340s–2350s, at peak one of the highest-throughput plants in the Shear. It ran in an environment already past its limits: decades of unrestrained harvesting had depleted the ambient resonance ecology, and the nearby Span replication experiment<!-- stub: no entry yet --> had fractured local space. The overload was not one dramatic failure but a cascade of small negligences — safety margins treated as obstacles, precursor readings dismissed as noise by operators who lacked the [[elven|Elves]] knowledge to recognize them. The refinery burned with pale resonance fire visible across the mid-drift, and the Silent Bloom began.
 
 Pyre is where it started: the refinery whose overload tipped the Silent Bloom into cascade. Its name is a sentence now.
 

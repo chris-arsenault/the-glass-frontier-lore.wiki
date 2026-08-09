@@ -4,7 +4,7 @@ What it feels like to live here. Not the politics, not the factions, not the his
 
 ## The Basics
 
-Most resources work the way resources work anywhere. Food is grown on Kaleidos and *Korvath* *(stub)*, supplemented by massive greenhouse stations positioned at optimal orbital locations. Water is collected, filtered, recycled. Metal is mined. None of this is exotic. The supply chains are longer than they would be on a single world — a settlement on the ring might source grain from the surface, protein from an orbital greenhouse, and metals from a Shear salvage operation — but the logistics are mature and mostly invisible to the people eating dinner.
+Most resources work the way resources work anywhere. Food is grown on Kaleidos and Korvath<!-- stub: no entry yet -->, supplemented by massive greenhouse stations positioned at optimal orbital locations. Water is collected, filtered, recycled. Metal is mined. None of this is exotic. The supply chains are longer than they would be on a single world — a settlement on the ring might source grain from the surface, protein from an orbital greenhouse, and metals from a Shear salvage operation — but the logistics are mature and mostly invisible to the people eating dinner.
 
 Broad-bandwidth [[resonance|Resonance]] is infrastructure. Lanterns, stoves, heaters, compasses, basic communication devices — all draw from the ambient resonance field through small [[ringglass|Ringglass]] components built into their housing. The technology is standardized, inexpensive, and unremarkable. A household resonance lantern is no more interesting to its owner than the walls around it. It works. When it stops working, you replace the crystal insert.
 

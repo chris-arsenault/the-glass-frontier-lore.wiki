@@ -10,7 +10,7 @@ The terrain is dramatic and disorienting. Canyon walls rise directly from swamp 
 
 ## People
 
-The Crescent supports a semi-major settlement — *Ledgerfall* *(stub)* — plus scattered communities along the canyon rims and surfacing points. Trade hubs service the [[Echo Ledger Conclave]], which is headquartered here. Farms work the rich delta soil where the crystal content isn't too high for crops. Fishing in the flooded lowlands. Small-scale [[ringglass|Ringglass]] mining from the sediment — low-grade aggregate, but the volume is steady.
+The Crescent supports a semi-major settlement — Ledgerfall<!-- stub: no entry yet --> — plus scattered communities along the canyon rims and surfacing points. Trade hubs service the [[Echo Ledger Conclave]], which is headquartered here. Farms work the rich delta soil where the crystal content isn't too high for crops. Fishing in the flooded lowlands. Small-scale [[ringglass|Ringglass]] mining from the sediment — low-grade aggregate, but the volume is steady.
 
 The people are used to hearing things. Background murmur from the rivers is part of the ambient soundscape in most of the delta. Newcomers find it unsettling. Residents stop noticing, the way you stop noticing traffic noise. Except sometimes a voice comes through clearly enough to make you look up, and then you remember what you're hearing.
 

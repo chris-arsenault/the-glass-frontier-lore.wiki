@@ -52,7 +52,7 @@ The crew shape varies. The numbers do not vary much.
 
 ## Escort
 
-Heavy haulers do not, in general, fly alone through dangerous space. The Keel's pirated stretches, the outer-system routes past the *Fracture* *(stub)*(../../cosmology/kaleidos-system.md), and any run that passes near known [[Coremark]] operating zones are flown with armed escort.
+Heavy haulers do not, in general, fly alone through dangerous space. The Keel's pirated stretches, the outer-system routes past the Fracture<!-- stub: no entry yet -->(../../cosmology/kaleidos-system.md), and any run that passes near known [[Coremark]] operating zones are flown with armed escort.
 
 Vantara operates the largest escort fleet — purpose-built armed kites that fly in formation with chartered haulers — and offers escort as a service to independents at standard rates. Independent escort operators exist and compete. The market is structured enough that a hauler captain planning a run knows roughly what escort the run will require and roughly what it will cost.
 

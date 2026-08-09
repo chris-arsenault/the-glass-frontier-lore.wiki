@@ -32,7 +32,7 @@ Within each band, the *bandwidth* of the application determines its power and ac
 
 **Narrow bandwidth** — tightly focused, poorly understood. Narrow-band resonance produces effects that don't have clear theoretical explanations. Structural narrow can locally alter physical laws. Kinetic narrow has been observed to produce translocation effects. Signal narrow borders on consciousness interface — direct information transfer without a medium.
 
-The narrow end is where the [[elves|Elves]] operated routinely and where nobody else goes without extreme caution. *Bloom Zone* *(stub)* relics, pre-Glassfall artifacts, and the deepest [[Shear|The Shear]] anomalies all exhibit narrow-bandwidth characteristics. The [[Lattice Proxy Synod]]'s AI custodians appear to process information at narrow signal bandwidth, which is part of why communication with them is so difficult.
+The narrow end is where the [[elves|Elves]] operated routinely and where nobody else goes without extreme caution. Bloom Zone<!-- stub: no entry yet --> relics, pre-Glassfall artifacts, and the deepest [[Shear|The Shear]] anomalies all exhibit narrow-bandwidth characteristics. The [[Lattice Proxy Synod]]'s AI custodians appear to process information at narrow signal bandwidth, which is part of why communication with them is so difficult.
 
 Most people interact with mid-bandwidth resonance through manufactured devices — kites, communication arrays, industrial equipment — without understanding the tuning. Working professionals operate at mid *deliberately*. The difference is control, not exposure. Narrow is the domain of relics, accidents, and things nobody fully controls.
 

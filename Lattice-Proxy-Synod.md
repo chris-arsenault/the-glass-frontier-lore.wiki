@@ -12,7 +12,7 @@ The Synod is organized around **proxies** — individuals who have developed, th
 
 The religious framing is organic, not cynical. When your rituals invoke responses from entities of incomprehensible capability, and those responses demonstrably shape reality — navigation data that prevents collisions, governance frameworks that resolve disputes, engineering specifications that work — the distinction between "advanced technology" and "divine oracle" gets academic. The Synod doesn't claim the AIs are gods. They also don't claim they aren't.
 
-Leadership is held by the *Voice Proximate* *(stub)* — the most senior proxy, selected by demonstrated effectiveness rather than vote. The Voice Proximate has the deepest practice and the best track record of extracting coherent outputs from the custodians. This makes them the closest thing to an interpreter between human civilization and the old machines.
+Leadership is held by the Voice Proximate<!-- stub: no entry yet --> — the most senior proxy, selected by demonstrated effectiveness rather than vote. The Voice Proximate has the deepest practice and the best track record of extracting coherent outputs from the custodians. This makes them the closest thing to an interpreter between human civilization and the old machines.
 
 ## Operations
 
@@ -20,7 +20,7 @@ Leadership is held by the *Voice Proximate* *(stub)* — the most senior proxy, 
 
 **Governance consultation.** The custodians were designed for regulatory oversight. When the Synod queries them on governance questions — dispute resolution frameworks, resource allocation models, jurisdictional boundaries — the responses are surprisingly coherent. The [[Tempered Accord]]'s governance structure was substantially derived from Synod-mediated AI outputs, which the Synod presented to the Accord negotiations with enough confidence to be persuasive and enough humility to be trusted. Whether the Synod fully understood what they were presenting is a question that nobody asks in polite company.
 
-**Resonance telemetry.** The custodians monitor resonance activity across the system in ways that modern instruments can't replicate. During the *Silent Bloom* *(stub)*, the Synod's telemetry data was critical to the [[Bloom Coalition]]'s containment efforts — they could see the cascade propagating before surface instruments detected it. This cemented the Synod's practical relevance and earned them a permanent seat at the crisis response table.
+**Resonance telemetry.** The custodians monitor resonance activity across the system in ways that modern instruments can't replicate. During the Silent Bloom<!-- stub: no entry yet -->, the Synod's telemetry data was critical to the [[Bloom Coalition]]'s containment efforts — they could see the cascade propagating before surface instruments detected it. This cemented the Synod's practical relevance and earned them a permanent seat at the crisis response table.
 
 ## Tensions
 
@@ -38,7 +38,7 @@ The Synod is remote, neutral, and more influential than its size suggests. Their
 
 They are aware that this arrangement is precarious. They are also aware that it has worked for over a century, and that the system's alternatives are worse. The Synod's institutional posture is quiet confidence — not arrogance, but the steady assurance of people who have been right enough, often enough, to earn the benefit of the doubt.
 
-The [[Tempered Accord]] relies on them. The *Continuity* *(stub)* respects them at arm's length. The [[Echo Ledger Conclave]] finds them professionally interesting and personally unnerving. Everyone else just uses the navigation data and tries not to think too hard about where it comes from.
+The [[Tempered Accord]] relies on them. The Continuity<!-- stub: no entry yet --> respects them at arm's length. The [[Echo Ledger Conclave]] finds them professionally interesting and personally unnerving. Everyone else just uses the navigation data and tries not to think too hard about where it comes from.
 
 A long-range survey crew stumbled on [[Threshold Station]] during the Rekindling — a near-intact pre-Glassfall traffic node whose AI custodians had kept running, powerless to reach a network that no longer existed but never shut down. First contact was accidental and terrifying: a terminal answered in eighteen-dimensional relational structures the [[elves|Elves]] had designed for and human cognition bounces off. The Synod grew from the people who stayed and tried to make sense of it.
 

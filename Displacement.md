@@ -1,6 +1,6 @@
 > **Type:** incident | **Tags:** danger, ring-hab
 
-The mass evacuation of mid-drift ring habs during the *Silent Bloom* *(stub)* cascade, beginning 2378 CE. Tens of thousands of [[Hab-Worlders|Hab-Worlder]] lost their sealed environments — the thing that defined their identity — in days to weeks.
+The mass evacuation of mid-drift ring habs during the Silent Bloom<!-- stub: no entry yet --> cascade, beginning 2378 CE. Tens of thousands of [[Hab-Worlders|Hab-Worlder]] lost their sealed environments — the thing that defined their identity — in days to weeks.
 
 ## Course
 

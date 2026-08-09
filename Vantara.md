@@ -10,13 +10,13 @@ The name is corporate-smooth by design.
 
 Vantara operates under conventional corporate structures. Two details set it apart:
 
-The CEO carries the title **Chief Experience Officer**, because the current one — *Davan Koralis* *(stub)* — believes that Vantara's core product is the experience of travel, not the logistics of it. The institutional priority is genuine — Vantara invests in waystation quality, crew training, and passenger comfort.
+The CEO carries the title **Chief Experience Officer**, because the current one — Davan Koralis<!-- stub: no entry yet --> — believes that Vantara's core product is the experience of travel, not the logistics of it. The institutional priority is genuine — Vantara invests in waystation quality, crew training, and passenger comfort.
 
 Vantara is publicly traded, politically neutral, and genuinely multinational — operations span surface settlements, ring habs, outer-system stations, and [[the Keel|The Keel]] trade lane. Their neutrality is economic, not ideological. They don't take sides because taking sides is bad for business. This makes them useful to the [[Tempered Accord]] as a logistics backbone that everyone can work with.
 
 ## Operations
 
-**Transport.** Vantara operates the largest civilian kite fleet in the system. Cargo haulers, passenger vessels, fast couriers, and the *flitters* *(stub)* — autonomous local kites that function as public transit in major settlements. If you've ridden a kite and didn't own it, there's a decent chance Vantara operated it.
+**Transport.** Vantara operates the largest civilian kite fleet in the system. Cargo haulers, passenger vessels, fast couriers, and the flitters<!-- stub: no entry yet --> — autonomous local kites that function as public transit in major settlements. If you've ridden a kite and didn't own it, there's a decent chance Vantara operated it.
 
 **Hospitality.** Waystations along major routes, hotels in settlements, crew rest facilities at ring hab docking ports. The quality is consistent and consistently average — not bad, not memorable, reliably clean and functional. Some people find this comforting. Others call it soulless. Vantara's branding team considers both reactions acceptable.
 

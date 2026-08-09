@@ -1,6 +1,6 @@
 > **Type:** installation | **Tags:** trade, orbital, salvage, danger, navigation
 
-The system's primary trade lane — an orbital route connecting [[ringglass|Ringglass]] production zones in [[The Shear]], major refinement facilities, [[Sithari]], and *Ashvane* *(stub)* at the far end. It remains the single most important corridor for bulk commerce in the Kaleidos system.
+The system's primary trade lane — an orbital route connecting [[ringglass|Ringglass]] production zones in [[The Shear]], major refinement facilities, [[Sithari]], and Ashvane<!-- stub: no entry yet --> at the far end. It remains the single most important corridor for bulk commerce in the Kaleidos system.
 
 The name comes from its shape on a navigation chart — a long central spine with subsidiary routes branching off like ribs. A ship on the Keel is following the spine. A ship heading to a secondary destination peels off at one of the branch points.
 
@@ -12,7 +12,7 @@ Key nodes along the Keel:
 - **Shear production zones** — where [[Ratters]] and industrial operations harvest raw ringglass from the debris field
 - **Refinement habs** — ring habs that specialize in cutting, tuning, and processing ringglass from aggregate to refined grade
 - **[[Sithari]]** — the financial and regulatory hub where contracts are settled and certifications issued
-- ***Ashvane* *(stub)*** — the far terminus; a major settlement that anchors the route's other end
+- **Ashvane<!-- stub: no entry yet -->** — the far terminus; a major settlement that anchors the route's other end
 
 Transit time end-to-end depends on the vessel. A fast courier makes it in days. A heavy cargo hauler takes weeks. The route is well-charted and well-serviced — [[Vantara]] maintains navigation beacons, refueling stations, and waystations along its length.
 

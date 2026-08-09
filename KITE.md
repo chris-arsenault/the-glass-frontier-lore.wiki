@@ -14,7 +14,7 @@ The result is a vehicle that performs in atmosphere, vacuum, and the distorted e
 
 ## Classes
 
-***Flitters* *(stub)*.** Autonomous local kites. Short-range, single-passenger or small-cargo, operating within and between settlements. Ubiquitous — standard-issue infrastructure, the way breathable air is standard on a pressurized hab. Every settlement with a landing pad has flitters cycling through it.
+**Flitters<!-- stub: no entry yet -->.** Autonomous local kites. Short-range, single-passenger or small-cargo, operating within and between settlements. Ubiquitous — standard-issue infrastructure, the way breathable air is standard on a pressurized hab. Every settlement with a landing pad has flitters cycling through it.
 
 **Personal craft.** Sub-orbital or space-capable kites owned by individuals. Comfortable enough for extended trips, not built for deep Shear or interplanetary hauls. A mark of moderate prosperity — common enough that no one stares, uncommon enough that most people still book passage on a commercial vessel instead.
 

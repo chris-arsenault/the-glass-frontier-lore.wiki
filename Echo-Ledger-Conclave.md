@@ -8,9 +8,9 @@ The Conclave exists because the [[Echo Rivers]] exist, and because someone had t
 
 Mid-tier faction — larger than a guild, smaller than a government. The Conclave operates from [[Thornvault]], their headquarters in the Sable Crescent: a castle-like complex built on a natural bridge spanning a canyon, positioned to face the glasslight at dusk. The architecture is deliberately imposing — soaring crystal-laced buttresses, open galleries that channel ambient river sound through the halls. The building is a statement: we are serious people doing serious work.
 
-Satellite offices exist in [[Sithari]] (for political and legal access), several ring habs (for hab-specific archive consultation), and at least two *Bloom Zone* *(stub)* cordon stations (for containment support). The satellites are small — a few archivists with portable playback equipment and a secure connection to Thornvault's central records.
+Satellite offices exist in [[Sithari]] (for political and legal access), several ring habs (for hab-specific archive consultation), and at least two Bloom Zone<!-- stub: no entry yet --> cordon stations (for containment support). The satellites are small — a few archivists with portable playback equipment and a secure connection to Thornvault's central records.
 
-Leadership is academic. The head of the Conclave holds the title *Chief Ledgrist* *(stub)* and is selected by internal vote among senior archivists. The position is respected externally and envied internally, which is exactly how the Conclave likes it.
+Leadership is academic. The head of the Conclave holds the title Chief Ledgrist<!-- stub: no entry yet --> and is selected by internal vote among senior archivists. The position is respected externally and envied internally, which is exactly how the Conclave likes it.
 
 ## Operations
 
@@ -20,7 +20,7 @@ What the Conclave actually does, day to day:
 
 **Authentication.** When someone claims an artifact is pre-Glassfall, when a legal dispute hinges on historical precedent, when a faction needs to verify a claim about the Ring Age — they come to the Conclave. The archivists cross-reference Echo River fragments, surviving written records, and their own accumulated knowledge to assess whether a claim holds up. This service is not free, and the Conclave's assessment carries legal weight under the [[Tempered Accord]].
 
-**Containment support.** The [[Displacement Council]] employs Conclave archivists for *Bloom Zone* *(stub)* work. The theory — partially validated — is that understanding the resonance history of an affected region helps predict how containment cordons should be configured. The Conclave provides historical resonance analysis. The Council provides the muscle. Neither fully trusts the other's methods, and the partnership works anyway.
+**Containment support.** The [[Displacement Council]] employs Conclave archivists for Bloom Zone<!-- stub: no entry yet --> work. The theory — partially validated — is that understanding the resonance history of an affected region helps predict how containment cordons should be configured. The Conclave provides historical resonance analysis. The Council provides the muscle. Neither fully trusts the other's methods, and the partnership works anyway.
 
 **Relic validation.** Even [[Coremark]]'s black-market buyers need provenance. A Bloom Zone relic of uncertain origin has more value if a Conclave archivist can attest to its resonance signature. The Conclave officially does not authenticate goods of questionable provenance. Individual archivists, on their own time, occasionally do. The Conclave officially does not know about this.
 
@@ -64,7 +64,7 @@ The Conclave hoards knowledge. This is not a criticism — it's their self-descr
 
 This philosophy makes them valuable and infuriating in roughly equal measure. The [[Tempered Accord]] has attempted to mandate broader access to Conclave archives three times. Three times the Conclave has complied with the letter and ignored the spirit, releasing material so carefully redacted that it was technically public and practically useless.
 
-Their relationship with [[Sithari]] and the *Continuity* *(stub)* is grudgingly positive. Both factions value knowledge, but for different reasons — the Continuity wants knowledge that serves governance, the Conclave wants knowledge that serves knowledge. They share when the interests align and politely obstruct when they don't. The Conclave recognizes that their institutional independence could be worse. The Continuity recognizes that forcibly opening the archives would cost more politically than it's worth.
+Their relationship with [[Sithari]] and the Continuity<!-- stub: no entry yet --> is grudgingly positive. Both factions value knowledge, but for different reasons — the Continuity wants knowledge that serves governance, the Conclave wants knowledge that serves knowledge. They share when the interests align and politely obstruct when they don't. The Conclave recognizes that their institutional independence could be worse. The Continuity recognizes that forcibly opening the archives would cost more politically than it's worth.
 
 Within the Conclave, the Redaction theorists — archivists who believe the [[elven|Elves]] historical gaps are evidence of deliberate tampering — are a respected fringe. Not mainstream, not suppressed. The kind of position that gets you invited to interesting dinners and passed over for administrative promotion. The eccentric professor, not the ideological dissident.
 
