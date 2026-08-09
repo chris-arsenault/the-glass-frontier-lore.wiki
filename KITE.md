@@ -30,7 +30,7 @@ The result is a vehicle that performs in atmosphere, vacuum, and the distorted e
 
 The momentum nullification field requires continuous resonance input. In resonance-rich areas (most of Kaleidos, the ring), this comes from the environment. In resonance-poor areas (deep interplanetary space, Shear dead zones), the vessel burns stored energy. Run out, and you're drifting.
 
-The null space receiving the redirected forces is not well understood. It's a frequency domain, not a physical location. The forces don't "go" anywhere physics can track. This has never caused a problem in nearly three centuries of use. Engineers find this more concerning, not less.
+The null space receiving the redirected forces is not well understood. It's a frequency domain, not a physical location. The forces don't "go" anywhere physics can track. This has never caused a problem in two centuries of use. Engineers find this more concerning, not less.
 
 Large-scale momentum nullification — moving a ring hab — is theoretically possible and practically beyond any existing array's capacity.
 
