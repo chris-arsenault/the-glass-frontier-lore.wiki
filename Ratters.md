@@ -1,6 +1,6 @@
 > **Type:** concept | **Tags:** salvage, social-structure, orbital, trade
 
-The independent salvage subculture of [[the Shear|The Shear]]. Ratters are the working majority of Shear salvage by ship-count and the minority by tonnage — small crews, fast ships, marginal profits, and a working identity that has held together for nearly forty years across hundreds of vessels and several economic eras. They pioneered Shear salvage in the 2320s. They survive [[Coremark]] by being smaller, faster, and more numerous. They tolerate the [[Shear Compact]] because the Compact tolerates them.
+The independent salvage subculture of [[the Shear|The Shear]]. Ratters are the working majority of Shear salvage by ship-count and the minority by tonnage — small crews, fast ships, marginal profits, and a working identity that has held together for over a century across hundreds of vessels and several economic eras. They pioneered Shear salvage in the 2320s. They survive [[Coremark]] by being smaller, faster, and more numerous. They tolerate the [[Shear Compact]] because the Compact tolerates them.
 
 The name is old, originally an insult, and now carried with the kind of stubborn pride that working people develop when an outsider's word for them turns out to be useful.
 
@@ -50,7 +50,7 @@ The three layers — gear, cant, marks — are not separable. A Ratter wearing t
 
 ## Present Day
 
-There are tens of thousands of Ratters. The exact figure is not knowable; the Compact has tried to count them and given up. They are the system's working majority in the Shear and the cultural template for independent salvage everywhere it happens. Their ships range from immaculate to held-together-by-rumor. Their economic position is precarious by design. Their political relevance is greater than their numbers suggest because they have, for forty years, refused to consolidate.
+There are tens of thousands of Ratters. The exact figure is not knowable; the Compact has tried to count them and given up. They are the system's working majority in the Shear and the cultural template for independent salvage everywhere it happens. Their ships range from immaculate to held-together-by-rumor. Their economic position is precarious by design. Their political relevance is greater than their numbers suggest because they have, for over a century, refused to consolidate.
 
 The subculture is not romantic about itself. Ratters die in the Shear at rates that surface people do not believe when told. The work is hard, the margins are thin, and the long-rat structure is fragile under stress. But the structure has held. The debts get paid. The distress calls get answered. The next generation of skiff captains is already learning the cant.
 

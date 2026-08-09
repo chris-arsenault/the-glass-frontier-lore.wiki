@@ -4,7 +4,7 @@
 |---|---|---|---|
 | [[Bloom Zones]] | geographic_location | renowned | orbital, danger, resonance |
 | [[Deep Shear]] | geographic_location | recognized | orbital, danger, resonance, salvage |
-| [[Fermata Station]] | installation | marginal | governance, resonance, ring-hab, fluid-reality, music, social-structure |
+| [[Fermata Station]] | installation | recognized | governance, resonance, ring-hab, fluid-reality, music, social-structure |
 | [[Glasswake]] | installation | recognized | surface, trade, ring-era |
 | [[Hab Meridian]] | installation | recognized | ring-hab, archives, trade, rebuilding, social-structure |
 | [[Pelhari]] | installation | recognized | outer-system, training, resonance, trade, ring-era |
